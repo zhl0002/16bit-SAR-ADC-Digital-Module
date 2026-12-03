@@ -1,5 +1,13 @@
 # 静态时序分析（STA）
 
+复跑脚本的 `STA_NETLIST` 可指向[发布的布线后 Verilog](../06-Place-and-Route/handoff/netlist/cali_logic_compact_10ns.v)。在仓库根目录执行下方命令，从[发布的工程版 SPEF 压缩文件](../08-Parasitic-Extraction/handoff/cali_logic_pex_engineering_coupled.pack_seed_par_25.spef.gz)恢复原件。将 `STA_SPEF` 指向解压后的文件，`STA_LIB` 指向本地 SMIC18 `typical.db`。
+
+```sh
+spef=cali_logic_pex_engineering_coupled.pack_seed_par_25.spef
+gzip -dc "v1/08-Parasitic-Extraction/handoff/$spef.gz" > "$spef"
+printf 'f319497f0075aad472e5a8eb5c3f05ef651c721c06194ff552f8c139370ca5bc  %s\n' "$spef" | sha256sum -c -
+```
+
 本阶段在 Synopsys PrimeTime W-2024.09-SP3 中检查 `cali_logic` 紧凑版布线后的时序。输入为 [P&R 阶段](../06-Place-and-Route/)交付的门级网表和 SDC、SMIC18 `typical` 时序库，以及 [PEX 阶段](../08-Parasitic-Extraction/)交付的 ICC2 工程版 SPEF。本轮为功能模式，`scan_en = 0`，试分析时钟 `cal_clk = 10 ns`。
 
 | 步骤 | 软件与主要操作 | 目的与结果 |
@@ -29,4 +37,4 @@
 | [`reports/parasitics_annotation.rpt`](reports/parasitics_annotation.rpt) | 保存实际 SPEF 读入和标注统计。本机路径替换为文件名 |
 | [`reports/input_fingerprints.txt`](reports/input_fingerprints.txt) | 核对复跑所需网表、原始 SDC、工程 SPEF 和发布版 SDC 的对应关系 |
 
-本轮工程版 STA 已完成。10 ns `typical` 条件下的结果可作为 ADC 顶层集成的基线。模块级正式 STA 需要签核级寄生、正式时钟、I/O 时序预算及规定的 PVT 场景。整颗 ADC 的最终时序签核以顶层集成版为对象。时序库、布线后网表、完整 SPEF 和 PrimeTime 会话数据库保存在本地工程。
+本轮工程版 STA 已完成。10 ns `typical` 条件下的结果可作为 ADC 顶层集成的基线。模块级正式 STA 需要签核级寄生、正式时钟、I/O 时序预算及规定的 PVT 场景。整颗 ADC 的最终时序签核以顶层集成版为对象。时序库和 PrimeTime 会话数据库保存在本地工程。

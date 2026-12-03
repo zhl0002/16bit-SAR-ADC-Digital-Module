@@ -1,0 +1,5 @@
+06-Place-and-Route/handoff/netlist/*.v -text
+06-Place-and-Route/handoff/layout/*.def -text
+06-Place-and-Route/handoff/layout/*.gds binary
+07-DRC-and-LVS/handoff/*.cdl -text
+08-Parasitic-Extraction/handoff/*.spef.gz binary

@@ -1,5 +1,7 @@
 # 物理验证（DRC & LVS）
 
+可下载[可移植 v5 CDL](handoff/cali_logic_compact_10ns_lvs_v5_portable.cdl)及[顶层 GDS](../06-Place-and-Route/handoff/layout/cali_logic_compact_10ns_1nm_top_only.gds)。完整独立 LVS 需要本地匹配的标准单元版图和 CDL。原始验证使用的是合并版 GDS 和带本地库路径的 v5 CDL。
+
 本阶段将 [ICC2 紧凑版](../06-Place-and-Route/) `cali_logic/packed_final` 的版图交给 Siemens Calibre Interactive 和 RVE。DRC 检查 SMIC18 版图规则，LVS 比较从 GDS 提取的电路和参考 CDL，ERC 补查电源路径。
 
 | 步骤 | 软件和主要操作 | 目的与结果 |
@@ -21,6 +23,6 @@
 | [`reports/verification_summary.md`](reports/verification_summary.md) | 保存比较结果、失配诊断及 ERC 处置依据，列出本地原始证据 |
 | [`reports/input_fingerprints.txt`](reports/input_fingerprints.txt) | 记录本轮 GDS、参考网表和报告的 SHA-256，用于对照工程归档 |
 
-Calibre 版本为 v2025.1_16.10。版图、完整 CDL、原始结果库和晶圆厂规则由本地工程保管。当前状态为**块级 LVS 通过，DRC 与 ERC 待顶层签核复核**。最终整片版图需在芯片边界和金属填充定稿后重跑物理验证。
+Calibre 版本为 v2025.1_16.10。合并版 GDS、完整库 CDL、原始结果库和晶圆厂规则由本地工程保管。当前状态为**块级 LVS 通过，DRC 与 ERC 待顶层签核复核**。最终整片版图需在芯片边界和金属填充定稿后重跑物理验证。
 
 已通过块级 LVS 的 GDS 和 v5 CDL 交给[第 08 阶段寄生参数提取](../08-Parasitic-Extraction/)，用于建立 Calibre PHDB 和核对工程版提取输入。

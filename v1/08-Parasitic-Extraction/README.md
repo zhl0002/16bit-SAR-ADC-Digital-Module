@@ -1,5 +1,7 @@
 # 寄生参数提取（PEX）
 
+[ICC2 工程版 SPEF（gzip）](handoff/cali_logic_pex_engineering_coupled.pack_seed_par_25.spef.gz) 解压后与第 09 阶段 PrimeTime 报告使用的 SPEF 字节一致。
+
 本阶段从 [物理验证](../07-DRC-and-LVS/) 交接的 `cali_logic` 紧凑版 GDS 和 v5 CDL 开始，使用现有 SMIC18 六层工程规则，在 Calibre Interactive 的 xRC 模式下设置门级 RCC 提取。目标是把标准单元之间的布线电阻、对地电容和耦合电容交给静态时序分析。
 
 | 步骤 | 软件与主要操作 | 目的与结果 |
@@ -19,4 +21,4 @@
 | [`reports/spef_validation.txt`](reports/spef_validation.txt) | 记录实际 ICC2 SPEF 的网络、接地电容、耦合电容和电阻计数 |
 | [`reports/input_fingerprints.txt`](reports/input_fingerprints.txt) | 保存本地 Runset、单元边界清单和工程版 SPEF 的校验值 |
 
-完整工艺规则、版图、参考网表、数据库和 SPEF 保存在本地工程。现有结果用于块级工程分析。流片签核需使用晶圆厂认可的 9K 提取规则对最终版图复提。
+完整工艺规则、合并版版图、带本地库路径的参考网表和提取数据库保存在本地工程。现有结果用于块级工程分析。流片签核需使用晶圆厂认可的 9K 提取规则对最终版图复提。

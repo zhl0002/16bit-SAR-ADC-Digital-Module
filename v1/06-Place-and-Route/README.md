@@ -1,5 +1,7 @@
 # 布局布线（P&R）
 
+[紧凑版交付](handoff/README.md) 提供布线后网表、DEF、顶层 GDS 及对应的 PEX 和 LVS 文件入口。
+
 本阶段把 `cali_logic` 的[扫描门级网表](../05-Design-for-Test/netlist/cali_logic_scan.v)和 [SCANDEF](../05-Design-for-Test/physical/cali_logic_scan.def)实现为 SMIC18 六层金属版图。使用 IC Compiler II（ICC2）及其 Library Manager 准备物理库、完成实现并检查可交付数据。最后用 Formality 核对布线是否改变了扫描网表的逻辑。
 
 ## 步骤与目的
