@@ -1,0 +1,29 @@
+                               OVERALL COMPARISON RESULTS
+
+
+
+                         #       ###################       _   _   
+                        #        #                 #       *   *   
+                   #   #         #     CORRECT     #         |     
+                    # #          #                 #       \___/  
+                     #           ###################               
+
+
+
+
+NUMBERS OF OBJECTS AFTER TRANSFORMATION
+---------------------------------------
+
+                Layout    Source         Component Type
+                ------    ------         --------------
+ Ports:            150       150
+
+ Nets:            5282      5282
+
+   Total Inst:       7830       7830            0            0
+adc_digital_top 1000
+SHORT 1.  cal_set_o[0] - scan_out in adc_digital_top
+7 7 6 Dec  4 00:07:21 2026
+2 Shorted texts: 
+"cal_set_o[0]" at (0.357, 10.560) on layer "M3" SN 1
+*.CONNECT scan_out cal_set_o[0]
