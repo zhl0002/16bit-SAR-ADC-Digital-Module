@@ -1,0 +1,44 @@
+ Info: Initializing timer in CLOCK_SYN_REPORT_MODE
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+Information: The RC mode used is DR for design 'adc_digital_top'. (NEX-022)
+Extracting design: adc_digital_top 
+Information: coupling capacitance is lumped to ground. (NEX-030)
+Information: 1468 nets are successfully extracted. (NEX-028)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+****************************************
+Report : clock qor
+        -type summary
+Design : adc_digital_top
+Version: V-2023.12-SP5
+Date   : Fri Dec  4 00:03:21 2026
+****************************************
+
+Attributes
+===========
+M Master Clock
+G Generated Clock
+& Internal Generated Clock
+U User Defined Skew Group
+D Default Skew Group
+* Generated Clock Balanced Separately
+
+================================================
+==== Summary Reporting for Corner typ_trial ====
+================================================
+
+========================================================== Summary Table for Corner typ_trial ==========================================================
+Clock /                               Attrs     Sinks Levels    Clock     Clock     Clock       Max    Global  Trans DRC  Cap DRC      Wire
+Skew Group                                                   Repeater  Repeater   Stdcell   Latency      Skew     Count     Count    Length
+                                                                Count      Area      Area
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+### Mode: func_trial, Scenario: func_typ_trial
+dig_clk                                 M,D       254      5        8    282.74    329.31      0.48      0.14         0         0   3690.00
+sar_capture_event                       M,D        23      5        5     83.16    415.80      0.39      0.01         0         0   1116.32
+analog_in_clk                           M,D         2      3        1     13.31     39.92      0.08      0.00         0         0     40.58
+srm_reset_event                         M,D         1      3        7     99.79    442.41      0.08      0.00         0         0    451.73
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                        280      5       19    445.74    934.72      0.48      0.14         0         0   4934.04
+
+
+Warning: Please use -largest / -smallest / -all switches with -show_verbose_paths / -show_paths to report the clock paths. (CTS-956)
+1

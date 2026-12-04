@@ -1,0 +1,23 @@
+**************************************************
+Report         : status
+
+Reference      : r:/WORK/adc_digital_top
+Implementation : i:/WORK/adc_digital_top
+Version        : W-2024.09-SP3
+Date           : Fri Dec  4 00:04:25 2026
+**************************************************
+
+
+********************************* Verification Results *********************************
+Verification SUCCEEDED
+----------------------
+ Reference design: r:/WORK/adc_digital_top
+ Implementation design: i:/WORK/adc_digital_top
+ 387 Passing compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)           0       0       0       0     107     280       0     387
+Failing (not equivalent)       0       0       0       0       0       0       0       0
+****************************************************************************************
+1

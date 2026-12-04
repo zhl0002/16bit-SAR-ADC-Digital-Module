@@ -1,0 +1,165 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 5
+        -report_by design
+Design : adc_digital_top
+Version: V-2023.12-SP5
+Date   : Fri Dec  4 00:03:21 2026
+****************************************
+
+  Startpoint: sar_seen_q_reg (rising edge-triggered flip-flop clocked by sar_capture_event)
+  Endpoint: U343 (falling clock gating-check end-point clocked by sar_capture_event)
+  Mode: func_trial
+  Corner: typ_trial
+  Scenario: func_typ_trial
+  Path Group: sar_capture_event
+  Path Type: min
+
+  Point                                             Incr        Path  
+  ----------------------------------------------------------------------------
+  clock sar_capture_event (rise edge)              0.0000      0.0000
+  clock network delay (propagated)                 0.3819      0.3819
+
+  sar_seen_q_reg/CK (SDFFRHQXL)                    0.0000      0.3819 r
+  sar_seen_q_reg/Q (SDFFRHQXL)                     0.3951      0.7769 f
+  U343/C (AND4X2)                                  0.0003      0.7773 f
+  data arrival time                                            0.7773
+
+  clock sar_capture_event (fall edge)             50.0000     50.0000
+  clock network delay (propagated)                 0.0876     50.0876
+  U343/A (AND4X2)                                  0.0000     50.0876 f
+  library hold time                                0.0000     50.0876
+  data required time                                          50.0876
+  ----------------------------------------------------------------------------
+  data required time                                          50.0876
+  data arrival time                                           -0.7773
+  ----------------------------------------------------------------------------
+  slack (VIOLATED)                                           -49.3104
+
+
+
+  Startpoint: cmd_pins_i[5] (input port clocked by dig_clk)
+  Endpoint: reply_cmd_q_reg[5] (rising edge-triggered flip-flop clocked by dig_clk)
+  Mode: func_trial
+  Corner: typ_trial
+  Scenario: func_typ_trial
+  Path Group: **in2reg_default**
+  Path Type: min
+
+  Point                                             Incr        Path  
+  ----------------------------------------------------------------------------
+  clock dig_clk (rise edge)                        0.0000      0.0000
+  clock network delay (propagated)                 0.3750      0.3750
+  input external delay                             0.0000      0.3750 r
+  cmd_pins_i[5] (in)                               0.0000      0.3750 r
+  U430/Y (MX2X1)                                   0.1129      0.4879 r
+  reply_cmd_q_reg[5]/D (SDFFRHQXL)                 0.0001      0.4881 r
+  data arrival time                                            0.4881
+
+  clock dig_clk (rise edge)                        0.0000      0.0000
+  clock network delay (propagated)                 0.4737      0.4737
+  reply_cmd_q_reg[5]/CK (SDFFRHQXL)                0.0000      0.4737 r
+  library hold time                               -0.0773      0.3965
+  data required time                                           0.3965
+  ----------------------------------------------------------------------------
+  data required time                                           0.3965
+  data arrival time                                           -0.4881
+  ----------------------------------------------------------------------------
+  slack (MET)                                                  0.0916
+
+
+
+  Startpoint: cmd_pins_i[1] (input port clocked by dig_clk)
+  Endpoint: reply_cmd_q_reg[1] (rising edge-triggered flip-flop clocked by dig_clk)
+  Mode: func_trial
+  Corner: typ_trial
+  Scenario: func_typ_trial
+  Path Group: **in2reg_default**
+  Path Type: min
+
+  Point                                             Incr        Path  
+  ----------------------------------------------------------------------------
+  clock dig_clk (rise edge)                        0.0000      0.0000
+  clock network delay (propagated)                 0.3750      0.3750
+  input external delay                             0.0000      0.3750 r
+  cmd_pins_i[1] (in)                               0.0000      0.3750 r
+  U434/Y (MX2X1)                                   0.1137      0.4887 r
+  reply_cmd_q_reg[1]/D (SDFFRHQXL)                 0.0001      0.4889 r
+  data arrival time                                            0.4889
+
+  clock dig_clk (rise edge)                        0.0000      0.0000
+  clock network delay (propagated)                 0.4734      0.4734
+  reply_cmd_q_reg[1]/CK (SDFFRHQXL)                0.0000      0.4734 r
+  library hold time                               -0.0773      0.3961
+  data required time                                           0.3961
+  ----------------------------------------------------------------------------
+  data required time                                           0.3961
+  data arrival time                                           -0.4889
+  ----------------------------------------------------------------------------
+  slack (MET)                                                  0.0927
+
+
+
+  Startpoint: cmd_toggle_i (input port clocked by dig_clk)
+  Endpoint: cmd_meta_q_reg (rising edge-triggered flip-flop clocked by dig_clk)
+  Mode: func_trial
+  Corner: typ_trial
+  Scenario: func_typ_trial
+  Path Group: **in2reg_default**
+  Path Type: min
+
+  Point                                             Incr        Path  
+  ----------------------------------------------------------------------------
+  clock dig_clk (rise edge)                        0.0000      0.0000
+  clock network delay (propagated)                 0.3750      0.3750
+  input external delay                             0.0000      0.3750 f
+  cmd_toggle_i (in)                                0.0000      0.3750 f
+  cmd_meta_q_reg/D (SDFFRHQXL)                     0.0002      0.3752 f
+  data arrival time                                            0.3752
+
+  clock dig_clk (rise edge)                        0.0000      0.0000
+  clock network delay (propagated)                 0.3381      0.3381
+  cmd_meta_q_reg/CK (SDFFRHQXL)                    0.0000      0.3381 r
+  library hold time                               -0.0569      0.2812
+  data required time                                           0.2812
+  ----------------------------------------------------------------------------
+  data required time                                           0.2812
+  data arrival time                                           -0.3752
+  ----------------------------------------------------------------------------
+  slack (MET)                                                  0.0939
+
+
+
+  Startpoint: cmd_pins_i[4] (input port clocked by dig_clk)
+  Endpoint: reply_cmd_q_reg[4] (rising edge-triggered flip-flop clocked by dig_clk)
+  Mode: func_trial
+  Corner: typ_trial
+  Scenario: func_typ_trial
+  Path Group: **in2reg_default**
+  Path Type: min
+
+  Point                                             Incr        Path  
+  ----------------------------------------------------------------------------
+  clock dig_clk (rise edge)                        0.0000      0.0000
+  clock network delay (propagated)                 0.3750      0.3750
+  input external delay                             0.0000      0.3750 r
+  cmd_pins_i[4] (in)                               0.0000      0.3750 r
+  U431/Y (MX2X1)                                   0.1154      0.4904 r
+  reply_cmd_q_reg[4]/D (SDFFRHQXL)                 0.0002      0.4906 r
+  data arrival time                                            0.4906
+
+  clock dig_clk (rise edge)                        0.0000      0.0000
+  clock network delay (propagated)                 0.4731      0.4731
+  reply_cmd_q_reg[4]/CK (SDFFRHQXL)                0.0000      0.4731 r
+  library hold time                               -0.0774      0.3957
+  data required time                                           0.3957
+  ----------------------------------------------------------------------------
+  data required time                                           0.3957
+  data arrival time                                           -0.4906
+  ----------------------------------------------------------------------------
+  slack (MET)                                                  0.0948
+
+
+1
