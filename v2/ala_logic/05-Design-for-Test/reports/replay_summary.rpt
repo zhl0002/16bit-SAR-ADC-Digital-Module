@@ -1,0 +1,2 @@
+STIL_REPLAY_READY patterns=64 cycles=3316 output_bit_checks=5632
+ATPG_SERIAL_PASS patterns=64 cycles=3316 output_bit_checks=5632

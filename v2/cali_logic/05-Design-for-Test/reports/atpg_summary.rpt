@@ -1,0 +1,14 @@
+ Chain scan_chain_0 successfully traced with 84 scan_cells.
+ No violations occurred during DRC process.
+ *  NOTICE:  The following DRC violations were previously  *
+ *  encountered. The presence of these violations is an    *
+ *  indicator that it is possible that the ATPG patterns   *
+ #patterns     #faults     #ATPG faults  test      process
+ test coverage                           100.00%
+ #internal patterns                         119
+     #basic_scan patterns                   119
+ test coverage                           100.00%
+ #internal patterns                         119
+     #basic_scan patterns                   119
+TEST-T>  Patterns written reference 361 V statements, generating 10321 test cycles
+ End writing file 'cali_logic_stuck_serial.stil' with 119 patterns, File_size = 63713, CPU_time = 0.0 sec.
