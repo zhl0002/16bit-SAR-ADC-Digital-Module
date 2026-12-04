@@ -1,0 +1,46 @@
+ 
+****************************************
+Report : area
+Design : adc_digital_top
+Version: W-2024.09-SP3
+Date   : Thu Dec  3 23:52:35 2026
+****************************************
+
+Library(s) Used:
+
+    typical (File: /home/yian/PDK/SMIC18_DIGITAL/sc/synopsys/typical.db)
+
+Number of ports:                          306
+Number of nets:                          1585
+Number of cells:                         1377
+Number of combinational cells:           1091
+Number of sequential cells:               280
+Number of macros/black boxes:               0
+Number of buf/inv:                        295
+Number of references:                      39
+
+Combinational area:              15261.523380
+Buf/Inv area:                     1995.840025
+Noncombinational area:           19565.884964
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 34827.408344
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ------------------------------ 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-   Black-
+                                  Total       Total    national    national    boxes   Design
+--------------------------------  ----------  -------  ----------  ----------  ------  -------------------------------------
+adc_digital_top                   34827.4083    100.0   5066.1072  10275.2497  0.0000  adc_digital_top
+sub_171                             339.2928      1.0    339.2928      0.0000  0.0000  adc_digital_top_DW01_dec_0_DW01_dec_3
+u_cali                            12241.1522     35.1   6373.3825   5867.7697  0.0000  cali_logic_0009_0004
+with_ala.u_ala                     6905.6065     19.8   3482.7409   3422.8656  0.0000  ala_logic_0001
+--------------------------------  ----------  -------  ----------  ----------  ------  -------------------------------------
+Total                                                  15261.5234  19565.8850  0.0000
+
+1

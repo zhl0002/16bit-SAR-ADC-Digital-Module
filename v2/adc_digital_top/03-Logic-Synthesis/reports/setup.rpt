@@ -1,0 +1,429 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : adc_digital_top
+Version: W-2024.09-SP3
+Date   : Thu Dec  3 23:52:35 2026
+****************************************
+
+Operating Conditions: typical   Library: typical
+Wire Load Model Mode: top
+
+  Startpoint: cali_en_o_reg
+              (falling edge-triggered flip-flop clocked by analog_in_clk)
+  Endpoint: cali_en_o (output port clocked by analog_in_clk)
+  Path Group: analog_in_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock analog_in_clk (fall edge)       10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  cali_en_o_reg/CKN (DFFNSX2)            0.0000    10.0000 f
+  cali_en_o_reg/Q (DFFNSX2)              0.3826    10.3826 f
+  cali_en_o (out)                        0.0000    10.3826 f
+  data arrival time                                10.3826
+
+  clock analog_in_clk (rise edge)       20.0000    20.0000
+  clock network delay (ideal)            0.0000    20.0000
+  output external delay                 -1.0000    19.0000
+  data required time                               19.0000
+  -----------------------------------------------------------
+  data required time                               19.0000
+  data arrival time                               -10.3826
+  -----------------------------------------------------------
+  slack (MET)                                       8.6174
+
+
+  Startpoint: cali_en_meta_q_reg
+              (falling edge-triggered flip-flop clocked by analog_in_clk)
+  Endpoint: cali_en_o_reg
+            (falling edge-triggered flip-flop clocked by analog_in_clk)
+  Path Group: analog_in_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock analog_in_clk (fall edge)       10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  cali_en_meta_q_reg/CKN (DFFNSX2)       0.0000    10.0000 f
+  cali_en_meta_q_reg/Q (DFFNSX2)         0.3823    10.3823 f
+  cali_en_o_reg/D (DFFNSX2)              0.0000    10.3823 f
+  data arrival time                                10.3823
+
+  clock analog_in_clk (fall edge)       30.0000    30.0000
+  clock network delay (ideal)            0.0000    30.0000
+  cali_en_o_reg/CKN (DFFNSX2)            0.0000    30.0000 f
+  library setup time                    -0.1446    29.8554
+  data required time                               29.8554
+  -----------------------------------------------------------
+  data required time                               29.8554
+  data arrival time                               -10.3823
+  -----------------------------------------------------------
+  slack (MET)                                      19.4731
+
+
+  Startpoint: tx_remaining_q_reg[0]
+              (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: tx_words_q_reg[21]
+            (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  tx_remaining_q_reg[0]/CK (DFFRHQX1)    0.0000     0.0000 r
+  tx_remaining_q_reg[0]/Q (DFFRHQX1)     0.2807     0.2807 r
+  U665/Y (NOR2X1)                        0.0572     0.3379 f
+  U363/Y (INVX1)                         0.5770     0.9149 r
+  U664/Y (OR2X1)                         0.2109     1.1258 r
+  U656/Y (NOR2BX1)                       0.3736     1.4994 f
+  U368/Y (INVX1)                         0.1187     1.6181 r
+  U365/Y (INVX1)                         0.1985     1.8166 f
+  U655/Y (NOR2X1)                        0.8954     2.7120 r
+  U362/Y (INVX1)                        -0.0100     2.7021 f
+  U361/Y (INVX1)                         0.4790     3.1810 r
+  U578/Y (AOI22X1)                       0.0901     3.2712 f
+  U577/Y (INVX1)                         0.0722     3.3434 r
+  U576/Y (AOI221X1)                      0.0441     3.3875 f
+  U575/Y (INVX1)                         0.0727     3.4602 r
+  tx_words_q_reg[21]/D (DFFRHQX1)        0.0000     3.4602 r
+  data arrival time                                 3.4602
+
+  clock dig_clk (rise edge)             10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  tx_words_q_reg[21]/CK (DFFRHQX1)       0.0000    10.0000 r
+  library setup time                    -0.1259     9.8741
+  data required time                                9.8741
+  -----------------------------------------------------------
+  data required time                                9.8741
+  data arrival time                                -3.4602
+  -----------------------------------------------------------
+  slack (MET)                                       6.4139
+
+
+  Startpoint: tx_remaining_q_reg[0]
+              (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: tx_words_q_reg[24]
+            (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  tx_remaining_q_reg[0]/CK (DFFRHQX1)    0.0000     0.0000 r
+  tx_remaining_q_reg[0]/Q (DFFRHQX1)     0.2807     0.2807 r
+  U665/Y (NOR2X1)                        0.0572     0.3379 f
+  U363/Y (INVX1)                         0.5770     0.9149 r
+  U664/Y (OR2X1)                         0.2109     1.1258 r
+  U656/Y (NOR2BX1)                       0.3736     1.4994 f
+  U368/Y (INVX1)                         0.1187     1.6181 r
+  U365/Y (INVX1)                         0.1985     1.8166 f
+  U655/Y (NOR2X1)                        0.8954     2.7120 r
+  U362/Y (INVX1)                        -0.0100     2.7021 f
+  U361/Y (INVX1)                         0.4790     3.1810 r
+  U590/Y (AOI22X1)                       0.0901     3.2712 f
+  U589/Y (INVX1)                         0.0722     3.3434 r
+  U588/Y (AOI221X1)                      0.0441     3.3875 f
+  U587/Y (INVX1)                         0.0727     3.4602 r
+  tx_words_q_reg[24]/D (DFFRHQX1)        0.0000     3.4602 r
+  data arrival time                                 3.4602
+
+  clock dig_clk (rise edge)             10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  tx_words_q_reg[24]/CK (DFFRHQX1)       0.0000    10.0000 r
+  library setup time                    -0.1259     9.8741
+  data required time                                9.8741
+  -----------------------------------------------------------
+  data required time                                9.8741
+  data arrival time                                -3.4602
+  -----------------------------------------------------------
+  slack (MET)                                       6.4139
+
+
+  Startpoint: tx_remaining_q_reg[0]
+              (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: tx_words_q_reg[19]
+            (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  tx_remaining_q_reg[0]/CK (DFFRHQX1)    0.0000     0.0000 r
+  tx_remaining_q_reg[0]/Q (DFFRHQX1)     0.2807     0.2807 r
+  U665/Y (NOR2X1)                        0.0572     0.3379 f
+  U363/Y (INVX1)                         0.5770     0.9149 r
+  U664/Y (OR2X1)                         0.2109     1.1258 r
+  U656/Y (NOR2BX1)                       0.3736     1.4994 f
+  U368/Y (INVX1)                         0.1187     1.6181 r
+  U365/Y (INVX1)                         0.1985     1.8166 f
+  U655/Y (NOR2X1)                        0.8954     2.7120 r
+  U362/Y (INVX1)                        -0.0100     2.7021 f
+  U361/Y (INVX1)                         0.4790     3.1810 r
+  U566/Y (AOI22X1)                       0.0901     3.2712 f
+  U565/Y (INVX1)                         0.0722     3.3434 r
+  U564/Y (AOI221X1)                      0.0441     3.3875 f
+  U563/Y (INVX1)                         0.0727     3.4602 r
+  tx_words_q_reg[19]/D (DFFRHQX1)        0.0000     3.4602 r
+  data arrival time                                 3.4602
+
+  clock dig_clk (rise edge)             10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  tx_words_q_reg[19]/CK (DFFRHQX1)       0.0000    10.0000 r
+  library setup time                    -0.1259     9.8741
+  data required time                                9.8741
+  -----------------------------------------------------------
+  data required time                                9.8741
+  data arrival time                                -3.4602
+  -----------------------------------------------------------
+  slack (MET)                                       6.4139
+
+
+  Startpoint: tx_remaining_q_reg[0]
+              (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: tx_words_q_reg[35]
+            (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  tx_remaining_q_reg[0]/CK (DFFRHQX1)    0.0000     0.0000 r
+  tx_remaining_q_reg[0]/Q (DFFRHQX1)     0.2030     0.2030 f
+  U665/Y (NOR2X1)                        0.1014     0.3044 r
+  U363/Y (INVX1)                         0.3634     0.6677 f
+  U664/Y (OR2X1)                         0.2824     0.9502 f
+  U656/Y (NOR2BX1)                       0.8284     1.7786 r
+  U368/Y (INVX1)                        -0.0062     1.7723 f
+  U365/Y (INVX1)                         0.3391     2.1114 r
+  U655/Y (NOR2X1)                        0.4679     2.5793 f
+  U362/Y (INVX1)                         0.1240     2.7033 r
+  U361/Y (INVX1)                         0.2819     2.9852 f
+  U570/Y (AOI22X1)                       0.1849     3.1701 r
+  U569/Y (INVX1)                         0.0362     3.2063 f
+  U568/Y (AOI221X1)                      0.1159     3.3222 r
+  U567/Y (INVX1)                         0.0256     3.3478 f
+  tx_words_q_reg[35]/D (DFFRHQX1)        0.0000     3.3478 f
+  data arrival time                                 3.3478
+
+  clock dig_clk (rise edge)             10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  tx_words_q_reg[35]/CK (DFFRHQX1)       0.0000    10.0000 r
+  library setup time                    -0.2141     9.7859
+  data required time                                9.7859
+  -----------------------------------------------------------
+  data required time                                9.7859
+  data arrival time                                -3.3478
+  -----------------------------------------------------------
+  slack (MET)                                       6.4382
+
+
+  Startpoint: tx_remaining_q_reg[0]
+              (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: tx_words_q_reg[45]
+            (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  tx_remaining_q_reg[0]/CK (DFFRHQX1)    0.0000     0.0000 r
+  tx_remaining_q_reg[0]/Q (DFFRHQX1)     0.2030     0.2030 f
+  U665/Y (NOR2X1)                        0.1014     0.3044 r
+  U363/Y (INVX1)                         0.3634     0.6677 f
+  U664/Y (OR2X1)                         0.2824     0.9502 f
+  U656/Y (NOR2BX1)                       0.8284     1.7786 r
+  U368/Y (INVX1)                        -0.0062     1.7723 f
+  U365/Y (INVX1)                         0.3391     2.1114 r
+  U655/Y (NOR2X1)                        0.4679     2.5793 f
+  U362/Y (INVX1)                         0.1240     2.7033 r
+  U361/Y (INVX1)                         0.2819     2.9852 f
+  U654/Y (AOI22X1)                       0.1849     3.1701 r
+  U653/Y (INVX1)                         0.0362     3.2063 f
+  U652/Y (AOI221X1)                      0.1159     3.3222 r
+  U651/Y (INVX1)                         0.0256     3.3478 f
+  tx_words_q_reg[45]/D (DFFRHQX1)        0.0000     3.3478 f
+  data arrival time                                 3.3478
+
+  clock dig_clk (rise edge)             10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  tx_words_q_reg[45]/CK (DFFRHQX1)       0.0000    10.0000 r
+  library setup time                    -0.2141     9.7859
+  data required time                                9.7859
+  -----------------------------------------------------------
+  data required time                                9.7859
+  data arrival time                                -3.3478
+  -----------------------------------------------------------
+  slack (MET)                                       6.4382
+
+
+  Startpoint: sar_seen_q_reg/CK
+              (internal path startpoint clocked by sar_capture_event)
+  Endpoint: packet_epoch_q_reg
+            (rising edge-triggered flip-flop clocked by sar_capture_event)
+  Path Group: sar_capture_event
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock sar_capture_event (rise edge)    0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.0000     0.0000 r
+  sar_seen_q_reg/CK (DFFRHQX1)           0.0000     0.0000 r
+  sar_seen_q_reg/Q (DFFRHQX1)            0.1812     0.1812 f
+  U360/Y (NOR3X1)                        1.1356     1.3168 r
+  U525/Y (MXI2X1)                        0.4191     1.7359 f
+  packet_epoch_q_reg/D (DFFRHQX1)        0.0000     1.7359 f
+  data arrival time                                 1.7359
+
+  clock sar_capture_event (rise edge)  100.0000   100.0000
+  clock network delay (ideal)            0.0000   100.0000
+  packet_epoch_q_reg/CK (DFFRHQX1)       0.0000   100.0000 r
+  library setup time                    -0.2466    99.7534
+  data required time                               99.7534
+  -----------------------------------------------------------
+  data required time                               99.7534
+  data arrival time                                -1.7359
+  -----------------------------------------------------------
+  slack (MET)                                      98.0176
+
+
+  Startpoint: sar_seen_q_reg/CK
+              (internal path startpoint clocked by sar_capture_event)
+  Endpoint: raw_bits_q_reg[3]
+            (rising edge-triggered flip-flop clocked by sar_capture_event)
+  Path Group: sar_capture_event
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock sar_capture_event (rise edge)    0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.0000     0.0000 r
+  sar_seen_q_reg/CK (DFFRHQX1)           0.0000     0.0000 r
+  sar_seen_q_reg/Q (DFFRHQX1)            0.1812     0.1812 f
+  U360/Y (NOR3X1)                        1.1356     1.3168 r
+  U413/Y (MX2X1)                         0.4448     1.7615 f
+  raw_bits_q_reg[3]/D (DFFRHQX1)         0.0000     1.7615 f
+  data arrival time                                 1.7615
+
+  clock sar_capture_event (rise edge)  100.0000   100.0000
+  clock network delay (ideal)            0.0000   100.0000
+  raw_bits_q_reg[3]/CK (DFFRHQX1)        0.0000   100.0000 r
+  library setup time                    -0.2185    99.7815
+  data required time                               99.7815
+  -----------------------------------------------------------
+  data required time                               99.7815
+  data arrival time                                -1.7615
+  -----------------------------------------------------------
+  slack (MET)                                      98.0200
+
+
+  Startpoint: sar_seen_q_reg/CK
+              (internal path startpoint clocked by sar_capture_event)
+  Endpoint: raw_bits_q_reg[2]
+            (rising edge-triggered flip-flop clocked by sar_capture_event)
+  Path Group: sar_capture_event
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock sar_capture_event (rise edge)    0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.0000     0.0000 r
+  sar_seen_q_reg/CK (DFFRHQX1)           0.0000     0.0000 r
+  sar_seen_q_reg/Q (DFFRHQX1)            0.1812     0.1812 f
+  U360/Y (NOR3X1)                        1.1356     1.3168 r
+  U412/Y (MX2X1)                         0.4448     1.7615 f
+  raw_bits_q_reg[2]/D (DFFRHQX1)         0.0000     1.7615 f
+  data arrival time                                 1.7615
+
+  clock sar_capture_event (rise edge)  100.0000   100.0000
+  clock network delay (ideal)            0.0000   100.0000
+  raw_bits_q_reg[2]/CK (DFFRHQX1)        0.0000   100.0000 r
+  library setup time                    -0.2185    99.7815
+  data required time                               99.7815
+  -----------------------------------------------------------
+  data required time                               99.7815
+  data arrival time                                -1.7615
+  -----------------------------------------------------------
+  slack (MET)                                      98.0200
+
+
+  Startpoint: sar_seen_q_reg/CK
+              (internal path startpoint clocked by sar_capture_event)
+  Endpoint: raw_bits_q_reg[1]
+            (rising edge-triggered flip-flop clocked by sar_capture_event)
+  Path Group: sar_capture_event
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock sar_capture_event (rise edge)    0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.0000     0.0000 r
+  sar_seen_q_reg/CK (DFFRHQX1)           0.0000     0.0000 r
+  sar_seen_q_reg/Q (DFFRHQX1)            0.1812     0.1812 f
+  U360/Y (NOR3X1)                        1.1356     1.3168 r
+  U411/Y (MX2X1)                         0.4448     1.7615 f
+  raw_bits_q_reg[1]/D (DFFRHQX1)         0.0000     1.7615 f
+  data arrival time                                 1.7615
+
+  clock sar_capture_event (rise edge)  100.0000   100.0000
+  clock network delay (ideal)            0.0000   100.0000
+  raw_bits_q_reg[1]/CK (DFFRHQX1)        0.0000   100.0000 r
+  library setup time                    -0.2185    99.7815
+  data required time                               99.7815
+  -----------------------------------------------------------
+  data required time                               99.7815
+  data arrival time                                -1.7615
+  -----------------------------------------------------------
+  slack (MET)                                      98.0200
+
+
+  Startpoint: sar_seen_q_reg/CK
+              (internal path startpoint clocked by sar_capture_event)
+  Endpoint: raw_bits_q_reg[0]
+            (rising edge-triggered flip-flop clocked by sar_capture_event)
+  Path Group: sar_capture_event
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock sar_capture_event (rise edge)    0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   0.0000     0.0000 r
+  sar_seen_q_reg/CK (DFFRHQX1)           0.0000     0.0000 r
+  sar_seen_q_reg/Q (DFFRHQX1)            0.1812     0.1812 f
+  U360/Y (NOR3X1)                        1.1356     1.3168 r
+  U410/Y (MX2X1)                         0.4448     1.7615 f
+  raw_bits_q_reg[0]/D (DFFRHQX1)         0.0000     1.7615 f
+  data arrival time                                 1.7615
+
+  clock sar_capture_event (rise edge)  100.0000   100.0000
+  clock network delay (ideal)            0.0000   100.0000
+  raw_bits_q_reg[0]/CK (DFFRHQX1)        0.0000   100.0000 r
+  library setup time                    -0.2185    99.7815
+  data required time                               99.7815
+  -----------------------------------------------------------
+  data required time                               99.7815
+  data arrival time                                -1.7615
+  -----------------------------------------------------------
+  slack (MET)                                      98.0200
+
+
+1

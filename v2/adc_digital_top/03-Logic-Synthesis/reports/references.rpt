@@ -1,0 +1,156 @@
+ 
+****************************************
+Report : reference
+Design : adc_digital_top
+Version: W-2024.09-SP3
+Date   : Thu Dec  3 23:52:35 2026
+****************************************
+
+Attributes:
+    b - black box (unknown)
+   bo - allows boundary optimization
+    d - dont_touch
+   mo - map_only
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    s - synthetic operator
+    u - contains unmapped logic
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AND2X1             typical       13.305600       4     53.222401  
+AND3X1             typical       16.632000       1     16.632000  
+AND4X1             typical       19.958401       1     19.958401  
+AND4X2             typical       19.958401       2     39.916801  
+AOI2BB1X1          typical       16.632000       2     33.264000  
+AOI21X1            typical       13.305600       7     93.139201  
+AOI22X1            typical       16.632000      45    748.439999  
+AOI31X1            typical       16.632000       2     33.264000  
+AOI211X1           typical       16.632000       2     33.264000  
+AOI221X1           typical       23.284800      18    419.126392  
+DFFNSX2            typical       69.854401       2    139.708801  n
+DFFRHQX1           typical       69.854401     139   9709.761688  n
+DFFSX1             typical       63.201599       4    252.806396  n
+INVX1              typical        6.652800      81    538.876807  
+JKFFRXL            typical       86.486397       2    172.972794  n
+MX2X1              typical       26.611200      47   1250.726416  
+MXI2X1             typical       23.284800      15    349.271994  
+NAND2BX1           typical       13.305600       1     13.305600  
+NAND2X1            typical        9.979200       9     89.812803  
+NAND3BX1           typical       16.632000       2     33.264000  
+NAND3X1            typical       13.305600       5     66.528001  
+NAND4BXL           typical       19.958401       1     19.958401  
+NAND4X1            typical       16.632000       4     66.528000  
+NOR2BX1            typical       13.305600       5     66.528001  
+NOR2X1             typical        9.979200      15    149.688005  
+NOR3BX1            typical       19.958401       1     19.958401  
+NOR3X1             typical       13.305600       9    119.750401  
+NOR4BX1            typical       19.958401       1     19.958401  
+NOR4X1             typical       19.958401       1     19.958401  
+OAI2BB1X1          typical       16.632000      28    465.695999  
+OAI2BB2X1          typical       23.284800       1     23.284800  
+OAI21XL            typical       13.305600       6     79.833601  
+OAI32X1            typical       23.284800       1     23.284800  
+OR2X1              typical       13.305600       2     26.611200  
+XNOR2X1            typical       26.611200       2     53.222401  
+XOR2X1             typical       26.611200       3     79.833601  
+adc_digital_top_DW01_dec_0_DW01_dec_3
+                                339.292802       1    339.292802  h
+ala_logic_0001                 6905.606484       1   6905.606484  h, n
+cali_logic_0009_0004          12241.152152       1  12241.152152  h, n
+-----------------------------------------------------------------------------
+Total 39 references                                 34827.408344
+
+****************************************
+Design: adc_digital_top_DW01_dec_0_DW01_dec_3 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+INVX1              typical        6.652800       1      6.652800  
+NAND2BX1           typical       13.305600       1     13.305600  
+NOR2X1             typical        9.979200       1      9.979200  
+OAI2BB1X1          typical       16.632000       9    149.688000  
+OR2X1              typical       13.305600       8    106.444801  
+XNOR2X1            typical       26.611200       1     26.611200  
+XOR2X1             typical       26.611200       1     26.611200  
+-----------------------------------------------------------------------------
+Total 7 references                                    339.292802
+
+****************************************
+Design: ala_logic_0001 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+ADDFX2             typical       69.854401       6    419.126404  r
+AND2X2             typical       13.305600       1     13.305600  
+AND3X2             typical       16.632000       1     16.632000  
+AOI21X1            typical       13.305600      11    146.361602  
+AOI22X1            typical       16.632000      13    216.216000  
+AOI32X1            typical       23.284800       3     69.854399  
+AOI221X1           typical       23.284800       2     46.569599  
+BUFX3              typical       13.305600       2     26.611200  
+DFFRHQX1           typical       69.854401      49   3422.865631  n
+INVX1              typical        6.652800      85    565.488007  
+NAND2X1            typical        9.979200      16    159.667206  
+NAND3BX1           typical       16.632000       2     33.264000  
+NAND3X1            typical       13.305600       7     93.139201  
+NAND4BXL           typical       19.958401       1     19.958401  
+NOR2BX1            typical       13.305600       2     26.611200  
+NOR2X1             typical        9.979200      30    299.376011  
+NOR3X1             typical       13.305600       3     39.916800  
+OAI2BB1X1          typical       16.632000       1     16.632000  
+OAI2BB2X1          typical       23.284800       4     93.139198  
+OAI21XL            typical       13.305600      16    212.889603  
+OAI22X1            typical       19.958401      28    558.835220  
+OAI31X1            typical       19.958401       4     79.833603  
+OAI32X1            typical       23.284800       3     69.854399  
+OAI211X1           typical       19.958401       2     39.916801  
+OAI222XL           typical       26.611200       2     53.222401  
+OR4X2              typical       19.958401       1     19.958401  
+XOR2X1             typical       26.611200       1     26.611200  
+XOR3X2             typical       59.875198       2    119.750397  
+-----------------------------------------------------------------------------
+Total 28 references                                  6905.606484
+
+****************************************
+Design: cali_logic_0009_0004 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AND2X2             typical       13.305600      23    306.028804  
+AND4X2             typical       19.958401       2     39.916801  
+AOI2BB1X1          typical       16.632000       4     66.528000  
+AOI21X1            typical       13.305600      18    239.500803  
+AOI22X1            typical       16.632000       7    116.424000  
+AOI31X1            typical       16.632000       3     49.896000  
+AOI32X1            typical       23.284800       1     23.284800  
+AOI211X1           typical       16.632000       4     66.528000  
+AOI222X1           typical       26.611200       1     26.611200  
+BUFX3              typical       13.305600       3     39.916800  
+DFFRHQX1           typical       69.854401      84   5867.769653  n
+INVX1              typical        6.652800     123    818.294410  
+NAND2BX1           typical       13.305600       2     26.611200  
+NAND2X1            typical        9.979200      46    459.043217  
+NAND3BX1           typical       16.632000       1     16.632000  
+NAND3X1            typical       13.305600      26    345.945604  
+NAND4X1            typical       16.632000       4     66.528000  
+NOR2BX1            typical       13.305600       6     79.833601  
+NOR2X1             typical        9.979200      77    768.398428  
+NOR3X1             typical       13.305600      18    239.500803  
+NOR4X1             typical       19.958401       1     19.958401  
+OAI2BB1X1          typical       16.632000       8    133.056000  
+OAI2BB2X1          typical       23.284800      38    884.822384  
+OAI21XL            typical       13.305600      11    146.361602  
+OAI22X1            typical       19.958401      26    518.918419  
+OAI31X1            typical       19.958401       2     39.916801  
+OAI32X1            typical       23.284800       1     23.284800  
+OAI211X1           typical       19.958401      22    439.084816  
+OR2X1              typical       13.305600       6     79.833601  
+OR3XL              typical       16.632000       2     33.264000  
+OR4X2              typical       19.958401       1     19.958401  
+XNOR2X1            typical       26.611200       5    133.056002  
+XOR2X1             typical       26.611200       4    106.444801  
+-----------------------------------------------------------------------------
+Total 33 references                                 12241.152152
+1

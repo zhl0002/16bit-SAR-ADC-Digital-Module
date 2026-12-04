@@ -1,0 +1,109 @@
+ 
+****************************************
+Report : qor
+Design : adc_digital_top
+Version: W-2024.09-SP3
+Date   : Thu Dec  3 23:52:35 2026
+****************************************
+
+
+  Timing Path Group 'analog_in_clk'
+  -----------------------------------
+  Levels of Logic:               0.00
+  Critical Path Length:          0.38
+  Critical Path Slack:           8.62
+  Critical Path Clk Period:     20.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Timing Path Group 'dig_clk'
+  -----------------------------------
+  Levels of Logic:              13.00
+  Critical Path Length:          3.46
+  Critical Path Slack:           6.41
+  Critical Path Clk Period:     10.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Timing Path Group 'sar_capture_event'
+  -----------------------------------
+  Levels of Logic:               2.00
+  Critical Path Length:          1.74
+  Critical Path Slack:          98.02
+  Critical Path Clk Period:    100.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:          3
+  Hierarchical Port Count:        162
+  Leaf Cell Count:               1371
+  Buf/Inv Cell Count:             295
+  Buf Cell Count:                   5
+  Inv Cell Count:                 290
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:      1091
+  Sequential Cell Count:          280
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:    15261.523380
+  Noncombinational Area: 19565.884964
+  Buf/Inv Area:           1995.840025
+  Total Buffer Area:            66.53
+  Total Inverter Area:        1929.31
+  Macro/Black Box Area:      0.000000
+  Net Area:                  0.000000
+  -----------------------------------
+  Cell Area:             34827.408344
+  Design Area:           34827.408344
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:          1423
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: songmingjun
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    0.71
+  Logic Optimization:                  0.77
+  Mapping Optimization:                0.56
+  -----------------------------------------
+  Overall Compile Time:                3.26
+  Overall Compile Wall Clock Time:     3.81
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+
+  Design (Hold)  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+  --------------------------------------------------------------------
+
+
+1
