@@ -1,0 +1,30 @@
+                               OVERALL COMPARISON RESULTS
+
+
+
+                         #       ###################       _   _   
+                        #        #                 #       *   *   
+                   #   #         #     CORRECT     #         |     
+                    # #          #                 #       \___/  
+                     #           ###################               
+
+
+
+
+NUMBERS OF OBJECTS AFTER TRANSFORMATION
+---------------------------------------
+
+                Layout    Source         Component Type
+                ------    ------         --------------
+ Ports:             49        49
+
+ Nets:             994       994
+
+   Total Inst:       1479       1479            0            0
+ala_logic 1000
+SHORT 1.  scan_out - search_sum_o[4] in ala_logic
+7 7 6 Dec  3 19:46:12 2026
+2 Shorted texts: 
+"scan_out" at (0.357, 4.960) on layer "M3" SN 1
+"search_sum_o[4]" at (0.357, 15.600) on layer "M3" SN 12
+*.CONNECT scan_out search_sum_o[4]

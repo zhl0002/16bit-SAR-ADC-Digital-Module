@@ -1,0 +1,30 @@
+                               OVERALL COMPARISON RESULTS
+
+
+
+                         #       ###################       _   _   
+                        #        #                 #       *   *   
+                   #   #         #     CORRECT     #         |     
+                    # #          #                 #       \___/  
+                     #           ###################               
+
+
+
+
+NUMBERS OF OBJECTS AFTER TRANSFORMATION
+---------------------------------------
+
+                Layout    Source         Component Type
+                ------    ------         --------------
+ Ports:             97        97
+
+ Nets:            1679      1679
+
+   Total Inst:       2467       2467            0            0
+cali_logic 1000
+SHORT 1.  scan_out - timeout_o in cali_logic
+7 7 6 Dec  3 19:46:12 2026
+2 Shorted texts: 
+"scan_out" at (0.357, 3.280) on layer "M3" SN 1
+"timeout_o" at (0.357, 9.440) on layer "M3" SN 11
+*.CONNECT scan_out timeout_o

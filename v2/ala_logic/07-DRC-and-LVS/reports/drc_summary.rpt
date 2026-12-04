@@ -1,0 +1,11 @@
+TOTAL DRC RuleChecks Executed:   421
+TOTAL DRC Results Generated:     859 (983)
+RULECHECK GT_12 ............. TOTAL Result Count = 1   (1)
+RULECHECK M1_7 .............. TOTAL Result Count = 1   (1)
+RULECHECK M2_7 .............. TOTAL Result Count = 1   (1)
+RULECHECK M3_7 .............. TOTAL Result Count = 1   (1)
+RULECHECK M4_7 .............. TOTAL Result Count = 1   (1)
+RULECHECK M5_7 .............. TOTAL Result Count = 1   (1)
+RULECHECK MT_6 .............. TOTAL Result Count = 1   (1)
+RULECHECK BD_1 .............. TOTAL Result Count = 3   (11)
+RULECHECK BD_2a ............. TOTAL Result Count = 849 (965)
