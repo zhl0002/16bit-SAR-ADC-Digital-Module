@@ -1,0 +1,14 @@
+LAYOUT PATH "layout.gds"
+LAYOUT SYSTEM GDSII
+LAYOUT PRIMARY "adc_digital_top"
+SOURCE PATH "source.cdl"
+SOURCE SYSTEM SPICE
+SOURCE PRIMARY "adc_digital_top"
+SOURCE CASE YES
+MASK SVDB DIRECTORY "svdb" XRC
+LVS REPORT "lvs.report"
+PEX NETLIST "adc_digital_top_xrc_pt.spef" SPEF PRIMETIME SOURCENAMES NOINSTANCEX
+INCLUDE "lvs_for_xrc.svrf"
+INCLUDE "/home/yian/PDK/SMIC18_DIGITAL/technology/Calibre/rcx/rules.C"
+INCLUDE "/home/yian/PDK/SMIC18_DIGITAL/technology/Calibre/rcx/rules.R"
+INCLUDE "/home/yian/PDK/SMIC18_DIGITAL/technology/Calibre/rcx/rules.S"

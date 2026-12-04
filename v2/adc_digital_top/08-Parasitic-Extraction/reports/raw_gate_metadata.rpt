@@ -1,0 +1,8 @@
+LVS completed. CORRECT. See report file: lvs.report
+*DESIGN "ADC_DIGITAL_TOP"
+*C_UNIT 1 PF
+*R_UNIT 1 OHM
+Raw D_NET: 1470
+    error nets =             0
+                        xRC Warnings  =  5
+                          xRC Errors  =  0
