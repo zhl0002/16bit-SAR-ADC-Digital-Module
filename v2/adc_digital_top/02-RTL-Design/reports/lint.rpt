@@ -1,0 +1,2136 @@
+
+HAS_ALA=0
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 60
+  Null statement is used in following verilog source.
+  Source info:             @(negedge cal_clk);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 70
+  Null statement is used in following verilog source.
+  Source info:             @(negedge ala_clk);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 76
+  Null statement is used in following verilog source.
+  Source info:         @(negedge clk_dig);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 83
+  Null statement is used in following verilog source.
+  Source info:         do @(negedge clk_dig); while (!valid);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 89
+  Null statement is used in following verilog source.
+  Source info:             @(negedge clk_dig);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 105
+  Null statement is used in following verilog source.
+  Source info:         wait (trial_req === 1'b0);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 106
+  Null statement is used in following verilog source.
+  Source info:         repeat (3) @(negedge clk_dig);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 112
+  Null statement is used in following verilog source.
+  Source info:         repeat (5) @(negedge clk_dig);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 118
+  Null statement is used in following verilog source.
+  Source info:         @(negedge clk_dig);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 122
+  Null statement is used in following verilog source.
+  Source info:         repeat (4) @(negedge clk_dig);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 138
+  Null statement is used in following verilog source.
+  Source info:             @(negedge clk_dig);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 150
+  Null statement is used in following verilog source.
+  Source info:         repeat (4) @(negedge clk_dig);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 206
+  Null statement is used in following verilog source.
+  Source info:         @(negedge clk_dig);
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 14
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: clk_dig = 0;
+  Expression: clk_dig
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 15
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: clk_in = 0;
+  Expression: clk_in
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 19
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 1;
+  Expression: rst_n
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 20
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmd_toggle = 0;
+  Expression: cmd_toggle
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 21
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 8-bit LHS target:
+  Source info: cmd = 0;
+  Expression: cmd
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 22
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: srm_reset = 0;
+  Expression: srm_reset
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 23
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: set19 = 0;
+  Expression: set19
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 24
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: raw_code = 0;
+  Expression: raw_code
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 25
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 0;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 26
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_result = 1;
+  Expression: cmp_result
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 27
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: trial_done = 0;
+  Expression: trial_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 28
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: trial_fail = 0;
+  Expression: trial_fail
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 29
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: allow_cali_response = 1;
+  Expression: allow_cali_response
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 30
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: allow_ala_response = 1;
+  Expression: allow_ala_response
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 58
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_result = 0;
+  Expression: cmp_result
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 59
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 1;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 61
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 0;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 68
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_result = 1;
+  Expression: cmp_result
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 69
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 1;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 71
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 0;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 149
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 0;
+  Expression: rst_n
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 152
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 1;
+  Expression: rst_n
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 165
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: allow_cali_response = 0;
+  Expression: allow_cali_response
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 169
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: allow_cali_response = 1;
+  Expression: allow_cali_response
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 182
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 1;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 183
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 0;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 198
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: allow_ala_response = 0;
+  Expression: allow_ala_response
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 207
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 0;
+  Expression: rst_n
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 82
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 48-bit LHS target:
+  Source info: words = 0;
+  Expression: words
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 110
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: trial_done = 0;
+  Expression: trial_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 111
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: trial_fail = 0;
+  Expression: trial_fail
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 119
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: set19 = 0;
+  Expression: set19
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 120
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: srm_reset = 1;
+  Expression: srm_reset
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 121
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: srm_reset = 0;
+  Expression: srm_reset
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 124
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 1;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 125
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: set19 = 1;
+  Expression: set19
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 126
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 0;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 107
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cali_en_meta_q <= 1;
+  Expression: cali_en_meta_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 108
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cali_en_o <= 1;
+  Expression: cali_en_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 117
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: epoch_q <= 0;
+  Expression: epoch_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 125
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: sar_seen_q <= 0;
+  Expression: sar_seen_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 127
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: sar_seen_q <= 1;
+  Expression: sar_seen_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 132
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: raw_toggle_q <= 0;
+  Expression: raw_toggle_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 133
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: raw_bits_q <= 0;
+  Expression: raw_bits_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 134
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: packet_epoch_q <= 0;
+  Expression: packet_epoch_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 146
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: raw_seen_q <= 0;
+  Expression: raw_seen_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 160
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 12-bit LHS target:
+  Source info: mode_wait_q <= 0;
+  Expression: mode_wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 161
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cali_en_req_q <= 1;
+  Expression: cali_en_req_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 162
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cal_req_trial_o <= 1;
+  Expression: cal_req_trial_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 163
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: run_q <= 0;
+  Expression: run_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 164
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: ala_enable_q <= 0;
+  Expression: ala_enable_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 165
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: meas_start_q <= 0;
+  Expression: meas_start_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 166
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 8-bit LHS target:
+  Source info: reply_cmd_q <= 0;
+  Expression: reply_cmd_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 167
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 3-bit LHS target:
+  Source info: reply_error_q <= 0;
+  Expression: reply_error_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 169
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: meas_start_q <= 0;
+  Expression: meas_start_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 176
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 3-bit LHS target:
+  Source info: reply_error_q <= 0;
+  Expression: reply_error_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 179
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: run_q <= 0;
+  Expression: run_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 180
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cali_en_req_q <= 1;
+  Expression: cali_en_req_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 181
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cal_req_trial_o <= 1;
+  Expression: cal_req_trial_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 185
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: meas_start_q <= 1;
+  Expression: meas_start_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 188
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: run_q <= 0;
+  Expression: run_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 190
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cali_en_req_q <= 0;
+  Expression: cali_en_req_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 191
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cal_req_trial_o <= 1;
+  Expression: cal_req_trial_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 214
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cal_req_trial_o <= 0;
+  Expression: cal_req_trial_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 219
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cali_en_req_q <= 1;
+  Expression: cali_en_req_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 230
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cali_en_req_q <= 1;
+  Expression: cali_en_req_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 231
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cal_req_trial_o <= 1;
+  Expression: cal_req_trial_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 239
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: run_q <= 1;
+  Expression: run_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 304
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: frame_bits_q <= 0;
+  Expression: frame_bits_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 305
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_valid_q <= 0;
+  Expression: frame_valid_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 306
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_ala_q <= 0;
+  Expression: frame_ala_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 307
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_fault_q <= 0;
+  Expression: frame_fault_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 308
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: ala_pending_q <= 0;
+  Expression: ala_pending_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 309
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_overrun_o <= 0;
+  Expression: frame_overrun_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 311
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_valid_q <= 0;
+  Expression: frame_valid_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 312
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: ala_pending_q <= 0;
+  Expression: ala_pending_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 315
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_valid_q <= 0;
+  Expression: frame_valid_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 317
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_overrun_o <= 1;
+  Expression: frame_overrun_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 321
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_fault_q <= 0;
+  Expression: frame_fault_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 322
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_ala_q <= 0;
+  Expression: frame_ala_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 325
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_valid_q <= 1;
+  Expression: frame_valid_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 328
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: ala_pending_q <= 0;
+  Expression: ala_pending_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 339
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmd_meta_q <= 0;
+  Expression: cmd_meta_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 340
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmd_sync_q <= 0;
+  Expression: cmd_sync_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 341
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmd_seen_q <= 0;
+  Expression: cmd_seen_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 342
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 2-bit LHS target:
+  Source info: tx_remaining_q <= 0;
+  Expression: tx_remaining_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 343
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: tx_first_q <= 0;
+  Expression: tx_first_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 344
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 48-bit LHS target:
+  Source info: tx_words_q <= 0;
+  Expression: tx_words_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 352
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: tx_first_q <= 0;
+  Expression: tx_first_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 356
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 2-bit LHS target:
+  Source info: tx_remaining_q <= 2;
+  Expression: tx_remaining_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 357
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: tx_first_q <= 1;
+  Expression: tx_first_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 365
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: tx_first_q <= 1;
+  Expression: tx_first_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 61
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= 0;
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 62
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 5-bit LHS target:
+  Source info: bit_q <= 0;
+  Expression: bit_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 63
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 5-bit LHS target:
+  Source info: target_q <= 0;
+  Expression: target_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 64
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: reverse_q <= 0;
+  Expression: reverse_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 65
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: decision_q <= 0;
+  Expression: decision_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 66
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: on_q <= 0;
+  Expression: on_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 67
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: negative_q <= 0;
+  Expression: negative_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 68
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done_o <= 0;
+  Expression: done_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 69
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: timeout_o <= 0;
+  Expression: timeout_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 70
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 17-bit LHS target:
+  Source info: code_o <= 0;
+  Expression: code_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 72
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done_o <= 0;
+  Expression: done_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 84
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 17-bit LHS target:
+  Source info: code_o <= 0;
+  Expression: code_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 85
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: timeout_o <= 0;
+  Expression: timeout_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 88
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (SAMPLE_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 97
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: on_q[target_q] <= 1;
+  Expression: on_q[target_q]
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 100
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: on_q[17] <= 1;
+  Expression: on_q[17]
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 104
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: on_q[18] <= 1;
+  Expression: on_q[18]
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 107
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (SETTLE_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 113
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: timeout_o <= 1;
+  Expression: timeout_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 114
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: on_q <= 0;
+  Expression: on_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 115
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (REST_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 118
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (CMP_TIMEOUT - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 126
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (CMP_TIMEOUT - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 129
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: timeout_o <= 1;
+  Expression: timeout_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 130
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: on_q <= 0;
+  Expression: on_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 131
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (REST_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 138
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: on_q[bit_q] <= 1;
+  Expression: on_q[bit_q]
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 142
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: on_q <= 0;
+  Expression: on_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 143
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (REST_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 146
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (SETTLE_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 151
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: timeout_o <= 1;
+  Expression: timeout_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 152
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: on_q <= 0;
+  Expression: on_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 153
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (REST_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 158
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: negative_q[bit_q] <= 1;
+  Expression: negative_q[bit_q]
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 159
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (SETTLE_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 164
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done_o <= 1;
+  Expression: done_o
+
+
+HAS_ALA=1
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 60
+  Null statement is used in following verilog source.
+  Source info:             @(negedge cal_clk);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 70
+  Null statement is used in following verilog source.
+  Source info:             @(negedge ala_clk);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 76
+  Null statement is used in following verilog source.
+  Source info:         @(negedge clk_dig);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 83
+  Null statement is used in following verilog source.
+  Source info:         do @(negedge clk_dig); while (!valid);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 89
+  Null statement is used in following verilog source.
+  Source info:             @(negedge clk_dig);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 105
+  Null statement is used in following verilog source.
+  Source info:         wait (trial_req === 1'b0);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 106
+  Null statement is used in following verilog source.
+  Source info:         repeat (3) @(negedge clk_dig);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 112
+  Null statement is used in following verilog source.
+  Source info:         repeat (5) @(negedge clk_dig);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 118
+  Null statement is used in following verilog source.
+  Source info:         @(negedge clk_dig);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 122
+  Null statement is used in following verilog source.
+  Source info:         repeat (4) @(negedge clk_dig);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 138
+  Null statement is used in following verilog source.
+  Source info:             @(negedge clk_dig);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 150
+  Null statement is used in following verilog source.
+  Source info:         repeat (4) @(negedge clk_dig);
+
+Lint-[NS] Null statement
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 206
+  Null statement is used in following verilog source.
+  Source info:         @(negedge clk_dig);
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 48
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: wait_q <= 0;
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 49
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: index_q <= 0;
+  Expression: index_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 50
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: previous_q <= 0;
+  Expression: previous_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 51
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: averaging_q <= 0;
+  Expression: averaging_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 52
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: down_q <= 0;
+  Expression: down_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 53
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: up_q <= 0;
+  Expression: up_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 54
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 5-bit LHS target:
+  Source info: search_sum_o <= 0;
+  Expression: search_sum_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 55
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 5-bit LHS target:
+  Source info: avg_sum_o <= 0;
+  Expression: avg_sum_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 56
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: avg_count_o <= 0;
+  Expression: avg_count_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 57
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done_o <= 0;
+  Expression: done_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 58
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: fault_o <= 0;
+  Expression: fault_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 60
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done_o <= 0;
+  Expression: done_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 65
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done_o <= 1;
+  Expression: done_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 66
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: fault_o <= 1;
+  Expression: fault_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 71
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: index_q <= 0;
+  Expression: index_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 72
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: averaging_q <= 0;
+  Expression: averaging_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 73
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: down_q <= 0;
+  Expression: down_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 74
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: up_q <= 0;
+  Expression: up_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 75
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 5-bit LHS target:
+  Source info: search_sum_o <= 0;
+  Expression: search_sum_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 76
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 5-bit LHS target:
+  Source info: avg_sum_o <= 0;
+  Expression: avg_sum_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 77
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: avg_count_o <= 0;
+  Expression: avg_count_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 80
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: wait_q <= (SETTLE_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 89
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: wait_q <= (CMP_TIMEOUT - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 101
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: wait_q <= (CMP_TIMEOUT - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 105
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done_o <= 1;
+  Expression: done_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 106
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: fault_o <= 1;
+  Expression: fault_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 114
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: averaging_q <= 1;
+  Expression: averaging_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 119
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: wait_q <= (SETTLE_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 126
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done_o <= 1;
+  Expression: done_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/ala_logic.v, 127
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: fault_o <= 1;
+  Expression: fault_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 14
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: clk_dig = 0;
+  Expression: clk_dig
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 15
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: clk_in = 0;
+  Expression: clk_in
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 19
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 1;
+  Expression: rst_n
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 20
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmd_toggle = 0;
+  Expression: cmd_toggle
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 21
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 8-bit LHS target:
+  Source info: cmd = 0;
+  Expression: cmd
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 22
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: srm_reset = 0;
+  Expression: srm_reset
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 23
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: set19 = 0;
+  Expression: set19
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 24
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: raw_code = 0;
+  Expression: raw_code
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 25
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 0;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 26
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_result = 1;
+  Expression: cmp_result
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 27
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: trial_done = 0;
+  Expression: trial_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 28
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: trial_fail = 0;
+  Expression: trial_fail
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 29
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: allow_cali_response = 1;
+  Expression: allow_cali_response
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 30
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: allow_ala_response = 1;
+  Expression: allow_ala_response
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 58
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_result = 0;
+  Expression: cmp_result
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 59
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 1;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 61
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 0;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 68
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_result = 1;
+  Expression: cmp_result
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 69
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 1;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 71
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 0;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 149
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 0;
+  Expression: rst_n
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 152
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 1;
+  Expression: rst_n
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 165
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: allow_cali_response = 0;
+  Expression: allow_cali_response
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 169
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: allow_cali_response = 1;
+  Expression: allow_cali_response
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 182
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 1;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 183
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 0;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 198
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: allow_ala_response = 0;
+  Expression: allow_ala_response
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 207
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 0;
+  Expression: rst_n
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 82
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 48-bit LHS target:
+  Source info: words = 0;
+  Expression: words
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 110
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: trial_done = 0;
+  Expression: trial_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 111
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: trial_fail = 0;
+  Expression: trial_fail
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 119
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: set19 = 0;
+  Expression: set19
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 120
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: srm_reset = 1;
+  Expression: srm_reset
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 121
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: srm_reset = 0;
+  Expression: srm_reset
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 124
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 1;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 125
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: set19 = 1;
+  Expression: set19
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/tb/tb_adc_digital_top.sv, 126
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 0;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 107
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cali_en_meta_q <= 1;
+  Expression: cali_en_meta_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 108
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cali_en_o <= 1;
+  Expression: cali_en_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 117
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: epoch_q <= 0;
+  Expression: epoch_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 125
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: sar_seen_q <= 0;
+  Expression: sar_seen_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 127
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: sar_seen_q <= 1;
+  Expression: sar_seen_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 132
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: raw_toggle_q <= 0;
+  Expression: raw_toggle_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 133
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: raw_bits_q <= 0;
+  Expression: raw_bits_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 134
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: packet_epoch_q <= 0;
+  Expression: packet_epoch_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 146
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: raw_seen_q <= 0;
+  Expression: raw_seen_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 160
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 12-bit LHS target:
+  Source info: mode_wait_q <= 0;
+  Expression: mode_wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 161
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cali_en_req_q <= 1;
+  Expression: cali_en_req_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 162
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cal_req_trial_o <= 1;
+  Expression: cal_req_trial_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 163
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: run_q <= 0;
+  Expression: run_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 164
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: ala_enable_q <= 0;
+  Expression: ala_enable_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 165
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: meas_start_q <= 0;
+  Expression: meas_start_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 166
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 8-bit LHS target:
+  Source info: reply_cmd_q <= 0;
+  Expression: reply_cmd_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 167
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 3-bit LHS target:
+  Source info: reply_error_q <= 0;
+  Expression: reply_error_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 169
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: meas_start_q <= 0;
+  Expression: meas_start_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 176
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 3-bit LHS target:
+  Source info: reply_error_q <= 0;
+  Expression: reply_error_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 179
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: run_q <= 0;
+  Expression: run_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 180
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cali_en_req_q <= 1;
+  Expression: cali_en_req_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 181
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cal_req_trial_o <= 1;
+  Expression: cal_req_trial_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 185
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: meas_start_q <= 1;
+  Expression: meas_start_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 188
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: run_q <= 0;
+  Expression: run_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 190
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cali_en_req_q <= 0;
+  Expression: cali_en_req_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 191
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cal_req_trial_o <= 1;
+  Expression: cal_req_trial_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 214
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cal_req_trial_o <= 0;
+  Expression: cal_req_trial_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 219
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cali_en_req_q <= 1;
+  Expression: cali_en_req_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 230
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cali_en_req_q <= 1;
+  Expression: cali_en_req_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 231
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cal_req_trial_o <= 1;
+  Expression: cal_req_trial_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 239
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: run_q <= 1;
+  Expression: run_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 304
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: frame_bits_q <= 0;
+  Expression: frame_bits_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 305
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_valid_q <= 0;
+  Expression: frame_valid_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 306
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_ala_q <= 0;
+  Expression: frame_ala_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 307
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_fault_q <= 0;
+  Expression: frame_fault_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 308
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: ala_pending_q <= 0;
+  Expression: ala_pending_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 309
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_overrun_o <= 0;
+  Expression: frame_overrun_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 311
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_valid_q <= 0;
+  Expression: frame_valid_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 312
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: ala_pending_q <= 0;
+  Expression: ala_pending_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 315
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_valid_q <= 0;
+  Expression: frame_valid_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 317
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_overrun_o <= 1;
+  Expression: frame_overrun_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 321
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_fault_q <= 0;
+  Expression: frame_fault_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 322
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_ala_q <= 0;
+  Expression: frame_ala_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 325
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: frame_valid_q <= 1;
+  Expression: frame_valid_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 328
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: ala_pending_q <= 0;
+  Expression: ala_pending_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 339
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmd_meta_q <= 0;
+  Expression: cmd_meta_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 340
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmd_sync_q <= 0;
+  Expression: cmd_sync_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 341
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmd_seen_q <= 0;
+  Expression: cmd_seen_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 342
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 2-bit LHS target:
+  Source info: tx_remaining_q <= 0;
+  Expression: tx_remaining_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 343
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: tx_first_q <= 0;
+  Expression: tx_first_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 344
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 48-bit LHS target:
+  Source info: tx_words_q <= 0;
+  Expression: tx_words_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 352
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: tx_first_q <= 0;
+  Expression: tx_first_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 356
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 2-bit LHS target:
+  Source info: tx_remaining_q <= 2;
+  Expression: tx_remaining_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 357
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: tx_first_q <= 1;
+  Expression: tx_first_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/adc_digital_top.v, 365
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: tx_first_q <= 1;
+  Expression: tx_first_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 61
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= 0;
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 62
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 5-bit LHS target:
+  Source info: bit_q <= 0;
+  Expression: bit_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 63
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 5-bit LHS target:
+  Source info: target_q <= 0;
+  Expression: target_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 64
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: reverse_q <= 0;
+  Expression: reverse_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 65
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: decision_q <= 0;
+  Expression: decision_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 66
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: on_q <= 0;
+  Expression: on_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 67
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: negative_q <= 0;
+  Expression: negative_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 68
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done_o <= 0;
+  Expression: done_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 69
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: timeout_o <= 0;
+  Expression: timeout_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 70
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 17-bit LHS target:
+  Source info: code_o <= 0;
+  Expression: code_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 72
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done_o <= 0;
+  Expression: done_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 84
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 17-bit LHS target:
+  Source info: code_o <= 0;
+  Expression: code_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 85
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: timeout_o <= 0;
+  Expression: timeout_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 88
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (SAMPLE_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 97
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: on_q[target_q] <= 1;
+  Expression: on_q[target_q]
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 100
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: on_q[17] <= 1;
+  Expression: on_q[17]
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 104
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: on_q[18] <= 1;
+  Expression: on_q[18]
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 107
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (SETTLE_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 113
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: timeout_o <= 1;
+  Expression: timeout_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 114
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: on_q <= 0;
+  Expression: on_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 115
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (REST_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 118
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (CMP_TIMEOUT - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 126
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (CMP_TIMEOUT - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 129
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: timeout_o <= 1;
+  Expression: timeout_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 130
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: on_q <= 0;
+  Expression: on_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 131
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (REST_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 138
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: on_q[bit_q] <= 1;
+  Expression: on_q[bit_q]
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 142
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: on_q <= 0;
+  Expression: on_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 143
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (REST_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 146
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (SETTLE_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 151
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: timeout_o <= 1;
+  Expression: timeout_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 152
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 20-bit LHS target:
+  Source info: on_q <= 0;
+  Expression: on_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 153
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (REST_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 158
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: negative_q[bit_q] <= 1;
+  Expression: negative_q[bit_q]
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 159
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: wait_q <= (SETTLE_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/RTL/rtl/cali_logic.v, 164
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done_o <= 1;
+  Expression: done_o
+

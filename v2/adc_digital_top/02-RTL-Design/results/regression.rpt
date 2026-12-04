@@ -1,0 +1,6 @@
+
+HAS_ALA=0
+PASS adc_digital_top HAS_ALA=0 replies=8 frames=2 cal_requests=7 ala_requests=0
+
+HAS_ALA=1
+PASS adc_digital_top HAS_ALA=1 replies=8 frames=4 cal_requests=7 ala_requests=11

@@ -1,6 +1,6 @@
 `timescale 1ns/1ps
 module adc_digital_top #(
-    parameter HAS_ALA = 1'b0,
+    parameter HAS_ALA = 1'b1,
     parameter [15:0] CAL_SAMPLE_CYCLES = 9,
     parameter [15:0] CAL_SETTLE_CYCLES = 4,
     parameter [15:0] ALA_SETTLE_CYCLES = 1
