@@ -3,18 +3,10 @@ Report : global_timing
 	-format { narrow }
 Design : adc_digital_top
 Version: W-2024.09-SP3
-Date   : Fri Dec  4 00:12:56 2026
+Date   : Fri Dec  4 00:50:59 2026
 ****************************************
 
 No setup violations found.
 
-Hold violations
----------------------------------------------------------
-         Total  reg->reg   in->reg  reg->out   in->out
----------------------------------------------------------
-WNS    -0.2458    0.0000   -0.2458    0.0000    0.0000
-TNS    -5.3186    0.0000   -5.3186    0.0000    0.0000
-NUM         35         0        35         0         0
----------------------------------------------------------
-
+No hold violations found.
 1

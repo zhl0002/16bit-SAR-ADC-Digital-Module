@@ -7,8 +7,230 @@ Report : timing
 	-sort_by slack
 Design : adc_digital_top
 Version: W-2024.09-SP3
-Date   : Fri Dec  4 00:12:56 2026
+Date   : Fri Dec  4 00:50:59 2026
 ****************************************
+
+
+  Startpoint: cmd_pins_i[6]
+               (input port clocked by dig_clk)
+  Endpoint: meas_start_q_reg
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock network delay (propagated)                      0.0000     0.0000
+  input external delay                                  0.0000     0.0000 f
+  cmd_pins_i[6] (in)                                    0.0000 &   0.0000 f
+  U671/Y (NAND4X1)                                      0.1104 &   0.1104 r
+  U670/Y (NOR2X1)                                       0.0548 &   0.1652 f
+  HOLD_ECO_6/Y (DLY1X1)                                 0.1933 &   0.3585 f
+  meas_start_q_reg/D (SDFFRHQXL)                        0.0001 &   0.3586 f
+  data arrival time                                                0.3586
+
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_dig_i (in)                                        0.0000 &   0.0000 r
+  ZCTSINV_12_299/Y (INVX4)                              0.0284 &   0.0284 f
+  U686/Y (MXI2X4)                                       0.0757 &   0.1041 r
+  ZCTSBUF_14772_297/Y (BUFX12)                          0.1618 &   0.2659 r
+  ZCTSBUF_4833_291/Y (BUFX16)                           0.1363 &   0.4022 r
+  meas_start_q_reg/CK (SDFFRHQXL)                       0.0052 &   0.4074 r
+  clock reconvergence pessimism                         0.0000     0.4074
+  library hold time                                    -0.0744     0.3330
+  data required time                                               0.3330
+  ------------------------------------------------------------------------------
+  data required time                                               0.3330
+  data arrival time                                               -0.3586
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0256
+
+
+  Startpoint: cmd_pins_i[6]
+               (input port clocked by dig_clk)
+  Endpoint: cmd_state_q_reg[2]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock network delay (propagated)                      0.0000     0.0000
+  input external delay                                  0.0000     0.0000 r
+  cmd_pins_i[6] (in)                                    0.0000 &   0.0000 r
+  U671/Y (NAND4X1)                                      0.1015 &   0.1015 f
+  U643/Y (NAND2X1)                                      0.1085 &   0.2100 r
+  U636/Y (NOR2X1)                                       0.0592 &   0.2692 f
+  U408/Y (INVX1)                                        0.0570 &   0.3262 r
+  U405/Y (AOI21X1)                                      0.0605 &   0.3868 f
+  cmd_state_q_reg[2]/D (SDFFRHQXL)                      0.0001 &   0.3868 f
+  data arrival time                                                0.3868
+
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_dig_i (in)                                        0.0000 &   0.0000 r
+  ZCTSINV_12_299/Y (INVX4)                              0.0284 &   0.0284 f
+  U686/Y (MXI2X4)                                       0.0757 &   0.1041 r
+  ZCTSBUF_14772_297/Y (BUFX12)                          0.1618 &   0.2659 r
+  ZCTSBUF_4833_291/Y (BUFX16)                           0.1363 &   0.4022 r
+  cmd_state_q_reg[2]/CK (SDFFRHQXL)                     0.0063 &   0.4085 r
+  clock reconvergence pessimism                         0.0000     0.4085
+  library hold time                                    -0.0766     0.3319
+  data required time                                               0.3319
+  ------------------------------------------------------------------------------
+  data required time                                               0.3319
+  data arrival time                                               -0.3868
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0550
+
+
+  Startpoint: cmd_pins_i[0]
+               (input port clocked by dig_clk)
+  Endpoint: run_q_reg (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (propagated)       0.0000     0.0000
+  input external delay                   0.0000     0.0000 r
+  cmd_pins_i[0] (in)                     0.0000 &   0.0000 r
+  U642/Y (INVX1)                         0.0425 &   0.0425 f
+  U638/Y (NAND4X1)                       0.1137 &   0.1561 r
+  U481/Y (AOI21X1)                       0.0971 &   0.2532 f
+  U478/Y (OAI21XL)                       0.1327 &   0.3859 r
+  run_q_reg/D (SDFFRHQXL)                0.0001 &   0.3860 r
+  data arrival time                                 0.3860
+
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock source latency                   0.0000     0.0000
+  clk_dig_i (in)                         0.0000 &   0.0000 r
+  ZCTSINV_12_299/Y (INVX4)               0.0284 &   0.0284 f
+  U686/Y (MXI2X4)                        0.0757 &   0.1041 r
+  ZCTSBUF_14772_297/Y (BUFX12)           0.1618 &   0.2659 r
+  ZCTSBUF_4833_291/Y (BUFX16)            0.1363 &   0.4022 r
+  run_q_reg/CK (SDFFRHQXL)               0.0050 &   0.4072 r
+  clock reconvergence pessimism          0.0000     0.4072
+  library hold time                     -0.0784     0.3287
+  data required time                                0.3287
+  ---------------------------------------------------------------
+  data required time                                0.3287
+  data arrival time                                -0.3860
+  ---------------------------------------------------------------
+  slack (MET)                                       0.0572
+
+
+  Startpoint: cmd_pins_i[6]
+               (input port clocked by dig_clk)
+  Endpoint: reply_error_q_reg[1]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock network delay (propagated)                      0.0000     0.0000
+  input external delay                                  0.0000     0.0000 r
+  cmd_pins_i[6] (in)                                    0.0000 &   0.0000 r
+  U671/Y (NAND4X1)                                      0.1015 &   0.1015 f
+  U643/Y (NAND2X1)                                      0.1085 &   0.2100 r
+  U636/Y (NOR2X1)                                       0.0592 &   0.2692 f
+  U635/Y (NAND2X1)                                      0.0685 &   0.3377 r
+  U620/Y (MXI2X1)                                       0.0631 &   0.4008 f
+  reply_error_q_reg[1]/D (SDFFRHQXL)                    0.0000 &   0.4009 f
+  data arrival time                                                0.4009
+
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_dig_i (in)                                        0.0000 &   0.0000 r
+  ZCTSINV_12_299/Y (INVX4)                              0.0284 &   0.0284 f
+  U686/Y (MXI2X4)                                       0.0757 &   0.1041 r
+  ZCTSBUF_14772_297/Y (BUFX12)                          0.1618 &   0.2659 r
+  ZCTSBUF_4833_291/Y (BUFX16)                           0.1363 &   0.4022 r
+  reply_error_q_reg[1]/CK (SDFFRHQXL)                   0.0067 &   0.4089 r
+  clock reconvergence pessimism                         0.0000     0.4089
+  library hold time                                    -0.0760     0.3328
+  data required time                                               0.3328
+  ------------------------------------------------------------------------------
+  data required time                                               0.3328
+  data arrival time                                               -0.4009
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0680
+
+
+  Startpoint: cmd_pins_i[3]
+               (input port clocked by dig_clk)
+  Endpoint: reply_cmd_q_reg[3]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock network delay (propagated)                      0.0000     0.0000
+  input external delay                                  0.0000     0.0000 r
+  cmd_pins_i[3] (in)                                    0.0000 &   0.0000 r
+  U432/Y (MX2X1)                                        0.0940 &   0.0940 r
+  HOLD_ECO_30/Y (DLY2X1)                                0.3276 &   0.4216 r
+  reply_cmd_q_reg[3]/D (SDFFRHQXL)                      0.0001 &   0.4218 r
+  data arrival time                                                0.4218
+
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_dig_i (in)                                        0.0000 &   0.0000 r
+  ZCTSINV_12_299/Y (INVX4)                              0.0284 &   0.0284 f
+  U686/Y (MXI2X4)                                       0.0757 &   0.1041 r
+  ZCTSBUF_14772_297/Y (BUFX12)                          0.1618 &   0.2659 r
+  ZCTSBUF_4833_291/Y (BUFX16)                           0.1363 &   0.4022 r
+  reply_cmd_q_reg[3]/CK (SDFFRHQXL)                     0.0050 &   0.4072 r
+  clock reconvergence pessimism                         0.0000     0.4072
+  library hold time                                    -0.0785     0.3287
+  data required time                                               0.3287
+  ------------------------------------------------------------------------------
+  data required time                                               0.3287
+  data arrival time                                               -0.4218
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0931
+
+
+  Startpoint: cmp_done_i (input port clocked by dig_clk)
+  Endpoint: cdc_meta_q_reg[0]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock network delay (propagated)                      0.0000     0.0000
+  input external delay                                  0.0000     0.0000 f
+  cmp_done_i (in)                                       0.0000 &   0.0000 f
+  HOLD_ECO_2/Y (DLY3X1)                                 0.4232 &   0.4232 f
+  cdc_meta_q_reg[0]/D (SDFFRHQXL)                       0.0000 &   0.4232 f
+  data arrival time                                                0.4232
+
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_dig_i (in)                                        0.0000 &   0.0000 r
+  ZCTSINV_12_299/Y (INVX4)                              0.0284 &   0.0284 f
+  U686/Y (MXI2X4)                                       0.0757 &   0.1041 r
+  ZCTSBUF_14772_297/Y (BUFX12)                          0.1618 &   0.2659 r
+  ZCTSBUF_4833_291/Y (BUFX16)                           0.1363 &   0.4022 r
+  cdc_meta_q_reg[0]/CK (SDFFRHQXL)                      0.0042 &   0.4064 r
+  clock reconvergence pessimism                         0.0000     0.4064
+  library hold time                                    -0.0780     0.3284
+  data required time                                               0.3284
+  ------------------------------------------------------------------------------
+  data required time                                               0.3284
+  data arrival time                                               -0.4232
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0948
 
 
   Startpoint: cmd_toggle_i
@@ -24,99 +246,31 @@ Date   : Fri Dec  4 00:12:56 2026
   clock network delay (propagated)                      0.0000     0.0000
   input external delay                                  0.0000     0.0000 f
   cmd_toggle_i (in)                                     0.0000 &   0.0000 f
-  cmd_meta_q_reg/D (SDFFRHQXL)                          0.0001 &   0.0001 f
-  data arrival time                                                0.0001
+  HOLD_ECO_5/Y (DLY3X1)                                 0.4410 &   0.4410 f
+  cmd_meta_q_reg/D (SDFFRHQXL)                          0.0002 &   0.4412 f
+  data arrival time                                                0.4412
 
   clock dig_clk (rise edge)                             0.0000     0.0000
   clock source latency                                  0.0000     0.0000
   clk_dig_i (in)                                        0.0000 &   0.0000 r
-  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
-  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
-  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
-  cmd_meta_q_reg/CK (SDFFRHQXL)                         0.0087 &   0.3045 r
-  clock reconvergence pessimism                         0.0000     0.3045
-  library hold time                                    -0.0586     0.2459
-  data required time                                               0.2459
+  ZCTSINV_12_299/Y (INVX4)                              0.0284 &   0.0284 f
+  U686/Y (MXI2X4)                                       0.0757 &   0.1041 r
+  ZCTSBUF_14772_297/Y (BUFX12)                          0.1618 &   0.2659 r
+  ZCTSBUF_4833_291/Y (BUFX16)                           0.1363 &   0.4022 r
+  cmd_meta_q_reg/CK (SDFFRHQXL)                         0.0063 &   0.4085 r
+  clock reconvergence pessimism                         0.0000     0.4085
+  library hold time                                    -0.0816     0.3269
+  data required time                                               0.3269
   ------------------------------------------------------------------------------
-  data required time                                               0.2459
-  data arrival time                                               -0.0001
+  data required time                                               0.3269
+  data arrival time                                               -0.4412
   ------------------------------------------------------------------------------
-  slack (VIOLATED)                                                -0.2458
-
-
-  Startpoint: cmd_pins_i[5]
-               (input port clocked by dig_clk)
-  Endpoint: reply_cmd_q_reg[5]
-               (rising edge-triggered flip-flop clocked by dig_clk)
-  Path Group: dig_clk
-  Path Type: min
-
-  Point                                                   Incr       Path
-  ------------------------------------------------------------------------------
-  clock dig_clk (rise edge)                             0.0000     0.0000
-  clock network delay (propagated)                      0.0000     0.0000
-  input external delay                                  0.0000     0.0000 r
-  cmd_pins_i[5] (in)                                    0.0000 &   0.0000 r
-  U430/Y (MX2X1)                                        0.1099 &   0.1099 r
-  reply_cmd_q_reg[5]/D (SDFFRHQXL)                      0.0001 &   0.1099 r
-  data arrival time                                                0.1099
-
-  clock dig_clk (rise edge)                             0.0000     0.0000
-  clock source latency                                  0.0000     0.0000
-  clk_dig_i (in)                                        0.0000 &   0.0000 r
-  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
-  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
-  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
-  ZCTSBUF_4510_293/Y (BUFX12)                           0.1339 &   0.4297 r
-  reply_cmd_q_reg[5]/CK (SDFFRHQXL)                     0.0023 &   0.4321 r
-  clock reconvergence pessimism                         0.0000     0.4321
-  library hold time                                    -0.0770     0.3551
-  data required time                                               0.3551
-  ------------------------------------------------------------------------------
-  data required time                                               0.3551
-  data arrival time                                               -0.1099
-  ------------------------------------------------------------------------------
-  slack (VIOLATED)                                                -0.2452
-
-
-  Startpoint: cmd_pins_i[4]
-               (input port clocked by dig_clk)
-  Endpoint: reply_cmd_q_reg[4]
-               (rising edge-triggered flip-flop clocked by dig_clk)
-  Path Group: dig_clk
-  Path Type: min
-
-  Point                                                   Incr       Path
-  ------------------------------------------------------------------------------
-  clock dig_clk (rise edge)                             0.0000     0.0000
-  clock network delay (propagated)                      0.0000     0.0000
-  input external delay                                  0.0000     0.0000 r
-  cmd_pins_i[4] (in)                                    0.0000 &   0.0000 r
-  U431/Y (MX2X1)                                        0.1095 &   0.1095 r
-  reply_cmd_q_reg[4]/D (SDFFRHQXL)                      0.0001 &   0.1095 r
-  data arrival time                                                0.1095
-
-  clock dig_clk (rise edge)                             0.0000     0.0000
-  clock source latency                                  0.0000     0.0000
-  clk_dig_i (in)                                        0.0000 &   0.0000 r
-  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
-  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
-  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
-  ZCTSBUF_4510_293/Y (BUFX12)                           0.1339 &   0.4297 r
-  reply_cmd_q_reg[4]/CK (SDFFRHQXL)                     0.0019 &   0.4316 r
-  clock reconvergence pessimism                         0.0000     0.4316
-  library hold time                                    -0.0770     0.3547
-  data required time                                               0.3547
-  ------------------------------------------------------------------------------
-  data required time                                               0.3547
-  data arrival time                                               -0.1095
-  ------------------------------------------------------------------------------
-  slack (VIOLATED)                                                -0.2451
+  slack (MET)                                                      0.1143
 
 
   Startpoint: cmd_pins_i[1]
                (input port clocked by dig_clk)
-  Endpoint: reply_cmd_q_reg[1]
+  Endpoint: cali_en_req_q_reg
                (rising edge-triggered flip-flop clocked by dig_clk)
   Path Group: dig_clk
   Path Type: min
@@ -125,28 +279,32 @@ Date   : Fri Dec  4 00:12:56 2026
   ------------------------------------------------------------------------------
   clock dig_clk (rise edge)                             0.0000     0.0000
   clock network delay (propagated)                      0.0000     0.0000
-  input external delay                                  0.0000     0.0000 r
-  cmd_pins_i[1] (in)                                    0.0000 &   0.0000 r
-  U434/Y (MX2X1)                                        0.1098 &   0.1098 r
-  reply_cmd_q_reg[1]/D (SDFFRHQXL)                      0.0001 &   0.1099 r
-  data arrival time                                                0.1099
+  input external delay                                  0.0000     0.0000 f
+  cmd_pins_i[1] (in)                                    0.0000 &   0.0000 f
+  U646/Y (INVX1)                                        0.0650 &   0.0650 r
+  U638/Y (NAND4X1)                                      0.1142 &   0.1792 f
+  U637/Y (INVX1)                                        0.1257 &   0.3049 r
+  U495/Y (NOR3X1)                                       0.0575 &   0.3625 f
+  U493/Y (MXI2X1)                                       0.0820 &   0.4445 r
+  cali_en_req_q_reg/D (SDFFSXL)                         0.0000 &   0.4445 r
+  data arrival time                                                0.4445
 
   clock dig_clk (rise edge)                             0.0000     0.0000
   clock source latency                                  0.0000     0.0000
   clk_dig_i (in)                                        0.0000 &   0.0000 r
-  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
-  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
-  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
-  ZCTSBUF_4510_293/Y (BUFX12)                           0.1339 &   0.4297 r
-  reply_cmd_q_reg[1]/CK (SDFFRHQXL)                     0.0021 &   0.4319 r
-  clock reconvergence pessimism                         0.0000     0.4319
-  library hold time                                    -0.0770     0.3549
-  data required time                                               0.3549
+  ZCTSINV_12_299/Y (INVX4)                              0.0284 &   0.0284 f
+  U686/Y (MXI2X4)                                       0.0757 &   0.1041 r
+  ZCTSBUF_14772_297/Y (BUFX12)                          0.1618 &   0.2659 r
+  ZCTSBUF_4833_291/Y (BUFX16)                           0.1363 &   0.4022 r
+  cali_en_req_q_reg/CK (SDFFSXL)                        0.0052 &   0.4074 r
+  clock reconvergence pessimism                         0.0000     0.4074
+  library hold time                                    -0.0778     0.3296
+  data required time                                               0.3296
   ------------------------------------------------------------------------------
-  data required time                                               0.3549
-  data arrival time                                               -0.1099
+  data required time                                               0.3296
+  data arrival time                                               -0.4445
   ------------------------------------------------------------------------------
-  slack (VIOLATED)                                                -0.2450
+  slack (MET)                                                      0.1150
 
 
   Startpoint: trial_done_i
@@ -162,24 +320,26 @@ Date   : Fri Dec  4 00:12:56 2026
   clock network delay (propagated)                      0.0000     0.0000
   input external delay                                  0.0000     0.0000 f
   trial_done_i (in)                                     0.0000 &   0.0000 f
-  cdc_meta_q_reg[2]/D (SDFFRHQXL)                       0.0002 &   0.0002 f
-  data arrival time                                                0.0002
+  HOLD_ECO_3/Y (DLY3X1)                                 0.4548 &   0.4548 f
+  cdc_meta_q_reg[2]/D (SDFFRHQXL)                       0.0002 &   0.4550 f
+  data arrival time                                                0.4550
 
   clock dig_clk (rise edge)                             0.0000     0.0000
   clock source latency                                  0.0000     0.0000
   clk_dig_i (in)                                        0.0000 &   0.0000 r
-  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
-  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
-  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
-  cdc_meta_q_reg[2]/CK (SDFFRHQXL)                      0.0075 &   0.3033 r
-  clock reconvergence pessimism                         0.0000     0.3033
-  library hold time                                    -0.0587     0.2446
-  data required time                                               0.2446
+  ZCTSINV_12_299/Y (INVX4)                              0.0284 &   0.0284 f
+  U686/Y (MXI2X4)                                       0.0757 &   0.1041 r
+  ZCTSBUF_14772_297/Y (BUFX12)                          0.1618 &   0.2659 r
+  ZCTSBUF_4833_291/Y (BUFX16)                           0.1363 &   0.4022 r
+  cdc_meta_q_reg[2]/CK (SDFFRHQXL)                      0.0059 &   0.4080 r
+  clock reconvergence pessimism                         0.0000     0.4080
+  library hold time                                    -0.0841     0.3240
+  data required time                                               0.3240
   ------------------------------------------------------------------------------
-  data required time                                               0.2446
-  data arrival time                                               -0.0002
+  data required time                                               0.3240
+  data arrival time                                               -0.4550
   ------------------------------------------------------------------------------
-  slack (VIOLATED)                                                -0.2444
+  slack (MET)                                                      0.1310
 
 
   Startpoint: trial_fail_i
@@ -195,161 +355,26 @@ Date   : Fri Dec  4 00:12:56 2026
   clock network delay (propagated)                      0.0000     0.0000
   input external delay                                  0.0000     0.0000 f
   trial_fail_i (in)                                     0.0000 &   0.0000 f
-  cdc_meta_q_reg[3]/D (SDFFRHQXL)                       0.0003 &   0.0003 f
-  data arrival time                                                0.0003
+  HOLD_ECO_4/Y (DLY3X1)                                 0.4652 &   0.4652 f
+  cdc_meta_q_reg[3]/D (SDFFRHQXL)                       0.0003 &   0.4654 f
+  data arrival time                                                0.4654
 
   clock dig_clk (rise edge)                             0.0000     0.0000
   clock source latency                                  0.0000     0.0000
   clk_dig_i (in)                                        0.0000 &   0.0000 r
-  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
-  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
-  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
-  cdc_meta_q_reg[3]/CK (SDFFRHQXL)                      0.0072 &   0.3030 r
-  clock reconvergence pessimism                         0.0000     0.3030
-  library hold time                                    -0.0587     0.2443
-  data required time                                               0.2443
+  ZCTSINV_12_299/Y (INVX4)                              0.0284 &   0.0284 f
+  U686/Y (MXI2X4)                                       0.0757 &   0.1041 r
+  ZCTSBUF_14772_297/Y (BUFX12)                          0.1618 &   0.2659 r
+  ZCTSBUF_4833_291/Y (BUFX16)                           0.1363 &   0.4022 r
+  cdc_meta_q_reg[3]/CK (SDFFRHQXL)                      0.0058 &   0.4080 r
+  clock reconvergence pessimism                         0.0000     0.4080
+  library hold time                                    -0.0860     0.3220
+  data required time                                               0.3220
   ------------------------------------------------------------------------------
-  data required time                                               0.2443
-  data arrival time                                               -0.0003
+  data required time                                               0.3220
+  data arrival time                                               -0.4654
   ------------------------------------------------------------------------------
-  slack (VIOLATED)                                                -0.2440
-
-
-  Startpoint: cmp_done_i (input port clocked by dig_clk)
-  Endpoint: cdc_meta_q_reg[0]
-               (rising edge-triggered flip-flop clocked by dig_clk)
-  Path Group: dig_clk
-  Path Type: min
-
-  Point                                                   Incr       Path
-  ------------------------------------------------------------------------------
-  clock dig_clk (rise edge)                             0.0000     0.0000
-  clock network delay (propagated)                      0.0000     0.0000
-  input external delay                                  0.0000     0.0000 f
-  cmp_done_i (in)                                       0.0000 &   0.0000 f
-  cdc_meta_q_reg[0]/D (SDFFRHQXL)                       0.0010 &   0.0010 f
-  data arrival time                                                0.0010
-
-  clock dig_clk (rise edge)                             0.0000     0.0000
-  clock source latency                                  0.0000     0.0000
-  clk_dig_i (in)                                        0.0000 &   0.0000 r
-  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
-  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
-  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
-  cdc_meta_q_reg[0]/CK (SDFFRHQXL)                      0.0074 &   0.3032 r
-  clock reconvergence pessimism                         0.0000     0.3032
-  library hold time                                    -0.0594     0.2437
-  data required time                                               0.2437
-  ------------------------------------------------------------------------------
-  data required time                                               0.2437
-  data arrival time                                               -0.0010
-  ------------------------------------------------------------------------------
-  slack (VIOLATED)                                                -0.2427
-
-
-  Startpoint: cmp_p_i (input port clocked by dig_clk)
-  Endpoint: u_cali/decision_q_reg
-               (rising edge-triggered flip-flop clocked by dig_clk)
-  Path Group: dig_clk
-  Path Type: min
-
-  Point                                                   Incr       Path
-  ------------------------------------------------------------------------------
-  clock dig_clk (rise edge)                             0.0000     0.0000
-  clock network delay (propagated)                      0.0000     0.0000
-  input external delay                                  0.0000     0.0000 f
-  cmp_p_i (in)                                          0.0000 &   0.0000 f
-  u_cali/U430/Y (INVX1)                                 0.0454 &   0.0454 r
-  u_cali/U429/Y (OAI2BB2X1)                             0.0647 &   0.1101 f
-  u_cali/decision_q_reg/D (SDFFRHQXL)                   0.0001 &   0.1102 f
-  data arrival time                                                0.1102
-
-  clock dig_clk (rise edge)                             0.0000     0.0000
-  clock source latency                                  0.0000     0.0000
-  clk_dig_i (in)                                        0.0000 &   0.0000 r
-  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
-  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
-  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
-  u_cali/ZCTSBUF_8497_292/Y (BUFX16)                    0.1253 &   0.4211 r
-  u_cali/decision_q_reg/CK (SDFFRHQXL)                  0.0063 &   0.4274 r
-  clock reconvergence pessimism                         0.0000     0.4274
-  library hold time                                    -0.0779     0.3495
-  data required time                                               0.3495
-  ------------------------------------------------------------------------------
-  data required time                                               0.3495
-  data arrival time                                               -0.1102
-  ------------------------------------------------------------------------------
-  slack (VIOLATED)                                                -0.2393
-
-
-  Startpoint: cmd_pins_i[2]
-               (input port clocked by dig_clk)
-  Endpoint: reply_cmd_q_reg[2]
-               (rising edge-triggered flip-flop clocked by dig_clk)
-  Path Group: dig_clk
-  Path Type: min
-
-  Point                                                   Incr       Path
-  ------------------------------------------------------------------------------
-  clock dig_clk (rise edge)                             0.0000     0.0000
-  clock network delay (propagated)                      0.0000     0.0000
-  input external delay                                  0.0000     0.0000 r
-  cmd_pins_i[2] (in)                                    0.0000 &   0.0000 r
-  U433/Y (MX2X1)                                        0.1159 &   0.1159 r
-  reply_cmd_q_reg[2]/D (SDFFRHQXL)                      0.0001 &   0.1160 r
-  data arrival time                                                0.1160
-
-  clock dig_clk (rise edge)                             0.0000     0.0000
-  clock source latency                                  0.0000     0.0000
-  clk_dig_i (in)                                        0.0000 &   0.0000 r
-  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
-  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
-  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
-  ZCTSBUF_4510_293/Y (BUFX12)                           0.1339 &   0.4297 r
-  reply_cmd_q_reg[2]/CK (SDFFRHQXL)                     0.0019 &   0.4317 r
-  clock reconvergence pessimism                         0.0000     0.4317
-  library hold time                                    -0.0773     0.3544
-  data required time                                               0.3544
-  ------------------------------------------------------------------------------
-  data required time                                               0.3544
-  data arrival time                                               -0.1160
-  ------------------------------------------------------------------------------
-  slack (VIOLATED)                                                -0.2384
-
-
-  Startpoint: cmd_pins_i[0]
-               (input port clocked by dig_clk)
-  Endpoint: reply_cmd_q_reg[0]
-               (rising edge-triggered flip-flop clocked by dig_clk)
-  Path Group: dig_clk
-  Path Type: min
-
-  Point                                                   Incr       Path
-  ------------------------------------------------------------------------------
-  clock dig_clk (rise edge)                             0.0000     0.0000
-  clock network delay (propagated)                      0.0000     0.0000
-  input external delay                                  0.0000     0.0000 r
-  cmd_pins_i[0] (in)                                    0.0000 &   0.0000 r
-  U435/Y (MX2X1)                                        0.1209 &   0.1209 r
-  reply_cmd_q_reg[0]/D (SDFFRHQXL)                      0.0001 &   0.1210 r
-  data arrival time                                                0.1210
-
-  clock dig_clk (rise edge)                             0.0000     0.0000
-  clock source latency                                  0.0000     0.0000
-  clk_dig_i (in)                                        0.0000 &   0.0000 r
-  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
-  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
-  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
-  ZCTSBUF_4510_293/Y (BUFX12)                           0.1339 &   0.4297 r
-  reply_cmd_q_reg[0]/CK (SDFFRHQXL)                     0.0023 &   0.4320 r
-  clock reconvergence pessimism                         0.0000     0.4320
-  library hold time                                    -0.0775     0.3545
-  data required time                                               0.3545
-  ------------------------------------------------------------------------------
-  data required time                                               0.3545
-  data arrival time                                               -0.1210
-  ------------------------------------------------------------------------------
-  slack (VIOLATED)                                                -0.2336
+  slack (MET)                                                      0.1434
 
 Warning: report_timing has satisfied the max_paths criteria. There are 371 further endpoints which have paths of interest with slack less than 1000000.0000 that were not considered when generating this report. (UITE-502)
 

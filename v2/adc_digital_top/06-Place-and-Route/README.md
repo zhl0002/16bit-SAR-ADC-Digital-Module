@@ -1,21 +1,21 @@
 # 布局布线（P&R）
 
-ICC2 使用 SMIC18 六层金属参考 NDM、[扫描网表与 SCANDEF](../05-Design-for-Test/)和工程 SDC。校准与 ALA 保留逻辑层次，在数字顶层内统一放置标准单元。
+ICC2 使用 SMIC18 六层金属参考 NDM 和[扫描网表、SCANDEF](../05-Design-for-Test/)。校准与 ALA 的逻辑层次保留，在数字顶层内共同摆放标准单元。
 
-| 步骤 | 实现与结果 |
+| 步骤 | 目的与结果 |
 | --- | --- |
-| 建库、链接、导入约束 | 匹配逻辑和物理单元，加载时钟与扫描链结构；功能场景禁用扫描和测试模式。 |
-| Floorplan 与供电 | 建立标准单元行、端口、VDD/VSS 电源环、网格与行电源。 |
-| 布局、CTS 与布线 | 布置单元、时钟树、信号走线和填充。ICC2 报告 0 开路、0 布线 DRC。 |
-| 检查与数据导出 | 布线后网表与扫描网表比较通过，共 387 个比较点。导出实现数据库、DEF、GDS、SDC 和网表。 |
+| 建库、链接、导入时钟和扫描链 | 按功能模式禁用扫描及测试模式，建立逻辑单元与物理库联系。 |
+| 规划、供电和标准单元实现 | 建立端口、供电环、网格与行电源，完成放置、CTS、信号布线和填充。 |
+| 处理输入 hold | 根据 PrimeTime 的输入路径逐级定位。最后在布局前对 36 个数据端点插入 DLY 单元，再完整放置布线，沿用 0–1 ns I/O 预算。 |
+| 核对最终版图 | ICC2 报告 0 开路、0 布线 DRC。Formality 对扫描原版与最终布线网表的 387 个比较点全部通过。 |
 
-版图外框 **274.76 × 272.00 µm**。DEF 记录 3,505 个实例，包括填充单元。时序约束与检查分别在 [STA](../09-Static-Timing-Analysis/) 复核。
+最终外框 **276.74 × 277.04 µm**。DEF 记录 3,625 个实例，包括填充。
 
 | 文件 | 用途 |
 | --- | --- |
-| [版图交接](handoff/) | 顶层 GDS、DEF、逻辑与带电源网表及文件校验。 |
-| [实现脚本](scripts/run_pnr.tcl) · [工程约束](constraints/engineering_top.sdc) | 重建 ICC2 实现步骤和工程场景。 |
-| [布线检查](reports/routes.rpt) · [电源连通](reports/pg_connectivity.rpt) · [时钟树](reports/clock_qor.rpt) | 复核走线、供电与时钟。 |
-| [布线后等价](reports/postroute_equivalence.rpt) · [等价脚本](scripts/verify_routed.tcl) | 核查扫描及功能逻辑保持一致。 |
+| [交接包](handoff/) | DEF、顶层 GDS、带电源与逻辑网表。 |
+| [物理实现](scripts/run_pnr.tcl) · [延时插入](scripts/insert_hold_delays.tcl) · [延时目标](constraints/hold_targets.tsv) | 重跑最终版的布局前调整和路由。 |
+| [ECO 实例记录](reports/hold_eco_cells.tsv) · [布线检查](reports/routes.rpt) · [供电检查](reports/pg_connectivity.rpt) | 验证延时实例、走线及电源。 |
+| [布线后等价](reports/postroute_equivalence.rpt) | 验证功能和扫描逻辑保持。 |
 
-合并 GDS、NDM 与完整报告保存在虚拟机 `P&R/runs/v2_top_physical_01`。
+最终 NDM、合并 GDS、完整报告保存在虚拟机 `P&R/runs/v2_top_physical_hold_03`。

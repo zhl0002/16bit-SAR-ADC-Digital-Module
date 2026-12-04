@@ -19,3 +19,5 @@
 | [DFT 脚本](scripts/) · [产物指纹](artifacts.sha256) | 复跑映射、AutoFix、证明及 ATPG，并核对原始工件。 |
 
 扫描后 DFT DRC 保留 25 条诊断，主要涉及复位信号参与功能数据和测试时钟捕获行为。顶层测试引脚连接、实际模式切换与测试时序需在集成后复核。
+
+在[最终布线网表](../06-Place-and-Route/handoff/netlist/adc_digital_top_routed.v)上再次回放同一批 108 个向量，30,739 个周期与 41,796 位检查通过。见[布线后回放](reports/vcs_postroute_hold.rpt)。

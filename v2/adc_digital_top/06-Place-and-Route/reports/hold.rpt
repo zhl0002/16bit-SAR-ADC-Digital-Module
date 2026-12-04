@@ -6,7 +6,7 @@ Report : timing
         -report_by design
 Design : adc_digital_top
 Version: V-2023.12-SP5
-Date   : Fri Dec  4 00:03:21 2026
+Date   : Fri Dec  4 00:47:46 2026
 ****************************************
 
   Startpoint: sar_seen_q_reg (rising edge-triggered flip-flop clocked by sar_capture_event)
@@ -20,28 +20,59 @@ Date   : Fri Dec  4 00:03:21 2026
   Point                                             Incr        Path  
   ----------------------------------------------------------------------------
   clock sar_capture_event (rise edge)              0.0000      0.0000
-  clock network delay (propagated)                 0.3819      0.3819
+  clock network delay (propagated)                 0.3835      0.3835
 
-  sar_seen_q_reg/CK (SDFFRHQXL)                    0.0000      0.3819 r
-  sar_seen_q_reg/Q (SDFFRHQXL)                     0.3951      0.7769 f
-  U343/C (AND4X2)                                  0.0003      0.7773 f
-  data arrival time                                            0.7773
+  sar_seen_q_reg/CK (SDFFRHQXL)                    0.0000      0.3835 r
+  sar_seen_q_reg/Q (SDFFRHQXL)                     0.4210      0.8045 f
+  U343/C (AND4X2)                                  0.0008      0.8053 f
+  data arrival time                                            0.8053
 
   clock sar_capture_event (fall edge)             50.0000     50.0000
-  clock network delay (propagated)                 0.0876     50.0876
-  U343/A (AND4X2)                                  0.0000     50.0876 f
-  library hold time                                0.0000     50.0876
-  data required time                                          50.0876
+  clock network delay (propagated)                 0.0846     50.0846
+  U343/A (AND4X2)                                  0.0000     50.0846 f
+  library hold time                                0.0000     50.0846
+  data required time                                          50.0846
   ----------------------------------------------------------------------------
-  data required time                                          50.0876
-  data arrival time                                           -0.7773
+  data required time                                          50.0846
+  data arrival time                                           -0.8053
   ----------------------------------------------------------------------------
-  slack (VIOLATED)                                           -49.3104
+  slack (VIOLATED)                                           -49.2793
 
 
 
-  Startpoint: cmd_pins_i[5] (input port clocked by dig_clk)
-  Endpoint: reply_cmd_q_reg[5] (rising edge-triggered flip-flop clocked by dig_clk)
+  Startpoint: cali_en_meta_q_reg (falling edge-triggered flip-flop clocked by analog_in_clk)
+  Endpoint: cali_en_o_reg (falling edge-triggered flip-flop clocked by analog_in_clk)
+  Mode: func_trial
+  Corner: typ_trial
+  Scenario: func_typ_trial
+  Path Group: analog_in_clk
+  Path Type: min
+
+  Point                                             Incr        Path  
+  ----------------------------------------------------------------------------
+  clock analog_in_clk (fall edge)                 10.0000     10.0000
+  clock network delay (propagated)                 0.0825     10.0825
+
+  cali_en_meta_q_reg/CKN (SDFFNSXL)                0.0000     10.0825 f
+  cali_en_meta_q_reg/Q (SDFFNSXL)                  0.3653     10.4478 r
+  cali_en_o_reg/D (SDFFNSXL)                       0.0001     10.4479 r
+  data arrival time                                           10.4479
+
+  clock analog_in_clk (fall edge)                 10.0000     10.0000
+  clock network delay (propagated)                 0.0825     10.0825
+  cali_en_o_reg/CKN (SDFFNSXL)                     0.0000     10.0825 f
+  library hold time                                0.0551     10.1376
+  data required time                                          10.1376
+  ----------------------------------------------------------------------------
+  data required time                                          10.1376
+  data arrival time                                          -10.4479
+  ----------------------------------------------------------------------------
+  slack (MET)                                                  0.3104
+
+
+
+  Startpoint: cmd_pins_i[6] (input port clocked by dig_clk)
+  Endpoint: meas_start_q_reg (rising edge-triggered flip-flop clocked by dig_clk)
   Mode: func_trial
   Corner: typ_trial
   Scenario: func_typ_trial
@@ -51,115 +82,87 @@ Date   : Fri Dec  4 00:03:21 2026
   Point                                             Incr        Path  
   ----------------------------------------------------------------------------
   clock dig_clk (rise edge)                        0.0000      0.0000
-  clock network delay (propagated)                 0.3750      0.3750
-  input external delay                             0.0000      0.3750 r
-  cmd_pins_i[5] (in)                               0.0000      0.3750 r
-  U430/Y (MX2X1)                                   0.1129      0.4879 r
-  reply_cmd_q_reg[5]/D (SDFFRHQXL)                 0.0001      0.4881 r
-  data arrival time                                            0.4881
+  clock network delay (propagated)                 0.3767      0.3767
+  input external delay                             0.0000      0.3767 f
+  cmd_pins_i[6] (in)                               0.0000      0.3767 f
+  U671/Y (NAND4X1)                                 0.1151      0.4918 r
+  U670/Y (NOR2X1)                                  0.0593      0.5511 f
+  HOLD_ECO_6/Y (DLY1X1)                            0.2050      0.7561 f
+  meas_start_q_reg/D (SDFFRHQXL)                   0.0002      0.7563 f
+  data arrival time                                            0.7563
 
   clock dig_clk (rise edge)                        0.0000      0.0000
-  clock network delay (propagated)                 0.4737      0.4737
-  reply_cmd_q_reg[5]/CK (SDFFRHQXL)                0.0000      0.4737 r
-  library hold time                               -0.0773      0.3965
-  data required time                                           0.3965
+  clock network delay (propagated)                 0.4512      0.4512
+  meas_start_q_reg/CK (SDFFRHQXL)                  0.0000      0.4512 r
+  library hold time                               -0.0761      0.3751
+  data required time                                           0.3751
   ----------------------------------------------------------------------------
-  data required time                                           0.3965
-  data arrival time                                           -0.4881
+  data required time                                           0.3751
+  data arrival time                                           -0.7563
   ----------------------------------------------------------------------------
-  slack (MET)                                                  0.0916
+  slack (MET)                                                  0.3813
 
 
 
-  Startpoint: cmd_pins_i[1] (input port clocked by dig_clk)
-  Endpoint: reply_cmd_q_reg[1] (rising edge-triggered flip-flop clocked by dig_clk)
+  Startpoint: u_cali/negative_q_reg[9] (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: cal_bitn_o[9] (output port clocked by dig_clk)
   Mode: func_trial
   Corner: typ_trial
   Scenario: func_typ_trial
-  Path Group: **in2reg_default**
+  Path Group: **reg2out_default**
   Path Type: min
 
   Point                                             Incr        Path  
   ----------------------------------------------------------------------------
   clock dig_clk (rise edge)                        0.0000      0.0000
-  clock network delay (propagated)                 0.3750      0.3750
-  input external delay                             0.0000      0.3750 r
-  cmd_pins_i[1] (in)                               0.0000      0.3750 r
-  U434/Y (MX2X1)                                   0.1137      0.4887 r
-  reply_cmd_q_reg[1]/D (SDFFRHQXL)                 0.0001      0.4889 r
-  data arrival time                                            0.4889
+  clock network delay (propagated)                 0.3073      0.3073
+
+  u_cali/negative_q_reg[9]/CK (SDFFRHQXL)          0.0000      0.3073 r
+  u_cali/negative_q_reg[9]/Q (SDFFRHQXL)           0.3792      0.6865 f
+  u_cali/U416/Y (NOR2X1)                           0.0752      0.7617 r
+  cal_bitn_o[9] (out)                              0.0000      0.7617 r
+  data arrival time                                            0.7617
 
   clock dig_clk (rise edge)                        0.0000      0.0000
-  clock network delay (propagated)                 0.4734      0.4734
-  reply_cmd_q_reg[1]/CK (SDFFRHQXL)                0.0000      0.4734 r
-  library hold time                               -0.0773      0.3961
-  data required time                                           0.3961
+  clock network delay (propagated)                 0.3767      0.3767
+  output external delay                            0.0000      0.3767
+  data required time                                           0.3767
   ----------------------------------------------------------------------------
-  data required time                                           0.3961
-  data arrival time                                           -0.4889
+  data required time                                           0.3767
+  data arrival time                                           -0.7617
   ----------------------------------------------------------------------------
-  slack (MET)                                                  0.0927
+  slack (MET)                                                  0.3850
 
 
 
-  Startpoint: cmd_toggle_i (input port clocked by dig_clk)
-  Endpoint: cmd_meta_q_reg (rising edge-triggered flip-flop clocked by dig_clk)
+  Startpoint: u_cali/negative_q_reg[10] (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: cal_bitn_o[10] (output port clocked by dig_clk)
   Mode: func_trial
   Corner: typ_trial
   Scenario: func_typ_trial
-  Path Group: **in2reg_default**
+  Path Group: **reg2out_default**
   Path Type: min
 
   Point                                             Incr        Path  
   ----------------------------------------------------------------------------
   clock dig_clk (rise edge)                        0.0000      0.0000
-  clock network delay (propagated)                 0.3750      0.3750
-  input external delay                             0.0000      0.3750 f
-  cmd_toggle_i (in)                                0.0000      0.3750 f
-  cmd_meta_q_reg/D (SDFFRHQXL)                     0.0002      0.3752 f
-  data arrival time                                            0.3752
+  clock network delay (propagated)                 0.3078      0.3078
+
+  u_cali/negative_q_reg[10]/CK (SDFFRHQXL)         0.0000      0.3078 r
+  u_cali/negative_q_reg[10]/Q (SDFFRHQXL)          0.3846      0.6924 f
+  u_cali/U417/Y (NOR2X1)                           0.0769      0.7693 r
+  cal_bitn_o[10] (out)                             0.0000      0.7693 r
+  data arrival time                                            0.7693
 
   clock dig_clk (rise edge)                        0.0000      0.0000
-  clock network delay (propagated)                 0.3381      0.3381
-  cmd_meta_q_reg/CK (SDFFRHQXL)                    0.0000      0.3381 r
-  library hold time                               -0.0569      0.2812
-  data required time                                           0.2812
+  clock network delay (propagated)                 0.3767      0.3767
+  output external delay                            0.0000      0.3767
+  data required time                                           0.3767
   ----------------------------------------------------------------------------
-  data required time                                           0.2812
-  data arrival time                                           -0.3752
+  data required time                                           0.3767
+  data arrival time                                           -0.7693
   ----------------------------------------------------------------------------
-  slack (MET)                                                  0.0939
-
-
-
-  Startpoint: cmd_pins_i[4] (input port clocked by dig_clk)
-  Endpoint: reply_cmd_q_reg[4] (rising edge-triggered flip-flop clocked by dig_clk)
-  Mode: func_trial
-  Corner: typ_trial
-  Scenario: func_typ_trial
-  Path Group: **in2reg_default**
-  Path Type: min
-
-  Point                                             Incr        Path  
-  ----------------------------------------------------------------------------
-  clock dig_clk (rise edge)                        0.0000      0.0000
-  clock network delay (propagated)                 0.3750      0.3750
-  input external delay                             0.0000      0.3750 r
-  cmd_pins_i[4] (in)                               0.0000      0.3750 r
-  U431/Y (MX2X1)                                   0.1154      0.4904 r
-  reply_cmd_q_reg[4]/D (SDFFRHQXL)                 0.0002      0.4906 r
-  data arrival time                                            0.4906
-
-  clock dig_clk (rise edge)                        0.0000      0.0000
-  clock network delay (propagated)                 0.4731      0.4731
-  reply_cmd_q_reg[4]/CK (SDFFRHQXL)                0.0000      0.4731 r
-  library hold time                               -0.0774      0.3957
-  data required time                                           0.3957
-  ----------------------------------------------------------------------------
-  data required time                                           0.3957
-  data arrival time                                           -0.4906
-  ----------------------------------------------------------------------------
-  slack (MET)                                                  0.0948
+  slack (MET)                                                  0.3926
 
 
 1

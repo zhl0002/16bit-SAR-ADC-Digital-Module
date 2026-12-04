@@ -29,6 +29,7 @@ proc implement {} {
     read_verilog -top $top "$::env(SCAN_RUN)/${top}_scan.v"
     if {![link_block]} {error "Could not link the scanned design"}
     read_def "$::env(SCAN_RUN)/${top}_scan.def"
+    if {[info exists ::env(HOLD_TARGETS)]} {source insert_hold_delays.tcl}
     create_mode func_trial
     create_corner typ_trial
     create_scenario -mode func_trial -corner typ_trial -name func_typ_trial

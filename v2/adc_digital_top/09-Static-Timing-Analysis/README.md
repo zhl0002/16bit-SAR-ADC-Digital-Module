@@ -1,25 +1,25 @@
 # 静态时序分析（STA）
 
-PrimeTime W-2024.09-SP3 回注[Calibre 门级 SPEF](../08-Parasitic-Extraction/)，以 ALA 开启、`scan_en=0` 和 `test_mode_i=0` 的功能模式分析。三个标准单元库角使用同一份 25 °C 工程 RC。
+在 PrimeTime W-2024.09-SP3 对[最终布线网表](../06-Place-and-Route/handoff/)回注[Calibre 工程 SPEF](../08-Parasitic-Extraction/)。分析采用 ALA 开启、`scan_en=0`、`test_mode_i=0`，功能时钟 10 ns、模拟接口时钟 20 ns、SAR 工程事件间隔 100 ns，I/O 延时最小 0 ns、最大 1 ns。
 
 | 步骤 | 目的与结果 |
 | --- | --- |
-| 读入布线后网表、SMIC18 库和 SDC | 校验 `dig_clk` 10 ns、`analog_in_clk` 20 ns、SAR 两个独立 100 ns 工程事件时钟。I/O 延时采用最小 0 ns、最大 1 ns。 |
-| 明确 SAR 实际采样事件 | 用组合条件 `sar_set19_i && !cmp_done_i` 的版图端点建立事件时钟，避免把同一事件相关的 ALA 控制数据当作时钟门控。硬件事件脉宽及跨域数据稳定由顶层确认。 |
-| 回注并核对寄生 | 1,468 条信号网全部回注。 |
-| 报告全路径和寄存器间路径 | 三个库角 setup 与寄存器间 hold 均通过；全路径的输入 hold 仍有 35 个违例。 |
+| 校对 SAR 事件时钟 | 将实际功能采样组合条件 `sar_set19_i && !cmp_done_i` 的版图输出引脚定义为工程事件边界，分别处理四个功能时钟组。 |
+| 注入布线寄生 | 1,502 条信号网全部回注。 |
+| 处理输入 hold | 修复前每个库角各有 35 个输入到寄存器违例。最终在 36 个数据端点添加延时，完成布线与重新提取。 |
+| 复查实际时序 | 同一份 25 °C RC 下，典型、快、慢三种单元库的 setup 和 hold 均为 0 违例。 |
 
-| SMIC18 库角 | 最差 setup（ns） | 最差 hold（ns） | 寄存器间最差 hold（ns） |
-| --- | ---: | ---: | ---: |
-| typical | +5.0443 | −0.2458 | +0.2961 |
-| fast | +6.4157 | −0.1836 | +0.2093 |
-| slow | +2.1180 | −0.3901 | +0.5093 |
+| 单元库角 | 最差 setup 裕量（ns） | 最差 hold 裕量（ns） |
+| --- | ---: | ---: |
+| typical | +4.8540 | +0.0256 |
+| fast | +6.2748 | +0.0150 |
+| slow | +1.8195 | +0.0399 |
 
 | 文件 | 用途 |
 | --- | --- |
-| [PrimeTime 脚本](scripts/run_sta.tcl) · [布线约束](constraints/adc_digital_top_routed.sdc) · [SAR 事件约束](constraints/anchor_sar_event.tcl) | 重放功能场景、时钟与接口条件。 |
-| [时钟](reports/clocks.rpt) · [寄生覆盖](reports/annotation.rpt) · [约束检查](reports/check_timing.rpt) | 核对 STA 输入和检查范围。 |
-| [典型角 setup](reports/setup.rpt) · [hold](reports/hold.rpt) · [寄存器间 setup](reports/setup_reg_to_reg.rpt) · [hold](reports/hold_reg_to_reg.rpt) | 按具体路径检查延时与裕量。 |
-| [库角对照](reports/corner_summary.rpt) · [慢角输入 hold 清单](reports/io_hold_slow.tsv) · [文件指纹](reports/input_fingerprints.txt) | 核对当前工程结果与后续修复基线。 |
+| [PrimeTime 脚本](scripts/run_sta.tcl) · [布线后 SDC](constraints/adc_digital_top_routed.sdc) · [事件约束](constraints/anchor_sar_event.tcl) | 复跑报告和时钟绑定。 |
+| [建立路径](reports/setup.rpt) · [保持路径](reports/hold.rpt) · [寄存器间建立](reports/setup_reg_to_reg.rpt) · [寄存器间保持](reports/hold_reg_to_reg.rpt) | 核对典型库角延迟和最差路径。 |
+| [库角结果](reports/corner_summary.rpt) · [修复前结果](reports/pre_hold_eco_corners.rpt) | 对照相同约束下的工程结果。 |
+| [约束检查](reports/check_timing.rpt) · [回注覆盖](reports/annotation.rpt) · [输入指纹](reports/input_fingerprints.txt) | 确认运行版本与检查范围。 |
 
-在最终 ADC 接口条件下需重新验证数据到达、最小延时、异步复位释放、事件脉宽及 PVT/RC 模式。
+修复前的 `reports/io_hold_*.tsv` 保留为延时选点依据。真实接口时序、跨域捆绑数据协议、异步复位释放和工艺 RC 角继续作为[顶层待办](../10-Remaining-Work/)。

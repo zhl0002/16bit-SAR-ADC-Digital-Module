@@ -1,5 +1,5 @@
 // IC Compiler II Version V-2023.12-SP5 Verilog Writer
-// Generated on 12/4/2026 at 0:3:21
+// Generated on 12/4/2026 at 0:47:46
 // Library Name: adc_digital_top.ndm
 // Block Name: adc_digital_top
 // User Label: 
@@ -60,7 +60,7 @@ module ala_logic_0001_test_1 ( clk_i , rst_ni , start_i , slot_sync_i ,
     slot_live_i , cmp_done_i , cmp_p_i , owner_o , cmp_clk_o , step_down_o , 
     step_up_o , done_o , fault_o , search_sum_o , avg_sum_o , avg_count_o , 
     test_si , test_so , test_se , VDD , VSS , ZCTSNET_0 , ZCTSNET_1 , 
-    ZCTSNET_2 , HFSNET_5 , HFSNET_6 , HFSNET_7 , HFSNET_8 ) ;
+    HFSNET_3 , HFSNET_4 , HFSNET_5 ) ;
 input  clk_i ;
 input  rst_ni ;
 input  start_i ;
@@ -84,11 +84,9 @@ input  VDD ;
 input  VSS ;
 input  ZCTSNET_0 ;
 input  ZCTSNET_1 ;
-input  ZCTSNET_2 ;
+input  HFSNET_3 ;
+input  HFSNET_4 ;
 input  HFSNET_5 ;
-input  HFSNET_6 ;
-input  HFSNET_7 ;
-input  HFSNET_8 ;
 
 wire [2:0] state_q ;
 wire [9:0] down_q ;
@@ -102,9 +100,7 @@ NAND2X1 U4 ( .A ( previous_q ) , .B ( n44 ) , .Y ( n2 ) , .VDD ( VDD ) ,
     .VSS ( VSS ) ) ;
 INVX1 U5 ( .A ( n114 ) , .Y ( n19 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 INVX1 U6 ( .A ( n137 ) , .Y ( n28 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-CLKINVX8 ZCTSINV_1122_303 ( .A ( owner_o ) , .Y ( ZCTSNET_3 ) , .VDD ( VDD ) , 
-    .VSS ( VSS ) ) ;
-INVX1 HFSINV_2603_1066 ( .A ( HFSNET_5 ) , .Y ( HFSNET_4 ) , .VDD ( VDD ) , 
+CLKINVX8 ZCTSINV_1100_302 ( .A ( owner_o ) , .Y ( ZCTSNET_2 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 NAND2X1 U9 ( .A ( n21 ) , .B ( n27 ) , .Y ( n114 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
@@ -130,6 +126,8 @@ NAND2X1 U23 ( .A ( n138 ) , .B ( n136 ) , .Y ( n137 ) , .VDD ( VDD ) ,
     .VSS ( VSS ) ) ;
 INVX1 U24 ( .A ( n101 ) , .Y ( n48 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 INVX1 U25 ( .A ( n132 ) , .Y ( n49 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+CLKBUFXL ropt_mt_inst_1241 ( .A ( test_si ) , .Y ( ropt_net_2 ) , 
+    .VDD ( VDD ) , .VSS ( VSS ) ) ;
 INVX1 U27 ( .A ( n95 ) , .Y ( n41 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 INVX1 U28 ( .A ( n130 ) , .Y ( n47 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 INVX1 U29 ( .A ( n136 ) , .Y ( n40 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
@@ -234,45 +232,45 @@ NOR2X1 U82 ( .A ( n214 ) , .B ( n111 ) , .Y ( n138 ) , .VDD ( VDD ) ,
     .VSS ( VSS ) ) ;
 NOR2X4 U83 ( .A ( n94 ) , .B ( n82 ) , .Y ( owner_o ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-NOR2X1 U84 ( .A ( ZCTSNET_3 ) , .B ( n77 ) , .Y ( step_down_o[8] ) , 
+NOR2X1 U84 ( .A ( ZCTSNET_2 ) , .B ( n77 ) , .Y ( step_down_o[8] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U85 ( .A ( ZCTSNET_3 ) , .B ( n58 ) , .Y ( step_down_o[9] ) , 
+NOR2X1 U85 ( .A ( ZCTSNET_2 ) , .B ( n58 ) , .Y ( step_down_o[9] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U86 ( .A ( ZCTSNET_3 ) , .B ( n67 ) , .Y ( step_down_o[4] ) , 
+NOR2X1 U86 ( .A ( ZCTSNET_2 ) , .B ( n67 ) , .Y ( step_down_o[4] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U87 ( .A ( ZCTSNET_3 ) , .B ( n65 ) , .Y ( step_down_o[5] ) , 
+NOR2X1 U87 ( .A ( ZCTSNET_2 ) , .B ( n65 ) , .Y ( step_down_o[5] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U88 ( .A ( ZCTSNET_3 ) , .B ( n63 ) , .Y ( step_down_o[6] ) , 
+NOR2X1 U88 ( .A ( ZCTSNET_2 ) , .B ( n63 ) , .Y ( step_down_o[6] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U89 ( .A ( ZCTSNET_3 ) , .B ( n61 ) , .Y ( step_down_o[7] ) , 
+NOR2X1 U89 ( .A ( ZCTSNET_2 ) , .B ( n61 ) , .Y ( step_down_o[7] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U90 ( .A ( ZCTSNET_3 ) , .B ( n74 ) , .Y ( step_up_o[0] ) , 
+NOR2X1 U90 ( .A ( ZCTSNET_2 ) , .B ( n74 ) , .Y ( step_up_o[0] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U91 ( .A ( ZCTSNET_3 ) , .B ( n72 ) , .Y ( step_up_o[1] ) , 
+NOR2X1 U91 ( .A ( ZCTSNET_2 ) , .B ( n72 ) , .Y ( step_up_o[1] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U92 ( .A ( ZCTSNET_3 ) , .B ( n70 ) , .Y ( step_up_o[2] ) , 
+NOR2X1 U92 ( .A ( ZCTSNET_2 ) , .B ( n70 ) , .Y ( step_up_o[2] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U93 ( .A ( ZCTSNET_3 ) , .B ( n68 ) , .Y ( step_up_o[3] ) , 
+NOR2X1 U93 ( .A ( ZCTSNET_2 ) , .B ( n68 ) , .Y ( step_up_o[3] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U94 ( .A ( ZCTSNET_3 ) , .B ( n66 ) , .Y ( step_up_o[4] ) , 
+NOR2X1 U94 ( .A ( ZCTSNET_2 ) , .B ( n66 ) , .Y ( step_up_o[4] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U95 ( .A ( ZCTSNET_3 ) , .B ( n64 ) , .Y ( step_up_o[5] ) , 
+NOR2X1 U95 ( .A ( ZCTSNET_2 ) , .B ( n64 ) , .Y ( step_up_o[5] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U96 ( .A ( ZCTSNET_3 ) , .B ( n62 ) , .Y ( step_up_o[6] ) , 
+NOR2X1 U96 ( .A ( ZCTSNET_2 ) , .B ( n62 ) , .Y ( step_up_o[6] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U97 ( .A ( ZCTSNET_3 ) , .B ( n60 ) , .Y ( step_up_o[7] ) , 
+NOR2X1 U97 ( .A ( ZCTSNET_2 ) , .B ( n60 ) , .Y ( step_up_o[7] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U98 ( .A ( ZCTSNET_3 ) , .B ( n76 ) , .Y ( step_up_o[8] ) , 
+NOR2X1 U98 ( .A ( ZCTSNET_2 ) , .B ( n76 ) , .Y ( step_up_o[8] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U99 ( .A ( ZCTSNET_3 ) , .B ( n78 ) , .Y ( step_up_o[9] ) , 
+NOR2X1 U99 ( .A ( ZCTSNET_2 ) , .B ( n78 ) , .Y ( step_up_o[9] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U100 ( .A ( ZCTSNET_3 ) , .B ( n75 ) , .Y ( step_down_o[0] ) , 
+NOR2X1 U100 ( .A ( ZCTSNET_2 ) , .B ( n75 ) , .Y ( step_down_o[0] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U101 ( .A ( ZCTSNET_3 ) , .B ( n73 ) , .Y ( step_down_o[1] ) , 
+NOR2X1 U101 ( .A ( ZCTSNET_2 ) , .B ( n73 ) , .Y ( step_down_o[1] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U102 ( .A ( ZCTSNET_3 ) , .B ( n71 ) , .Y ( step_down_o[2] ) , 
+NOR2X1 U102 ( .A ( ZCTSNET_2 ) , .B ( n71 ) , .Y ( step_down_o[2] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U103 ( .A ( ZCTSNET_3 ) , .B ( n69 ) , .Y ( step_down_o[3] ) , 
+NOR2X1 U103 ( .A ( ZCTSNET_2 ) , .B ( n69 ) , .Y ( step_down_o[3] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 NAND3X1 U104 ( .A ( n136 ) , .B ( n59 ) , .C ( n43 ) , .Y ( n95 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
@@ -522,152 +520,152 @@ INVX1 U249 ( .A ( avg_count_o[0] ) , .Y ( n79 ) , .VDD ( VDD ) ,
     .VSS ( VSS ) ) ;
 INVX1 U250 ( .A ( previous_q ) , .Y ( n57 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 INVX1 U251 ( .A ( rst_ni ) , .Y ( n9 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL fault_o_reg ( .D ( n204 ) , .SI ( down_q[9] ) , .SE ( HFSNET_6 ) , 
+SDFFRHQXL fault_o_reg ( .D ( n204 ) , .SI ( down_q[9] ) , .SE ( test_se ) , 
     .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( fault_o ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 SDFFRHQXL \avg_count_o_reg[3] ( .D ( n197 ) , .SI ( avg_count_o[2] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n4 ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n4 ) , 
     .Q ( avg_count_o[3] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL done_o_reg ( .D ( N304 ) , .SI ( avg_sum_o[4] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_2 ) , .RN ( n7 ) , .Q ( done_o ) , .VDD ( VDD ) , 
+    .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( done_o ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 SDFFRHQXL \avg_count_o_reg[2] ( .D ( n194 ) , .SI ( avg_count_o[1] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n4 ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n4 ) , 
     .Q ( avg_count_o[2] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \avg_count_o_reg[1] ( .D ( n195 ) , .SI ( avg_count_o[0] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n4 ) , 
-    .Q ( avg_count_o[1] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \search_sum_o_reg[4] ( .D ( n22 ) , .SI ( search_sum_o[3] ) , 
-    .SE ( HFSNET_7 ) , .CK ( clk_i ) , .RN ( n6 ) , .Q ( search_sum_o[4] ) , 
+    .SE ( test_se ) , .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( avg_count_o[1] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \search_sum_o_reg[4] ( .D ( n22 ) , .SI ( search_sum_o[3] ) , 
+    .SE ( test_se ) , .CK ( ZCTSNET_0 ) , .RN ( n6 ) , 
+    .Q ( search_sum_o[4] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \avg_sum_o_reg[4] ( .D ( n18 ) , .SI ( avg_sum_o[3] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n4 ) , .Q ( avg_sum_o[4] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( avg_sum_o[4] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \avg_count_o_reg[0] ( .D ( n196 ) , .SI ( averaging_q ) , 
-    .SE ( test_se ) , .CK ( ZCTSNET_2 ) , .RN ( n4 ) , .Q ( avg_count_o[0] ) , 
+    .SE ( test_se ) , .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( avg_count_o[0] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL previous_q_reg ( .D ( n200 ) , .SI ( index_q[3] ) , 
-    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_1 ) , .RN ( n6 ) , .Q ( previous_q ) , 
+    .SE ( test_se ) , .CK ( ZCTSNET_0 ) , .RN ( n6 ) , .Q ( previous_q ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \search_sum_o_reg[3] ( .D ( n26 ) , .SI ( search_sum_o[2] ) , 
-    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_2 ) , .RN ( n6 ) , 
+    .SE ( test_se ) , .CK ( ZCTSNET_0 ) , .RN ( n6 ) , 
     .Q ( search_sum_o[3] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \avg_sum_o_reg[3] ( .D ( n14 ) , .SI ( avg_sum_o[2] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n4 ) , .Q ( avg_sum_o[3] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( avg_sum_o[3] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \search_sum_o_reg[2] ( .D ( n25 ) , .SI ( search_sum_o[1] ) , 
-    .SE ( HFSNET_7 ) , .CK ( clk_i ) , .RN ( n6 ) , .Q ( search_sum_o[2] ) , 
-    .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .SE ( test_se ) , .CK ( ZCTSNET_0 ) , .RN ( n6 ) , 
+    .Q ( search_sum_o[2] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \avg_sum_o_reg[2] ( .D ( n15 ) , .SI ( avg_sum_o[1] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( avg_sum_o[2] ) , 
+    .SE ( HFSNET_4 ) , .CK ( clk_i ) , .RN ( n4 ) , .Q ( avg_sum_o[2] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \search_sum_o_reg[0] ( .D ( n23 ) , .SI ( previous_q ) , 
-    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_1 ) , .RN ( n6 ) , 
+    .SE ( test_se ) , .CK ( ZCTSNET_0 ) , .RN ( n6 ) , 
     .Q ( search_sum_o[0] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \avg_sum_o_reg[0] ( .D ( n17 ) , .SI ( avg_count_o[3] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( avg_sum_o[0] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( avg_sum_o[0] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL averaging_q_reg ( .D ( n198 ) , .SI ( test_si ) , .SE ( HFSNET_7 ) , 
-    .CK ( ZCTSNET_1 ) , .RN ( n6 ) , .Q ( averaging_q ) , .VDD ( VDD ) , 
-    .VSS ( VSS ) ) ;
+SDFFRHQXL averaging_q_reg ( .D ( n198 ) , .SI ( ropt_net_2 ) , 
+    .SE ( test_se ) , .CK ( ZCTSNET_1 ) , .RN ( n6 ) , .Q ( averaging_q ) , 
+    .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \search_sum_o_reg[1] ( .D ( n24 ) , .SI ( search_sum_o[0] ) , 
-    .SE ( test_se ) , .CK ( ZCTSNET_2 ) , .RN ( n6 ) , 
+    .SE ( test_se ) , .CK ( ZCTSNET_0 ) , .RN ( n6 ) , 
     .Q ( search_sum_o[1] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \avg_sum_o_reg[1] ( .D ( n16 ) , .SI ( avg_sum_o[0] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( avg_sum_o[1] ) , 
+    .SE ( HFSNET_4 ) , .CK ( clk_i ) , .RN ( n4 ) , .Q ( avg_sum_o[1] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \up_q_reg[7] ( .D ( n181 ) , .SI ( up_q[6] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_2 ) , .RN ( n6 ) , .Q ( up_q[7] ) , .VDD ( VDD ) , 
+SDFFRHQXL \up_q_reg[7] ( .D ( n181 ) , .SI ( up_q[6] ) , .SE ( HFSNET_4 ) , 
+    .CK ( ZCTSNET_0 ) , .RN ( n6 ) , .Q ( up_q[7] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 SDFFRHQXL \up_q_reg[6] ( .D ( n180 ) , .SI ( up_q[5] ) , .SE ( HFSNET_4 ) , 
-    .CK ( ZCTSNET_2 ) , .RN ( n6 ) , .Q ( up_q[6] ) , .VDD ( VDD ) , 
+    .CK ( ZCTSNET_0 ) , .RN ( n6 ) , .Q ( up_q[6] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \up_q_reg[5] ( .D ( n179 ) , .SI ( up_q[4] ) , .SE ( HFSNET_4 ) , 
-    .CK ( ZCTSNET_2 ) , .RN ( n5 ) , .Q ( up_q[5] ) , .VDD ( VDD ) , 
+SDFFRHQXL \up_q_reg[5] ( .D ( n179 ) , .SI ( up_q[4] ) , .SE ( HFSNET_5 ) , 
+    .CK ( clk_i ) , .RN ( n5 ) , .Q ( up_q[5] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \up_q_reg[4] ( .D ( n178 ) , .SI ( up_q[3] ) , .SE ( HFSNET_4 ) , 
-    .CK ( ZCTSNET_2 ) , .RN ( n5 ) , .Q ( up_q[4] ) , .VDD ( VDD ) , 
+SDFFRHQXL \up_q_reg[4] ( .D ( n178 ) , .SI ( up_q[3] ) , .SE ( HFSNET_5 ) , 
+    .CK ( clk_i ) , .RN ( n5 ) , .Q ( up_q[4] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \up_q_reg[3] ( .D ( n177 ) , .SI ( up_q[2] ) , .SE ( HFSNET_4 ) , 
-    .CK ( ZCTSNET_2 ) , .RN ( n5 ) , .Q ( up_q[3] ) , .VDD ( VDD ) , 
+SDFFRHQXL \up_q_reg[3] ( .D ( n177 ) , .SI ( up_q[2] ) , .SE ( HFSNET_5 ) , 
+    .CK ( clk_i ) , .RN ( n5 ) , .Q ( up_q[3] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \up_q_reg[2] ( .D ( n176 ) , .SI ( up_q[1] ) , .SE ( HFSNET_4 ) , 
-    .CK ( ZCTSNET_2 ) , .RN ( n5 ) , .Q ( up_q[2] ) , .VDD ( VDD ) , 
+SDFFRHQXL \up_q_reg[2] ( .D ( n176 ) , .SI ( up_q[1] ) , .SE ( HFSNET_5 ) , 
+    .CK ( clk_i ) , .RN ( n5 ) , .Q ( up_q[2] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \up_q_reg[1] ( .D ( n175 ) , .SI ( up_q[0] ) , .SE ( HFSNET_4 ) , 
-    .CK ( ZCTSNET_2 ) , .RN ( n5 ) , .Q ( up_q[1] ) , .VDD ( VDD ) , 
+SDFFRHQXL \up_q_reg[1] ( .D ( n175 ) , .SI ( up_q[0] ) , .SE ( HFSNET_5 ) , 
+    .CK ( clk_i ) , .RN ( n5 ) , .Q ( up_q[1] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \up_q_reg[0] ( .D ( n184 ) , .SI ( state_q[2] ) , .SE ( HFSNET_4 ) , 
-    .CK ( ZCTSNET_2 ) , .RN ( n5 ) , .Q ( up_q[0] ) , .VDD ( VDD ) , 
+SDFFRHQXL \up_q_reg[0] ( .D ( n184 ) , .SI ( state_q[2] ) , .SE ( HFSNET_5 ) , 
+    .CK ( clk_i ) , .RN ( n5 ) , .Q ( up_q[0] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 SDFFRHQXL \up_q_reg[8] ( .D ( n182 ) , .SI ( up_q[7] ) , .SE ( HFSNET_4 ) , 
-    .CK ( ZCTSNET_2 ) , .RN ( n4 ) , .Q ( up_q[8] ) , .VDD ( VDD ) , 
+    .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( up_q[8] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \up_q_reg[9] ( .D ( n183 ) , .SI ( up_q[8] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_2 ) , .RN ( n4 ) , .Q ( up_q[9] ) , .VDD ( VDD ) , 
+SDFFRHQXL \up_q_reg[9] ( .D ( n183 ) , .SI ( up_q[8] ) , .SE ( HFSNET_4 ) , 
+    .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( up_q[9] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 SDFFRHQXL \down_q_reg[3] ( .D ( n190 ) , .SI ( down_q[2] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n5 ) , .Q ( down_q[3] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n5 ) , .Q ( down_q[3] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \down_q_reg[9] ( .D ( n199 ) , .SI ( down_q[8] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_2 ) , .RN ( n6 ) , .Q ( down_q[9] ) , .VDD ( VDD ) , 
-    .VSS ( VSS ) ) ;
+SDFFRHQXL \down_q_reg[9] ( .D ( n199 ) , .SI ( down_q[8] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n6 ) , .Q ( down_q[9] ) , 
+    .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \down_q_reg[8] ( .D ( n185 ) , .SI ( down_q[7] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n4 ) , .Q ( down_q[8] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( down_q[8] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \down_q_reg[2] ( .D ( n191 ) , .SI ( down_q[1] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n5 ) , .Q ( down_q[2] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n5 ) , .Q ( down_q[2] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \down_q_reg[1] ( .D ( n192 ) , .SI ( down_q[0] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n5 ) , .Q ( down_q[1] ) , 
+    .SE ( HFSNET_4 ) , .CK ( clk_i ) , .RN ( n5 ) , .Q ( down_q[1] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \down_q_reg[7] ( .D ( n186 ) , .SI ( down_q[6] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_2 ) , .RN ( n6 ) , .Q ( down_q[7] ) , .VDD ( VDD ) , 
-    .VSS ( VSS ) ) ;
-SDFFRHQXL \down_q_reg[6] ( .D ( n187 ) , .SI ( down_q[5] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_2 ) , .RN ( n6 ) , .Q ( down_q[6] ) , .VDD ( VDD ) , 
-    .VSS ( VSS ) ) ;
+SDFFRHQXL \down_q_reg[7] ( .D ( n186 ) , .SI ( down_q[6] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n6 ) , .Q ( down_q[7] ) , 
+    .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \down_q_reg[6] ( .D ( n187 ) , .SI ( down_q[5] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n6 ) , .Q ( down_q[6] ) , 
+    .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \down_q_reg[5] ( .D ( n188 ) , .SI ( down_q[4] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n5 ) , .Q ( down_q[5] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n5 ) , .Q ( down_q[5] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \down_q_reg[4] ( .D ( n189 ) , .SI ( down_q[3] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n5 ) , .Q ( down_q[4] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n5 ) , .Q ( down_q[4] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \down_q_reg[0] ( .D ( n193 ) , .SI ( done_o ) , .SE ( HFSNET_4 ) , 
-    .CK ( ZCTSNET_2 ) , .RN ( n5 ) , .Q ( down_q[0] ) , .VDD ( VDD ) , 
+SDFFRHQXL \down_q_reg[0] ( .D ( n193 ) , .SI ( done_o ) , .SE ( HFSNET_5 ) , 
+    .CK ( clk_i ) , .RN ( n5 ) , .Q ( down_q[0] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 SDFFRHQXL \wait_q_reg[3] ( .D ( n211 ) , .SI ( wait_q[2] ) , 
-    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( test_so ) , 
+    .SE ( HFSNET_3 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( test_so ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \wait_q_reg[2] ( .D ( n209 ) , .SI ( wait_q[1] ) , 
-    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( wait_q[2] ) , 
+    .SE ( HFSNET_3 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( wait_q[2] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \index_q_reg[3] ( .D ( n206 ) , .SI ( index_q[2] ) , 
-    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( index_q[3] ) , 
+    .SE ( test_se ) , .CK ( ZCTSNET_0 ) , .RN ( n7 ) , .Q ( index_q[3] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \wait_q_reg[1] ( .D ( n208 ) , .SI ( wait_q[0] ) , 
-    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( wait_q[1] ) , 
+    .SE ( HFSNET_3 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( wait_q[1] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \wait_q_reg[0] ( .D ( n210 ) , .SI ( up_q[9] ) , .SE ( HFSNET_6 ) , 
+SDFFRHQXL \wait_q_reg[0] ( .D ( n210 ) , .SI ( up_q[9] ) , .SE ( HFSNET_3 ) , 
     .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( wait_q[0] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 SDFFRHQXL \index_q_reg[2] ( .D ( n202 ) , .SI ( index_q[1] ) , 
-    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( index_q[2] ) , 
+    .SE ( test_se ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( index_q[2] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \index_q_reg[1] ( .D ( n201 ) , .SI ( index_q[0] ) , 
-    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( index_q[1] ) , 
+    .SE ( test_se ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( index_q[1] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \state_q_reg[2] ( .D ( n205 ) , .SI ( state_q[1] ) , 
-    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( state_q[2] ) , 
+    .SE ( HFSNET_3 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( state_q[2] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \state_q_reg[0] ( .D ( n212 ) , .SI ( search_sum_o[4] ) , 
-    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_1 ) , .RN ( n8 ) , .Q ( state_q[0] ) , 
+    .SE ( HFSNET_3 ) , .CK ( ZCTSNET_1 ) , .RN ( n8 ) , .Q ( state_q[0] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \index_q_reg[0] ( .D ( n203 ) , .SI ( fault_o ) , .SE ( HFSNET_6 ) , 
+SDFFRHQXL \index_q_reg[0] ( .D ( n203 ) , .SI ( fault_o ) , .SE ( HFSNET_3 ) , 
     .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( index_q[0] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 SDFFRHQXL \state_q_reg[1] ( .D ( n207 ) , .SI ( state_q[0] ) , 
-    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( state_q[1] ) , 
+    .SE ( HFSNET_3 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( state_q[1] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 endmodule
 
@@ -675,8 +673,8 @@ endmodule
 module cali_logic_0009_0004_test_1 ( clk_i , rst_ni , start_i , target_i , 
     reverse_i , cmp_done_i , cmp_p_i , cmp_clk_o , clamp_o , az_o , bitp_o , 
     bitn_o , set_o , done_o , timeout_o , code_o , test_si2 , test_si1 , 
-    test_so1 , test_se , VDD , VSS , ZCTSNET_0 , ZCTSNET_2 , HFSNET_3 , 
-    HFSNET_5 , HFSNET_6 , HFSNET_7 ) ;
+    test_so1 , test_se , VDD , VSS , ZCTSNET_0 , ZCTSNET_2 , ZCTSNET_3 , 
+    HFSNET_4 , HFSNET_5 , HFSNET_6 , HFSNET_8 ) ;
 input  clk_i ;
 input  rst_ni ;
 input  start_i ;
@@ -701,10 +699,11 @@ input  VDD ;
 input  VSS ;
 input  ZCTSNET_0 ;
 input  ZCTSNET_2 ;
-input  HFSNET_3 ;
+input  ZCTSNET_3 ;
+input  HFSNET_4 ;
 input  HFSNET_5 ;
 input  HFSNET_6 ;
-input  HFSNET_7 ;
+input  HFSNET_8 ;
 
 wire [2:0] state_q ;
 wire [8:0] wait_q ;
@@ -1038,7 +1037,7 @@ NAND2X1 U186 ( .A ( n322 ) , .B ( n191 ) , .Y ( n297 ) , .VDD ( VDD ) ,
     .VSS ( VSS ) ) ;
 NAND2X1 U187 ( .A ( n202 ) , .B ( n203 ) , .Y ( n184 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-AOI21X1 U189 ( .A0 ( n91 ) , .A1 ( n191 ) , .B0 ( n192 ) , .Y ( n144 ) , 
+AOI21XL U189 ( .A0 ( n91 ) , .A1 ( n191 ) , .B0 ( n192 ) , .Y ( n144 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 NAND2X1 U190 ( .A ( n278 ) , .B ( n86 ) , .Y ( n309 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
@@ -1180,12 +1179,12 @@ NAND3X1 U267 ( .A ( n231 ) , .B ( n97 ) , .C ( bit_q[1] ) , .Y ( n196 ) ,
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 NOR2BX1 U268 ( .AN ( n328 ) , .B ( wait_q[0] ) , .Y ( n321 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-NOR4X1 U269 ( .A ( wait_q[4] ) , .B ( wait_q[5] ) , .C ( n329_CDR2 ) , 
-    .D ( n330_CDR2 ) , .Y ( n328 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-OR3XL U270 ( .A ( wait_q[7] ) , .B ( wait_q[8] ) , .C ( wait_q[6] ) , 
-    .Y ( n329_CDR2 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+NOR4X1 U269 ( .A ( wait_q[5] ) , .B ( wait_q[4] ) , .C ( n329_CDR1 ) , 
+    .D ( n330_CDR1 ) , .Y ( n328 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+OR3XL U270 ( .A ( wait_q[6] ) , .B ( wait_q[8] ) , .C ( wait_q[7] ) , 
+    .Y ( n329_CDR1 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 OR4X2 U271 ( .A ( test_so1 ) , .B ( wait_q[1] ) , .C ( wait_q[2] ) , 
-    .D ( wait_q[3] ) , .Y ( n330_CDR2 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .D ( wait_q[3] ) , .Y ( n330_CDR1 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 NOR2X1 U272 ( .A ( n86 ) , .B ( cmp_done_i ) , .Y ( n292 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 OAI2BB2X1 U273 ( .B0 ( n253 ) , .B1 ( n251 ) , .A0N ( code_o[2] ) , 
@@ -1387,8 +1386,7 @@ INVX1 U375 ( .A ( negative_q[15] ) , .Y ( n110 ) , .VDD ( VDD ) ,
     .VSS ( VSS ) ) ;
 INVX1 U376 ( .A ( negative_q[16] ) , .Y ( n109 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-INVX1 U377 ( .A ( negative_q[19] ) , .Y ( n108 ) , .VDD ( VDD ) , 
-    .VSS ( VSS ) ) ;
+INVX1 U377 ( .A ( ropt_net_3 ) , .Y ( n108 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 INVX1 U378 ( .A ( negative_q[17] ) , .Y ( n107 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 INVX1 U379 ( .A ( negative_q[18] ) , .Y ( n106 ) , .VDD ( VDD ) , 
@@ -1421,7 +1419,7 @@ INVX1 U401 ( .A ( set_o[5] ) , .Y ( n414 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 INVX1 U402 ( .A ( set_o[4] ) , .Y ( n413 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 INVX1 U403 ( .A ( set_o[3] ) , .Y ( n412 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 INVX1 U404 ( .A ( set_o[2] ) , .Y ( n411 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-INVX1 U405 ( .A ( ropt_net_2 ) , .Y ( n410 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+INVX1 U405 ( .A ( set_o[1] ) , .Y ( n410 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 INVX1 U406 ( .A ( set_o[0] ) , .Y ( n299 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 NOR2X1 U407 ( .A ( negative_q[0] ) , .B ( n428 ) , .Y ( bitn_o[0] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
@@ -1461,7 +1459,7 @@ NOR2X1 U424 ( .A ( negative_q[17] ) , .B ( n411 ) , .Y ( bitn_o[17] ) ,
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 NOR2X1 U425 ( .A ( negative_q[18] ) , .B ( n410 ) , .Y ( bitn_o[18] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U426 ( .A ( negative_q[19] ) , .B ( n299 ) , .Y ( bitn_o[19] ) , 
+NOR2X1 U426 ( .A ( ropt_net_3 ) , .B ( n299 ) , .Y ( bitn_o[19] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 INVX1 U427 ( .A ( target_i[2] ) , .Y ( n29 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 NAND3X1 U428 ( .A ( state_q[1] ) , .B ( n77 ) , .C ( state_q[2] ) , 
@@ -1576,15 +1574,15 @@ NOR2X1 U487 ( .A ( bit_q[3] ) , .B ( n32 ) , .Y ( n33 ) , .VDD ( VDD ) ,
     .VSS ( VSS ) ) ;
 XOR2XL U488 ( .A ( bit_q[4] ) , .B ( n33 ) , .Y ( N275 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-AOI21X1 U489 ( .A0 ( wait_q[1] ) , .A1 ( wait_q[0] ) , .B0 ( test_so1 ) , 
-    .Y ( n37_CDR1 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U490 ( .A ( wait_q[2] ) , .B ( wait_q[3] ) , .Y ( n36_CDR2 ) , 
+AOI21X1 U489 ( .A0 ( wait_q[1] ) , .A1 ( wait_q[0] ) , .B0 ( wait_q[2] ) , 
+    .Y ( n37 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+NOR2X1 U490 ( .A ( wait_q[3] ) , .B ( test_so1 ) , .Y ( n36_CDR1 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X1 U491 ( .A ( wait_q[4] ) , .B ( wait_q[5] ) , .Y ( n35_CDR2 ) , 
+NOR2X1 U491 ( .A ( wait_q[5] ) , .B ( wait_q[4] ) , .Y ( n35_CDR2 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR3X1 U492 ( .A ( wait_q[7] ) , .B ( wait_q[6] ) , .C ( wait_q[8] ) , 
+NOR3X1 U492 ( .A ( wait_q[7] ) , .B ( wait_q[8] ) , .C ( wait_q[6] ) , 
     .Y ( n34_CDR2 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NAND4X1 U493 ( .A ( n37_CDR1 ) , .B ( n36_CDR2 ) , .C ( n35_CDR2 ) , 
+NAND4X1 U493 ( .A ( n37 ) , .B ( n36_CDR1 ) , .C ( n35_CDR2 ) , 
     .D ( n34_CDR2 ) , .Y ( N69 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 NOR3X1 U494 ( .A ( target_i[1] ) , .B ( target_i[3] ) , .C ( target_i[2] ) , 
     .Y ( n38 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
@@ -1597,265 +1595,262 @@ NOR2BX1 U497 ( .AN ( target_q[4] ) , .B ( n39 ) , .Y ( N172 ) , .VDD ( VDD ) ,
 AOI211X1 U498 ( .A0 ( bit_q[2] ) , .A1 ( bit_q[1] ) , .B0 ( bit_q[4] ) , 
     .C0 ( bit_q[3] ) , .Y ( n40 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \code_o_reg[14] ( .D ( n384 ) , .SI ( code_o[13] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( code_o[14] ) , 
+    .SE ( test_se ) , .CK ( ZCTSNET_2 ) , .RN ( n4 ) , .Q ( code_o[14] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \code_o_reg[15] ( .D ( n385 ) , .SI ( code_o[14] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( code_o[15] ) , 
+    .SE ( test_se ) , .CK ( ZCTSNET_2 ) , .RN ( n4 ) , .Q ( code_o[15] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL timeout_o_reg ( .D ( n392 ) , .SI ( target_q[4] ) , 
-    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_1 ) , .RN ( n8 ) , .Q ( timeout_o ) , 
+    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_3 ) , .RN ( n8 ) , .Q ( timeout_o ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \code_o_reg[1] ( .D ( n371 ) , .SI ( code_o[0] ) , 
-    .SE ( HFSNET_3 ) , .CK ( clk_i ) , .RN ( n6 ) , .Q ( code_o[1] ) , 
-    .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \code_o_reg[2] ( .D ( n372 ) , .SI ( code_o[1] ) , 
-    .SE ( HFSNET_3 ) , .CK ( ZCTSNET_0 ) , .RN ( n5 ) , .Q ( code_o[2] ) , 
-    .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \code_o_reg[3] ( .D ( n373 ) , .SI ( code_o[2] ) , 
-    .SE ( HFSNET_3 ) , .CK ( clk_i ) , .RN ( n5 ) , .Q ( code_o[3] ) , 
-    .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \code_o_reg[4] ( .D ( n374 ) , .SI ( code_o[3] ) , 
-    .SE ( HFSNET_3 ) , .CK ( clk_i ) , .RN ( n5 ) , .Q ( code_o[4] ) , 
-    .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \code_o_reg[5] ( .D ( n375 ) , .SI ( code_o[4] ) , 
-    .SE ( HFSNET_3 ) , .CK ( clk_i ) , .RN ( n5 ) , .Q ( code_o[5] ) , 
-    .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \code_o_reg[6] ( .D ( n376 ) , .SI ( code_o[5] ) , 
-    .SE ( HFSNET_3 ) , .CK ( clk_i ) , .RN ( n5 ) , .Q ( code_o[6] ) , 
-    .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \code_o_reg[1] ( .D ( n371 ) , .SI ( code_o[0] ) , .SE ( test_se ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n6 ) , .Q ( code_o[1] ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+SDFFRHQXL \code_o_reg[2] ( .D ( n372 ) , .SI ( code_o[1] ) , .SE ( test_se ) , 
+    .CK ( ZCTSNET_0 ) , .RN ( n5 ) , .Q ( code_o[2] ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+SDFFRHQXL \code_o_reg[3] ( .D ( n373 ) , .SI ( code_o[2] ) , .SE ( test_se ) , 
+    .CK ( ZCTSNET_0 ) , .RN ( n5 ) , .Q ( code_o[3] ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+SDFFRHQXL \code_o_reg[4] ( .D ( n374 ) , .SI ( code_o[3] ) , .SE ( test_se ) , 
+    .CK ( ZCTSNET_0 ) , .RN ( n5 ) , .Q ( code_o[4] ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+SDFFRHQXL \code_o_reg[5] ( .D ( n375 ) , .SI ( code_o[4] ) , .SE ( test_se ) , 
+    .CK ( ZCTSNET_0 ) , .RN ( n5 ) , .Q ( code_o[5] ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+SDFFRHQXL \code_o_reg[6] ( .D ( n376 ) , .SI ( code_o[5] ) , .SE ( test_se ) , 
+    .CK ( ZCTSNET_0 ) , .RN ( n5 ) , .Q ( code_o[6] ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
 SDFFRHQXL \code_o_reg[7] ( .D ( n377 ) , .SI ( code_o[6] ) , 
-    .SE ( HFSNET_3 ) , .CK ( clk_i ) , .RN ( n5 ) , .Q ( code_o[7] ) , 
+    .SE ( HFSNET_5 ) , .CK ( ZCTSNET_0 ) , .RN ( n5 ) , .Q ( code_o[7] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \code_o_reg[8] ( .D ( n378 ) , .SI ( code_o[7] ) , 
-    .SE ( HFSNET_3 ) , .CK ( clk_i ) , .RN ( n5 ) , .Q ( code_o[8] ) , 
+    .SE ( HFSNET_5 ) , .CK ( clk_i ) , .RN ( n5 ) , .Q ( code_o[8] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \code_o_reg[9] ( .D ( n379 ) , .SI ( code_o[8] ) , 
-    .SE ( HFSNET_3 ) , .CK ( clk_i ) , .RN ( n5 ) , .Q ( code_o[9] ) , 
+    .SE ( HFSNET_5 ) , .CK ( clk_i ) , .RN ( n5 ) , .Q ( code_o[9] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \code_o_reg[10] ( .D ( n380 ) , .SI ( code_o[9] ) , 
-    .SE ( HFSNET_3 ) , .CK ( clk_i ) , .RN ( n5 ) , .Q ( code_o[10] ) , 
+    .SE ( HFSNET_5 ) , .CK ( clk_i ) , .RN ( n5 ) , .Q ( code_o[10] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \code_o_reg[11] ( .D ( n381 ) , .SI ( code_o[10] ) , 
-    .SE ( HFSNET_3 ) , .CK ( clk_i ) , .RN ( n5 ) , .Q ( code_o[11] ) , 
+    .SE ( HFSNET_5 ) , .CK ( clk_i ) , .RN ( n5 ) , .Q ( code_o[11] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \code_o_reg[12] ( .D ( n382 ) , .SI ( code_o[11] ) , 
-    .SE ( HFSNET_3 ) , .CK ( clk_i ) , .RN ( n5 ) , .Q ( code_o[12] ) , 
+    .SE ( test_se ) , .CK ( clk_i ) , .RN ( n5 ) , .Q ( code_o[12] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \code_o_reg[13] ( .D ( n383 ) , .SI ( code_o[12] ) , 
-    .SE ( HFSNET_3 ) , .CK ( clk_i ) , .RN ( n5 ) , .Q ( code_o[13] ) , 
+    .SE ( test_se ) , .CK ( ZCTSNET_0 ) , .RN ( n5 ) , .Q ( code_o[13] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \code_o_reg[16] ( .D ( n386 ) , .SI ( code_o[15] ) , 
-    .SE ( HFSNET_3 ) , .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( code_o[16] ) , 
+    .SE ( test_se ) , .CK ( ZCTSNET_2 ) , .RN ( n4 ) , .Q ( code_o[16] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \code_o_reg[0] ( .D ( n387 ) , .SI ( bit_q[4] ) , .SE ( HFSNET_3 ) , 
+SDFFRHQXL \code_o_reg[0] ( .D ( n387 ) , .SI ( bit_q[4] ) , .SE ( test_se ) , 
     .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( code_o[0] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL reverse_q_reg ( .D ( n81 ) , .SI ( ropt_net_2 ) , .SE ( HFSNET_8 ) , 
-    .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( reverse_q ) , .VDD ( VDD ) , 
+SDFFRHQXL reverse_q_reg ( .D ( n81 ) , .SI ( set_o[1] ) , .SE ( HFSNET_7 ) , 
+    .CK ( ZCTSNET_3 ) , .RN ( n7 ) , .Q ( reverse_q ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL decision_q_reg ( .D ( n388 ) , .SI ( code_o[16] ) , 
-    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( decision_q ) , 
+SDFFRHQXL decision_q_reg ( .D ( HOLD_ECO_NET_35 ) , .SI ( code_o[16] ) , 
+    .SE ( HFSNET_6 ) , .CK ( clk_i ) , .RN ( n7 ) , .Q ( decision_q ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL done_o_reg ( .D ( N512 ) , .SI ( decision_q ) , .SE ( HFSNET_6 ) , 
-    .CK ( ZCTSNET_1 ) , .RN ( n8 ) , .Q ( done_o ) , .VDD ( VDD ) , 
-    .VSS ( VSS ) ) ;
+    .CK ( clk_i ) , .RN ( n8 ) , .Q ( done_o ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \target_q_reg[0] ( .D ( n389 ) , .SI ( state_q[2] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , .Q ( target_q[0] ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n7 ) , .Q ( target_q[0] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \target_q_reg[4] ( .D ( n83 ) , .SI ( target_q[3] ) , 
-    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_1 ) , .RN ( n8 ) , .Q ( target_q[4] ) , 
+    .SE ( HFSNET_6 ) , .CK ( clk_i ) , .RN ( n8 ) , .Q ( target_q[4] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \target_q_reg[2] ( .D ( n391 ) , .SI ( target_q[1] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n8 ) , .Q ( target_q[2] ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n8 ) , .Q ( target_q[2] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \target_q_reg[1] ( .D ( n390 ) , .SI ( target_q[0] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n8 ) , .Q ( target_q[1] ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n8 ) , .Q ( target_q[1] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \target_q_reg[3] ( .D ( n82 ) , .SI ( target_q[2] ) , 
-    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_1 ) , .RN ( n8 ) , .Q ( target_q[3] ) , 
+    .SE ( HFSNET_6 ) , .CK ( clk_i ) , .RN ( n8 ) , .Q ( target_q[3] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \on_q_reg[19] ( .D ( n350 ) , .SI ( test_si2 ) , .SE ( HFSNET_4 ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( set_o[0] ) , .VDD ( VDD ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n4 ) , .Q ( set_o[0] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 SDFFRHQXL \on_q_reg[18] ( .D ( n349 ) , .SI ( set_o[2] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( set_o[1] ) , .VDD ( VDD ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n4 ) , .Q ( set_o[1] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 SDFFRHQXL \on_q_reg[17] ( .D ( n348 ) , .SI ( set_o[3] ) , .SE ( HFSNET_4 ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( set_o[2] ) , .VDD ( VDD ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n4 ) , .Q ( set_o[2] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \on_q_reg[16] ( .D ( n347 ) , .SI ( set_o[4] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( set_o[3] ) , .VDD ( VDD ) , 
+SDFFRHQXL \on_q_reg[16] ( .D ( n347 ) , .SI ( set_o[4] ) , .SE ( HFSNET_4 ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n4 ) , .Q ( set_o[3] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \on_q_reg[15] ( .D ( n346 ) , .SI ( set_o[5] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( set_o[4] ) , .VDD ( VDD ) , 
+SDFFRHQXL \on_q_reg[15] ( .D ( n346 ) , .SI ( set_o[5] ) , .SE ( HFSNET_4 ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n4 ) , .Q ( set_o[4] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \on_q_reg[14] ( .D ( n345 ) , .SI ( set_o[6] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( set_o[5] ) , .VDD ( VDD ) , 
+SDFFRHQXL \on_q_reg[14] ( .D ( n345 ) , .SI ( set_o[6] ) , .SE ( HFSNET_4 ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n4 ) , .Q ( set_o[5] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \on_q_reg[13] ( .D ( n344 ) , .SI ( set_o[7] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( set_o[6] ) , .VDD ( VDD ) , 
+SDFFRHQXL \on_q_reg[13] ( .D ( n344 ) , .SI ( set_o[7] ) , .SE ( HFSNET_4 ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n4 ) , .Q ( set_o[6] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \on_q_reg[12] ( .D ( n343 ) , .SI ( set_o[8] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n4 ) , .Q ( set_o[7] ) , .VDD ( VDD ) , 
+SDFFRHQXL \on_q_reg[12] ( .D ( n343 ) , .SI ( set_o[8] ) , .SE ( HFSNET_4 ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n4 ) , .Q ( set_o[7] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \on_q_reg[11] ( .D ( n342 ) , .SI ( set_o[9] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n3 ) , .Q ( set_o[8] ) , .VDD ( VDD ) , 
+SDFFRHQXL \on_q_reg[11] ( .D ( n342 ) , .SI ( set_o[9] ) , .SE ( HFSNET_4 ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n3 ) , .Q ( set_o[8] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \on_q_reg[10] ( .D ( n341 ) , .SI ( set_o[10] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n3 ) , .Q ( set_o[9] ) , .VDD ( VDD ) , 
+SDFFRHQXL \on_q_reg[10] ( .D ( n341 ) , .SI ( set_o[10] ) , .SE ( HFSNET_4 ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n3 ) , .Q ( set_o[9] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \on_q_reg[9] ( .D ( n340 ) , .SI ( set_o[11] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n3 ) , .Q ( set_o[10] ) , .VDD ( VDD ) , 
+SDFFRHQXL \on_q_reg[9] ( .D ( n340 ) , .SI ( set_o[11] ) , .SE ( HFSNET_4 ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n3 ) , .Q ( set_o[10] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \on_q_reg[8] ( .D ( n339 ) , .SI ( set_o[12] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n3 ) , .Q ( set_o[11] ) , .VDD ( VDD ) , 
+SDFFRHQXL \on_q_reg[8] ( .D ( n339 ) , .SI ( set_o[12] ) , .SE ( HFSNET_4 ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n3 ) , .Q ( set_o[11] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \on_q_reg[7] ( .D ( n338 ) , .SI ( set_o[13] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n3 ) , .Q ( set_o[12] ) , .VDD ( VDD ) , 
+SDFFRHQXL \on_q_reg[7] ( .D ( n338 ) , .SI ( set_o[13] ) , .SE ( HFSNET_4 ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n3 ) , .Q ( set_o[12] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \on_q_reg[6] ( .D ( n337 ) , .SI ( set_o[14] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n3 ) , .Q ( set_o[13] ) , .VDD ( VDD ) , 
+SDFFRHQXL \on_q_reg[6] ( .D ( n337 ) , .SI ( set_o[14] ) , .SE ( HFSNET_4 ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n3 ) , .Q ( set_o[13] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \on_q_reg[5] ( .D ( n336 ) , .SI ( set_o[15] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n3 ) , .Q ( set_o[14] ) , .VDD ( VDD ) , 
+SDFFRHQXL \on_q_reg[5] ( .D ( n336 ) , .SI ( set_o[15] ) , .SE ( HFSNET_4 ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n3 ) , .Q ( set_o[14] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \on_q_reg[4] ( .D ( n335 ) , .SI ( set_o[16] ) , .SE ( test_se ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n3 ) , .Q ( set_o[15] ) , .VDD ( VDD ) , 
+SDFFRHQXL \on_q_reg[4] ( .D ( n335 ) , .SI ( set_o[16] ) , .SE ( HFSNET_4 ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n3 ) , .Q ( set_o[15] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 SDFFRHQXL \on_q_reg[3] ( .D ( n334 ) , .SI ( set_o[17] ) , .SE ( HFSNET_4 ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n3 ) , .Q ( set_o[16] ) , .VDD ( VDD ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n3 ) , .Q ( set_o[16] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 SDFFRHQXL \on_q_reg[2] ( .D ( n333 ) , .SI ( set_o[18] ) , .SE ( HFSNET_4 ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n3 ) , .Q ( set_o[17] ) , .VDD ( VDD ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n3 ) , .Q ( set_o[17] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 SDFFRHQXL \on_q_reg[1] ( .D ( n332 ) , .SI ( set_o[19] ) , .SE ( HFSNET_4 ) , 
-    .CK ( ZCTSNET_0 ) , .RN ( n3 ) , .Q ( set_o[18] ) , .VDD ( VDD ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n3 ) , .Q ( set_o[18] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \on_q_reg[0] ( .D ( n331 ) , .SI ( negative_q[19] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n3 ) , .Q ( set_o[19] ) , 
-    .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \on_q_reg[0] ( .D ( n331 ) , .SI ( ropt_net_3 ) , .SE ( HFSNET_4 ) , 
+    .CK ( ZCTSNET_2 ) , .RN ( n3 ) , .Q ( set_o[19] ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[18] ( .D ( n352 ) , .SI ( negative_q[17] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n7 ) , 
     .Q ( negative_q[18] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[17] ( .D ( n353 ) , .SI ( negative_q[16] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n7 ) , 
     .Q ( negative_q[17] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[5] ( .D ( n365 ) , .SI ( negative_q[4] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n6 ) , .Q ( negative_q[5] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n6 ) , .Q ( negative_q[5] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[19] ( .D ( n351 ) , .SI ( negative_q[18] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n7 ) , 
     .Q ( negative_q[19] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[16] ( .D ( n354 ) , .SI ( negative_q[15] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n7 ) , 
     .Q ( negative_q[16] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[15] ( .D ( n355 ) , .SI ( negative_q[14] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n7 ) , 
     .Q ( negative_q[15] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[14] ( .D ( n356 ) , .SI ( negative_q[13] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n7 ) , 
     .Q ( negative_q[14] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[13] ( .D ( n357 ) , .SI ( negative_q[12] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n7 ) , 
     .Q ( negative_q[13] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[12] ( .D ( n358 ) , .SI ( negative_q[11] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n7 ) , 
     .Q ( negative_q[12] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[11] ( .D ( n359 ) , .SI ( negative_q[10] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n7 ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n7 ) , 
     .Q ( negative_q[11] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[10] ( .D ( n360 ) , .SI ( negative_q[9] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n6 ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n6 ) , 
     .Q ( negative_q[10] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[9] ( .D ( n361 ) , .SI ( negative_q[8] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_1 ) , .RN ( n6 ) , .Q ( negative_q[9] ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n6 ) , .Q ( negative_q[9] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[8] ( .D ( n362 ) , .SI ( negative_q[7] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_1 ) , .RN ( n6 ) , .Q ( negative_q[8] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n6 ) , .Q ( negative_q[8] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[7] ( .D ( n363 ) , .SI ( negative_q[6] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_1 ) , .RN ( n6 ) , .Q ( negative_q[7] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n6 ) , .Q ( negative_q[7] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[6] ( .D ( n364 ) , .SI ( negative_q[5] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n6 ) , .Q ( negative_q[6] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n6 ) , .Q ( negative_q[6] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[4] ( .D ( n366 ) , .SI ( negative_q[3] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n6 ) , .Q ( negative_q[4] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n6 ) , .Q ( negative_q[4] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[3] ( .D ( n367 ) , .SI ( negative_q[2] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n6 ) , .Q ( negative_q[3] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n6 ) , .Q ( negative_q[3] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[2] ( .D ( n368 ) , .SI ( negative_q[1] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n6 ) , .Q ( negative_q[2] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n6 ) , .Q ( negative_q[2] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[1] ( .D ( n369 ) , .SI ( negative_q[0] ) , 
-    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_0 ) , .RN ( n6 ) , .Q ( negative_q[1] ) , 
+    .SE ( HFSNET_4 ) , .CK ( ZCTSNET_2 ) , .RN ( n6 ) , .Q ( negative_q[1] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \negative_q_reg[0] ( .D ( n370 ) , .SI ( done_o ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n6 ) , .Q ( negative_q[0] ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n6 ) , .Q ( negative_q[0] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \bit_q_reg[2] ( .D ( n394 ) , .SI ( bit_q[1] ) , .SE ( HFSNET_3 ) , 
+SDFFRHQXL \bit_q_reg[2] ( .D ( n394 ) , .SI ( bit_q[1] ) , .SE ( HFSNET_5 ) , 
     .CK ( clk_i ) , .RN ( n9 ) , .Q ( bit_q[2] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \bit_q_reg[3] ( .D ( n393 ) , .SI ( bit_q[2] ) , .SE ( HFSNET_6 ) , 
+SDFFRHQXL \bit_q_reg[3] ( .D ( n393 ) , .SI ( bit_q[2] ) , .SE ( HFSNET_5 ) , 
     .CK ( clk_i ) , .RN ( n9 ) , .Q ( bit_q[3] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \bit_q_reg[4] ( .D ( n41 ) , .SI ( bit_q[3] ) , .SE ( HFSNET_6 ) , 
+SDFFRHQXL \bit_q_reg[4] ( .D ( n41 ) , .SI ( bit_q[3] ) , .SE ( HFSNET_5 ) , 
     .CK ( clk_i ) , .RN ( n9 ) , .Q ( bit_q[4] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 SDFFRHQXL \bit_q_reg[0] ( .D ( n396 ) , .SI ( test_si1 ) , .SE ( HFSNET_5 ) , 
     .CK ( clk_i ) , .RN ( n9 ) , .Q ( bit_q[0] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \bit_q_reg[1] ( .D ( n395 ) , .SI ( bit_q[0] ) , .SE ( HFSNET_3 ) , 
+SDFFRHQXL \bit_q_reg[1] ( .D ( n395 ) , .SI ( bit_q[0] ) , .SE ( HFSNET_5 ) , 
     .CK ( clk_i ) , .RN ( n9 ) , .Q ( bit_q[1] ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 SDFFRHQXL \wait_q_reg[6] ( .D ( n404 ) , .SI ( wait_q[5] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n8 ) , .Q ( wait_q[6] ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n8 ) , .Q ( wait_q[6] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \wait_q_reg[5] ( .D ( n403 ) , .SI ( wait_q[4] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n8 ) , .Q ( wait_q[5] ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n8 ) , .Q ( wait_q[5] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \wait_q_reg[9] ( .D ( n408 ) , .SI ( wait_q[8] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n9 ) , .Q ( test_so1 ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n9 ) , .Q ( test_so1 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \wait_q_reg[2] ( .D ( n400 ) , .SI ( wait_q[1] ) , 
-    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_1 ) , .RN ( n9 ) , .Q ( wait_q[2] ) , 
+    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_3 ) , .RN ( n9 ) , .Q ( wait_q[2] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \wait_q_reg[8] ( .D ( n406 ) , .SI ( wait_q[7] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n8 ) , .Q ( wait_q[8] ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n8 ) , .Q ( wait_q[8] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \wait_q_reg[7] ( .D ( n405 ) , .SI ( wait_q[6] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n8 ) , .Q ( wait_q[7] ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n8 ) , .Q ( wait_q[7] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \wait_q_reg[0] ( .D ( n407 ) , .SI ( timeout_o ) , 
-    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_1 ) , .RN ( n9 ) , .Q ( wait_q[0] ) , 
+    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_3 ) , .RN ( n9 ) , .Q ( wait_q[0] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \wait_q_reg[1] ( .D ( n399 ) , .SI ( wait_q[0] ) , 
-    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_1 ) , .RN ( n9 ) , .Q ( wait_q[1] ) , 
+    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_3 ) , .RN ( n9 ) , .Q ( wait_q[1] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \wait_q_reg[4] ( .D ( n402 ) , .SI ( wait_q[3] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n8 ) , .Q ( wait_q[4] ) , 
+    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_3 ) , .RN ( n8 ) , .Q ( wait_q[4] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \wait_q_reg[3] ( .D ( n401 ) , .SI ( wait_q[2] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n8 ) , .Q ( wait_q[3] ) , 
+    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_3 ) , .RN ( n8 ) , .Q ( wait_q[3] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \state_q_reg[1] ( .D ( n397 ) , .SI ( state_q[0] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n9 ) , .Q ( state_q[1] ) , 
+    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_3 ) , .RN ( n9 ) , .Q ( state_q[1] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \state_q_reg[0] ( .D ( n409 ) , .SI ( reverse_q ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n9 ) , .Q ( state_q[0] ) , 
+    .SE ( HFSNET_7 ) , .CK ( ZCTSNET_3 ) , .RN ( n9 ) , .Q ( state_q[0] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \state_q_reg[2] ( .D ( n398 ) , .SI ( state_q[1] ) , 
-    .SE ( HFSNET_8 ) , .CK ( ZCTSNET_1 ) , .RN ( n9 ) , .Q ( state_q[2] ) , 
+    .SE ( HFSNET_6 ) , .CK ( ZCTSNET_3 ) , .RN ( n9 ) , .Q ( state_q[2] ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-BUFX16 ZCTSBUF_8497_292 ( .A ( ZCTSNET_2 ) , .Y ( ZCTSNET_1 ) , .VDD ( VDD ) , 
+DLY3X1 HOLD_ECO_35 ( .A ( n388 ) , .Y ( HOLD_ECO_NET_35 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-INVXL HFSINV_422_1070 ( .A ( HFSNET_7 ) , .Y ( HFSNET_4 ) , .VDD ( VDD ) , 
+INVX1 HFSINV_1257_1071 ( .A ( HFSNET_8 ) , .Y ( HFSNET_7 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-INVX1 HFSINV_1202_1074 ( .A ( HFSNET_7 ) , .Y ( HFSNET_8 ) , .VDD ( VDD ) , 
-    .VSS ( VSS ) ) ;
-BUFX1 ropt_mt_inst_1243 ( .A ( set_o[1] ) , .Y ( ropt_net_2 ) , .VDD ( VDD ) , 
-    .VSS ( VSS ) ) ;
+BUFX1 ropt_mt_inst_1242 ( .A ( negative_q[19] ) , .Y ( ropt_net_3 ) , 
+    .VDD ( VDD ) , .VSS ( VSS ) ) ;
 endmodule
 
 
@@ -1920,39 +1915,39 @@ wire [31:0] tx_words_q ;
 
 assign scan_out = cal_set_o[0] ;
 
-cali_logic_0009_0004_test_1 u_cali ( .clk_i ( ZCTSNET_1 ) , 
-    .rst_ni ( HFSNET_15 ) , .start_i ( meas_start_q ) , 
+cali_logic_0009_0004_test_1 u_cali ( .clk_i ( ZCTSNET_2 ) , 
+    .rst_ni ( HFSNET_14 ) , .start_i ( meas_start_q ) , 
     .target_i ( reply_cmd_q[4:0] ) , .reverse_i ( reply_cmd_q[5] ) , 
-    .cmp_done_i ( ZBUF_508_0 ) , .cmp_p_i ( cmp_p_i ) , 
+    .cmp_done_i ( ZBUF_429_0 ) , .cmp_p_i ( cmp_p_i ) , 
     .cmp_clk_o ( cal_cmp_clk_o ) , .clamp_o ( cal_clamp_o ) , 
     .az_o ( cal_az_o ) , .bitp_o ( cal_bitp_o ) , .bitn_o ( cal_bitn_o ) , 
     .set_o ( cal_set_o ) , .done_o ( meas_done ) , 
     .timeout_o ( meas_timeout ) , .code_o ( meas_code ) , .test_si2 ( n613 ) , 
     .test_si1 ( adc_dout_o[15] ) , .test_so1 ( n614 ) , 
-    .test_se ( HFSNET_20 ) , .VDD ( VDD ) , .VSS ( VSS ) , 
-    .ZCTSNET_0 ( ZCTSNET_5 ) , .ZCTSNET_2 ( ZCTSNET_7 ) , 
-    .HFSNET_3 ( HFSNET_21 ) , .HFSNET_5 ( HFSNET_22 ) , 
-    .HFSNET_6 ( HFSNET_23 ) , .HFSNET_7 ( HFSNET_26 ) ) ;
-ala_logic_0001_test_1 \with_ala.u_ala ( .clk_i ( ZCTSNET_1 ) , 
-    .rst_ni ( HFSNET_15 ) , .start_i ( ala_start ) , 
+    .test_se ( HFSNET_17 ) , .VDD ( VDD ) , .VSS ( VSS ) , 
+    .ZCTSNET_0 ( ZCTSNET_4 ) , .ZCTSNET_2 ( ZCTSNET_5 ) , 
+    .ZCTSNET_3 ( ZCTSNET_6 ) , .HFSNET_4 ( HFSNET_18 ) , 
+    .HFSNET_5 ( HFSNET_22 ) , .HFSNET_6 ( HFSNET_23 ) , 
+    .HFSNET_8 ( HFSNET_25 ) ) ;
+ala_logic_0001_test_1 \with_ala.u_ala ( .clk_i ( ZCTSNET_3 ) , 
+    .rst_ni ( HFSNET_14 ) , .start_i ( ala_start ) , 
     .slot_sync_i ( slot_sync ) , .slot_live_i ( _0_net_ ) , 
-    .cmp_done_i ( ZBUF_508_0 ) , .cmp_p_i ( cmp_p_i ) , .owner_o ( cts2 ) , 
+    .cmp_done_i ( ZBUF_429_0 ) , .cmp_p_i ( cmp_p_i ) , .owner_o ( cts2 ) , 
     .cmp_clk_o ( ala_cmp_clk_o ) , .step_down_o ( ala_step_down_o ) , 
     .step_up_o ( ala_step_up_o ) , .done_o ( ala_done ) , 
     .fault_o ( ala_fault ) , .search_sum_o ( ala_search ) , 
     .avg_sum_o ( ala_sum ) , .avg_count_o ( ala_count ) , .test_si ( n614 ) , 
-    .test_so ( n613 ) , .test_se ( HFSNET_18 ) , .VDD ( VDD ) , .VSS ( VSS ) , 
+    .test_so ( n613 ) , .test_se ( HFSNET_17 ) , .VDD ( VDD ) , .VSS ( VSS ) , 
     .ZCTSNET_0 ( ZCTSNET_4 ) , .ZCTSNET_1 ( ZCTSNET_5 ) , 
-    .ZCTSNET_2 ( ZCTSNET_6 ) , .HFSNET_5 ( HFSNET_19 ) , 
-    .HFSNET_6 ( HFSNET_20 ) , .HFSNET_7 ( HFSNET_21 ) , 
-    .HFSNET_8 ( scan_en ) ) ;
+    .HFSNET_3 ( HFSNET_18 ) , .HFSNET_4 ( HFSNET_19 ) , 
+    .HFSNET_5 ( scan_en ) ) ;
 adc_digital_top_DW01_dec_0_DW01_dec_3 sub_171 ( .A ( mode_wait_q ) ,
     .SUM ( { N51 , N50 , N49 , N48 , N47 , N46 , N45 , N44 , N43 , N42 , N41 , 
         N40 } ) ,
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NAND3BX4 U345 ( .AN ( cts4 ) , .B ( n225 ) , .C ( HFSNET_14 ) , .Y ( n141 ) , 
+NAND3BX4 U345 ( .AN ( cts4 ) , .B ( n225 ) , .C ( HFSNET_13 ) , .Y ( n141 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-AND4X2 U343 ( .A ( cts3 ) , .B ( ZCTSNET_12 ) , .C ( sar_seen_q ) , 
+AND4X2 U343 ( .A ( cts3 ) , .B ( ZCTSNET_11 ) , .C ( sar_seen_q ) , 
     .D ( run_q ) , .Y ( _0_net_ ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 NAND3X1 U359 ( .A ( run_q ) , .B ( n408 ) , .C ( n544 ) , .Y ( n359 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
@@ -2032,48 +2027,48 @@ MXI2X1 U406 ( .A ( cmd_state_q[2] ) , .B ( n391 ) , .S0 ( n392 ) ,
 NAND2X1 U407 ( .A ( cmd_state_q[2] ) , .B ( n393 ) , .Y ( n391 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 INVX1 U408 ( .A ( n394 ) , .Y ( n389 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-INVX4 ZCTSINV_130_304 ( .A ( n141 ) , .Y ( ZCTSNET_12 ) , .VDD ( VDD ) , 
+CLKINVX4 ZCTSINV_74_303 ( .A ( n141 ) , .Y ( ZCTSNET_11 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 MX2X1 U410 ( .A ( raw_bits_q[0] ) , .B ( sar_bitp_i[0] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n566 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n566 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U411 ( .A ( raw_bits_q[1] ) , .B ( sar_bitp_i[1] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n567 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n567 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U412 ( .A ( raw_bits_q[2] ) , .B ( sar_bitp_i[2] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n568 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n568 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U413 ( .A ( raw_bits_q[3] ) , .B ( sar_bitp_i[3] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n569 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n569 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U414 ( .A ( raw_bits_q[4] ) , .B ( sar_bitp_i[4] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n570 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n570 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U415 ( .A ( raw_bits_q[5] ) , .B ( sar_bitp_i[5] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n571 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n571 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U416 ( .A ( raw_bits_q[6] ) , .B ( sar_bitp_i[6] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n572 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n572 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U417 ( .A ( raw_bits_q[7] ) , .B ( sar_bitp_i[7] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n573 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n573 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U418 ( .A ( raw_bits_q[8] ) , .B ( sar_bitp_i[8] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n574 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n574 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U419 ( .A ( raw_bits_q[9] ) , .B ( sar_bitp_i[9] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n575 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n575 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U420 ( .A ( raw_bits_q[10] ) , .B ( sar_bitp_i[10] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n576 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n576 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U421 ( .A ( raw_bits_q[11] ) , .B ( sar_bitp_i[11] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n577 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n577 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U422 ( .A ( raw_bits_q[12] ) , .B ( sar_bitp_i[12] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n578 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n578 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U423 ( .A ( raw_bits_q[13] ) , .B ( sar_bitp_i[13] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n579 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n579 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U424 ( .A ( raw_bits_q[14] ) , .B ( sar_bitp_i[14] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n580 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n580 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U425 ( .A ( raw_bits_q[15] ) , .B ( sar_bitp_i[15] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n581 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n581 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U426 ( .A ( raw_bits_q[16] ) , .B ( sar_bitp_i[16] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n582 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n582 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U427 ( .A ( raw_bits_q[17] ) , .B ( sar_bitp_i[17] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n583 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n583 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U428 ( .A ( raw_bits_q[18] ) , .B ( sar_bitp_i[18] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n584 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n584 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U429 ( .A ( raw_bits_q[19] ) , .B ( sar_bitp_i[19] ) , 
-    .S0 ( ZBUF_607_0 ) , .Y ( n585 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+    .S0 ( ZBUF_674_0 ) , .Y ( n585 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U430 ( .A ( reply_cmd_q[5] ) , .B ( cmd_pins_i[5] ) , .S0 ( n395 ) , 
     .Y ( n586 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U431 ( .A ( reply_cmd_q[4] ) , .B ( cmd_pins_i[4] ) , .S0 ( n395 ) , 
@@ -2268,9 +2263,9 @@ NOR2BX1 U526 ( .AN ( n454 ) , .B ( cmd_state_q[2] ) , .Y ( n464 ) ,
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 AND4X1 U527 ( .A ( n457 ) , .B ( cmd_state_q[1] ) , .C ( cmd_state_q[0] ) , 
     .D ( n360 ) , .Y ( n454 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-XOR2XL U528 ( .A ( raw_toggle_q ) , .B ( ZBUF_607_0 ) , .Y ( n320 ) , 
+XOR2XL U528 ( .A ( raw_toggle_q ) , .B ( ZBUF_674_0 ) , .Y ( n320 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-MX2X1 U529 ( .A ( packet_epoch_q ) , .B ( epoch_q ) , .S0 ( ZBUF_607_0 ) , 
+MX2X1 U529 ( .A ( packet_epoch_q ) , .B ( epoch_q ) , .S0 ( ZBUF_674_0 ) , 
     .Y ( n318 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 INVX1 U530 ( .A ( run_q ) , .Y ( n367 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MX2X1 U531 ( .A ( raw_bits_q[19] ) , .B ( frame_bits_q[19] ) , .S0 ( n359 ) , 
@@ -2453,14 +2448,14 @@ AOI21X1 U626 ( .A0 ( n457 ) , .A1 ( n360 ) , .B0 ( n429 ) , .Y ( n528 ) ,
 NOR2X1 U627 ( .A ( cdc_sync_q[3] ) , .B ( cdc_sync_q[2] ) , .Y ( n457 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 INVX1 U628 ( .A ( n458 ) , .Y ( n461 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR3X1 U629 ( .A ( mode_wait_q[9] ) , .B ( mode_wait_q[8] ) , 
-    .C ( mode_wait_q[7] ) , .Y ( n532_CDR1 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR3X1 U630 ( .A ( mode_wait_q[6] ) , .B ( mode_wait_q[4] ) , 
-    .C ( mode_wait_q[5] ) , .Y ( n531_CDR1 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR3X1 U631 ( .A ( mode_wait_q[1] ) , .B ( mode_wait_q[2] ) , 
-    .C ( mode_wait_q[3] ) , .Y ( n530_CDR1 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR3X1 U632 ( .A ( mode_wait_q[10] ) , .B ( mode_wait_q[11] ) , 
-    .C ( mode_wait_q[0] ) , .Y ( n529_CDR1 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+NOR3X1 U629 ( .A ( mode_wait_q[9] ) , .B ( mode_wait_q[10] ) , 
+    .C ( mode_wait_q[11] ) , .Y ( n532_CDR1 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+NOR3X1 U630 ( .A ( mode_wait_q[4] ) , .B ( mode_wait_q[3] ) , 
+    .C ( mode_wait_q[2] ) , .Y ( n531_CDR1 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+NOR3X1 U631 ( .A ( mode_wait_q[1] ) , .B ( mode_wait_q[5] ) , 
+    .C ( mode_wait_q[0] ) , .Y ( n530_CDR1 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+NOR3X1 U632 ( .A ( mode_wait_q[7] ) , .B ( mode_wait_q[8] ) , 
+    .C ( mode_wait_q[6] ) , .Y ( n529_CDR1 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 NOR2X1 U633 ( .A ( n450 ) , .B ( cmd_state_q[2] ) , .Y ( n427 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 INVX1 U634 ( .A ( cmd_state_q[1] ) , .Y ( n450 ) , .VDD ( VDD ) , 
@@ -2510,7 +2505,7 @@ AOI221X1 U655 ( .A0 ( n374 ) , .A1 ( frame_fault_q ) , .B0 ( data_valid_o ) ,
 INVX1 U656 ( .A ( n542 ) , .Y ( n541 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 AOI22X1 U657 ( .A0 ( adc_dout_o[13] ) , .A1 ( n362 ) , .B0 ( n401 ) , 
     .B1 ( reply_error_q[2] ) , .Y ( n542 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-NOR2X2 U658 ( .A ( n435 ) , .B ( n364 ) , .Y ( n373 ) , .VDD ( VDD ) , 
+NOR2X1 U658 ( .A ( n435 ) , .B ( n364 ) , .Y ( n373 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 NOR2BX1 U659 ( .AN ( frame_valid_q ) , .B ( n435 ) , .Y ( n374 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
@@ -2555,473 +2550,543 @@ INVX1 U679 ( .A ( n466 ) , .Y ( n393 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 NOR2X1 U680 ( .A ( cmd_state_q[1] ) , .B ( cmd_state_q[0] ) , .Y ( n466 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL epoch_q_reg ( .D ( n592 ) , .SI ( cmd_sync_q ) , .SE ( scan_en ) , 
-    .CK ( n637 ) , .RN ( HFSNET_14 ) , .Q ( epoch_q ) , .VDD ( VDD ) , 
+    .CK ( n637 ) , .RN ( HFSNET_13 ) , .Q ( epoch_q ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[19] ( .D ( n585 ) , .SI ( raw_bits_q[18] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_14 ) , 
-    .Q ( raw_bits_q[19] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[18] ( .D ( n584 ) , .SI ( raw_bits_q[17] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_14 ) , 
-    .Q ( raw_bits_q[18] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[17] ( .D ( n583 ) , .SI ( raw_bits_q[16] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_14 ) , 
-    .Q ( raw_bits_q[17] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[16] ( .D ( n582 ) , .SI ( raw_bits_q[15] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_14 ) , 
-    .Q ( raw_bits_q[16] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[15] ( .D ( n581 ) , .SI ( raw_bits_q[14] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_14 ) , 
-    .Q ( raw_bits_q[15] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[14] ( .D ( n580 ) , .SI ( raw_bits_q[13] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_13 ) , 
-    .Q ( raw_bits_q[14] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[13] ( .D ( n579 ) , .SI ( raw_bits_q[12] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_13 ) , 
-    .Q ( raw_bits_q[13] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[12] ( .D ( n578 ) , .SI ( raw_bits_q[11] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_13 ) , 
-    .Q ( raw_bits_q[12] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[11] ( .D ( n577 ) , .SI ( raw_bits_q[10] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_13 ) , 
-    .Q ( raw_bits_q[11] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[10] ( .D ( n576 ) , .SI ( raw_bits_q[9] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_13 ) , 
-    .Q ( raw_bits_q[10] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[9] ( .D ( n575 ) , .SI ( raw_bits_q[8] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_13 ) , 
-    .Q ( raw_bits_q[9] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[8] ( .D ( n574 ) , .SI ( raw_bits_q[7] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_13 ) , 
-    .Q ( raw_bits_q[8] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[7] ( .D ( n573 ) , .SI ( raw_bits_q[6] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_13 ) , 
-    .Q ( raw_bits_q[7] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[6] ( .D ( n572 ) , .SI ( raw_bits_q[5] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_13 ) , 
-    .Q ( raw_bits_q[6] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[5] ( .D ( n571 ) , .SI ( raw_bits_q[4] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_13 ) , 
-    .Q ( raw_bits_q[5] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[4] ( .D ( n570 ) , .SI ( raw_bits_q[3] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_13 ) , 
-    .Q ( raw_bits_q[4] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[3] ( .D ( n569 ) , .SI ( raw_bits_q[2] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_13 ) , 
-    .Q ( raw_bits_q[3] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[2] ( .D ( n568 ) , .SI ( raw_bits_q[1] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_13 ) , 
-    .Q ( raw_bits_q[2] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[1] ( .D ( n567 ) , .SI ( raw_bits_q[0] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_13 ) , 
-    .Q ( raw_bits_q[1] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \raw_bits_q_reg[0] ( .D ( n566 ) , .SI ( packet_epoch_q ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_15 ) , 
-    .Q ( raw_bits_q[0] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[19] ( .D ( HOLD_ECO_NET_17 ) , 
+    .SI ( raw_bits_q[18] ) , .SE ( scan_en ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_13 ) , .Q ( raw_bits_q[19] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[18] ( .D ( HOLD_ECO_NET_16 ) , 
+    .SI ( raw_bits_q[17] ) , .SE ( scan_en ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_13 ) , .Q ( raw_bits_q[18] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[17] ( .D ( HOLD_ECO_NET_15 ) , 
+    .SI ( raw_bits_q[16] ) , .SE ( scan_en ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_13 ) , .Q ( raw_bits_q[17] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[16] ( .D ( HOLD_ECO_NET_14 ) , 
+    .SI ( raw_bits_q[15] ) , .SE ( scan_en ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_13 ) , .Q ( raw_bits_q[16] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[15] ( .D ( HOLD_ECO_NET_13 ) , 
+    .SI ( raw_bits_q[14] ) , .SE ( scan_en ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_13 ) , .Q ( raw_bits_q[15] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[14] ( .D ( HOLD_ECO_NET_12 ) , 
+    .SI ( raw_bits_q[13] ) , .SE ( HFSNET_20 ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_15 ) , .Q ( raw_bits_q[14] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[13] ( .D ( HOLD_ECO_NET_11 ) , 
+    .SI ( raw_bits_q[12] ) , .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_12 ) , .Q ( raw_bits_q[13] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[12] ( .D ( HOLD_ECO_NET_10 ) , 
+    .SI ( raw_bits_q[11] ) , .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_12 ) , .Q ( raw_bits_q[12] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[11] ( .D ( HOLD_ECO_NET_9 ) , 
+    .SI ( raw_bits_q[10] ) , .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_12 ) , .Q ( raw_bits_q[11] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[10] ( .D ( HOLD_ECO_NET_8 ) , 
+    .SI ( raw_bits_q[9] ) , .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_12 ) , .Q ( raw_bits_q[10] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[9] ( .D ( HOLD_ECO_NET_26 ) , 
+    .SI ( raw_bits_q[8] ) , .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_12 ) , .Q ( raw_bits_q[9] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[8] ( .D ( HOLD_ECO_NET_25 ) , 
+    .SI ( raw_bits_q[7] ) , .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_12 ) , .Q ( raw_bits_q[8] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[7] ( .D ( HOLD_ECO_NET_24 ) , 
+    .SI ( raw_bits_q[6] ) , .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_12 ) , .Q ( raw_bits_q[7] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[6] ( .D ( HOLD_ECO_NET_23 ) , 
+    .SI ( raw_bits_q[5] ) , .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_12 ) , .Q ( raw_bits_q[6] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[5] ( .D ( HOLD_ECO_NET_22 ) , 
+    .SI ( raw_bits_q[4] ) , .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_12 ) , .Q ( raw_bits_q[5] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[4] ( .D ( HOLD_ECO_NET_21 ) , 
+    .SI ( raw_bits_q[3] ) , .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_12 ) , .Q ( raw_bits_q[4] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[3] ( .D ( HOLD_ECO_NET_20 ) , 
+    .SI ( raw_bits_q[2] ) , .SE ( HFSNET_23 ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_12 ) , .Q ( raw_bits_q[3] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[2] ( .D ( HOLD_ECO_NET_19 ) , 
+    .SI ( raw_bits_q[1] ) , .SE ( HFSNET_22 ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_12 ) , .Q ( raw_bits_q[2] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[1] ( .D ( HOLD_ECO_NET_18 ) , 
+    .SI ( raw_bits_q[0] ) , .SE ( HFSNET_22 ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_12 ) , .Q ( raw_bits_q[1] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \raw_bits_q_reg[0] ( .D ( HOLD_ECO_NET_7 ) , 
+    .SI ( packet_epoch_q ) , .SE ( HFSNET_20 ) , .CK ( ZCTSNET_0 ) , 
+    .RN ( HFSNET_15 ) , .Q ( raw_bits_q[0] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL packet_epoch_q_reg ( .D ( n318 ) , .SI ( mode_wait_q[11] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_0 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_15 ) , 
     .Q ( packet_epoch_q ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL raw_toggle_q_reg ( .D ( n320 ) , .SI ( raw_seen_q ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_16 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_0 ) , .RN ( HFSNET_15 ) , 
     .Q ( raw_toggle_q ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL sar_seen_q_reg ( .D ( VDD ) , .SI ( run_q ) , .SE ( scan_en ) , 
     .CK ( ZCTSNET_0 ) , .RN ( n634 ) , .Q ( sar_seen_q ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-SDFFSXL cali_en_req_q_reg ( .D ( n337 ) , .SI ( n226 ) , .SE ( HFSNET_24 ) , 
-    .CK ( ZCTSNET_7 ) , .SN ( rst_ni ) , .Q ( cali_en_req_q ) , .QN ( n227 ) , 
+SDFFSXL cali_en_req_q_reg ( .D ( n337 ) , .SI ( n226 ) , .SE ( HFSNET_21 ) , 
+    .CK ( ZCTSNET_1 ) , .SN ( rst_ni ) , .Q ( cali_en_req_q ) , .QN ( n227 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[15] ( .D ( n603 ) , .SI ( frame_bits_q[14] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( scan_en ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( frame_bits_q[15] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[14] ( .D ( n602 ) , .SI ( frame_bits_q[13] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_14 ) , 
     .Q ( frame_bits_q[14] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[31] ( .D ( n307 ) , .SI ( tx_words_q[30] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[31] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[30] ( .D ( n303 ) , .SI ( tx_words_q[29] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[30] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[18] ( .D ( n606 ) , .SI ( frame_bits_q[17] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( scan_en ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( frame_bits_q[18] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[17] ( .D ( n605 ) , .SI ( frame_bits_q[16] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( scan_en ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( frame_bits_q[17] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL frame_ala_q_reg ( .D ( n341 ) , .SI ( epoch_q ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_15 ) , 
-    .Q ( frame_ala_q ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \reply_cmd_q_reg[5] ( .D ( n586 ) , .SI ( reply_cmd_q[4] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
-    .Q ( reply_cmd_q[5] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL frame_ala_q_reg ( .D ( n341 ) , .SI ( epoch_q ) , .SE ( scan_en ) , 
+    .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , .Q ( frame_ala_q ) , 
+    .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \reply_cmd_q_reg[5] ( .D ( HOLD_ECO_NET_32 ) , 
+    .SI ( reply_cmd_q[4] ) , .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , 
+    .RN ( HFSNET_15 ) , .Q ( reply_cmd_q[5] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[19] ( .D ( n316 ) , .SI ( frame_bits_q[18] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( scan_en ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( frame_bits_q[19] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[16] ( .D ( n604 ) , .SI ( frame_bits_q[15] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( scan_en ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( frame_bits_q[16] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[13] ( .D ( n301 ) , .SI ( frame_bits_q[12] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_12 ) , 
     .Q ( frame_bits_q[13] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[12] ( .D ( n299 ) , .SI ( frame_bits_q[11] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_13 ) , 
+    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_12 ) , 
     .Q ( frame_bits_q[12] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[11] ( .D ( n297 ) , .SI ( frame_bits_q[10] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_13 ) , 
+    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_12 ) , 
     .Q ( frame_bits_q[11] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[10] ( .D ( n295 ) , .SI ( frame_bits_q[9] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_13 ) , 
+    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_12 ) , 
     .Q ( frame_bits_q[10] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[9] ( .D ( n293 ) , .SI ( frame_bits_q[8] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_13 ) , 
+    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_12 ) , 
     .Q ( frame_bits_q[9] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[8] ( .D ( n291 ) , .SI ( frame_bits_q[7] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_13 ) , 
+    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_12 ) , 
     .Q ( frame_bits_q[8] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[7] ( .D ( n289 ) , .SI ( frame_bits_q[6] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_13 ) , 
+    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_12 ) , 
     .Q ( frame_bits_q[7] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[6] ( .D ( n287 ) , .SI ( frame_bits_q[5] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_13 ) , 
+    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_12 ) , 
     .Q ( frame_bits_q[6] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[5] ( .D ( n285 ) , .SI ( frame_bits_q[4] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_12 ) , 
     .Q ( frame_bits_q[5] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[4] ( .D ( n283 ) , .SI ( frame_bits_q[3] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_12 ) , 
     .Q ( frame_bits_q[4] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[3] ( .D ( n281 ) , .SI ( frame_bits_q[2] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_12 ) , 
     .Q ( frame_bits_q[3] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[2] ( .D ( n279 ) , .SI ( frame_bits_q[1] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_14 ) , 
     .Q ( frame_bits_q[2] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[1] ( .D ( n277 ) , .SI ( frame_bits_q[0] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_14 ) , 
     .Q ( frame_bits_q[1] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \frame_bits_q_reg[0] ( .D ( n275 ) , .SI ( frame_ala_q ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
     .Q ( frame_bits_q[0] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL frame_fault_q_reg ( .D ( n230 ) , .SI ( frame_bits_q[19] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
+    .SE ( scan_en ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( frame_fault_q ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[0] ( .D ( n555 ) , .SI ( tx_remaining_q[1] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( HFSNET_19 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( tx_words_q[0] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[1] ( .D ( n556 ) , .SI ( tx_words_q[0] ) , 
-    .SE ( HFSNET_18 ) , .CK ( ZCTSNET_6 ) , .RN ( HFSNET_14 ) , 
+    .SE ( HFSNET_19 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[1] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[2] ( .D ( n557 ) , .SI ( tx_words_q[1] ) , 
-    .SE ( HFSNET_18 ) , .CK ( ZCTSNET_6 ) , .RN ( HFSNET_14 ) , 
+    .SE ( HFSNET_19 ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[2] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[3] ( .D ( n558 ) , .SI ( tx_words_q[2] ) , 
-    .SE ( HFSNET_18 ) , .CK ( ZCTSNET_6 ) , .RN ( HFSNET_14 ) , 
+    .SE ( HFSNET_19 ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[3] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[4] ( .D ( n560 ) , .SI ( tx_words_q[3] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( HFSNET_19 ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[4] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[5] ( .D ( n561 ) , .SI ( tx_words_q[4] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[5] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[6] ( .D ( n562 ) , .SI ( tx_words_q[5] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_7 ) , .RN ( HFSNET_14 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[6] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[7] ( .D ( n563 ) , .SI ( tx_words_q[6] ) , 
-    .SE ( HFSNET_18 ) , .CK ( ZCTSNET_6 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[7] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[8] ( .D ( n559 ) , .SI ( tx_words_q[7] ) , 
-    .SE ( HFSNET_18 ) , .CK ( ZCTSNET_6 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[8] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[9] ( .D ( n551 ) , .SI ( tx_words_q[8] ) , 
-    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_6 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[9] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[10] ( .D ( n552 ) , .SI ( tx_words_q[9] ) , 
-    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[10] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[11] ( .D ( n553 ) , .SI ( tx_words_q[10] ) , 
-    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_17 ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[11] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[12] ( .D ( n554 ) , .SI ( tx_words_q[11] ) , 
-    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_19 ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[12] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[13] ( .D ( n550 ) , .SI ( tx_words_q[12] ) , 
-    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_6 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_19 ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[13] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[17] ( .D ( n270 ) , .SI ( tx_words_q[16] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_6 ) , .RN ( HFSNET_15 ) , 
+    .SE ( scan_en ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( tx_words_q[17] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[18] ( .D ( n267 ) , .SI ( tx_words_q[17] ) , 
-    .SE ( HFSNET_18 ) , .CK ( ZCTSNET_7 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[18] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[20] ( .D ( n261 ) , .SI ( tx_words_q[19] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_7 ) , .RN ( HFSNET_14 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[20] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[21] ( .D ( n258 ) , .SI ( tx_words_q[20] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[21] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[22] ( .D ( n255 ) , .SI ( tx_words_q[21] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[22] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[23] ( .D ( n252 ) , .SI ( tx_words_q[22] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[23] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[24] ( .D ( n249 ) , .SI ( tx_words_q[23] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[24] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[25] ( .D ( n246 ) , .SI ( tx_words_q[24] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[25] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[26] ( .D ( n243 ) , .SI ( tx_words_q[25] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[26] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[27] ( .D ( n240 ) , .SI ( tx_words_q[26] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[27] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[28] ( .D ( n237 ) , .SI ( tx_words_q[27] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[28] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[16] ( .D ( n273 ) , .SI ( tx_words_q[13] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_6 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[16] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[19] ( .D ( n264 ) , .SI ( tx_words_q[18] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_7 ) , .RN ( HFSNET_14 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[19] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[29] ( .D ( n235 ) , .SI ( tx_words_q[28] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_14 ) , 
     .Q ( tx_words_q[29] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \reply_cmd_q_reg[6] ( .D ( n348 ) , .SI ( reply_cmd_q[5] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
-    .Q ( reply_cmd_q[6] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \reply_cmd_q_reg[7] ( .D ( n347 ) , .SI ( reply_cmd_q[6] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
-    .Q ( reply_cmd_q[7] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \reply_cmd_q_reg[6] ( .D ( HOLD_ECO_NET_33 ) , 
+    .SI ( reply_cmd_q[5] ) , .SE ( HFSNET_24 ) , .CK ( ZCTSNET_1 ) , 
+    .RN ( HFSNET_15 ) , .Q ( reply_cmd_q[6] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \reply_cmd_q_reg[7] ( .D ( HOLD_ECO_NET_34 ) , 
+    .SI ( reply_cmd_q[6] ) , .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , 
+    .RN ( HFSNET_15 ) , .Q ( reply_cmd_q[7] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \reply_error_q_reg[0] ( .D ( n345 ) , .SI ( reply_cmd_q[7] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
     .Q ( reply_error_q[0] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \reply_error_q_reg[2] ( .D ( n593 ) , .SI ( reply_error_q[1] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( rst_ni ) , 
     .Q ( reply_error_q[2] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \reply_error_q_reg[1] ( .D ( n234 ) , .SI ( reply_error_q[0] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( rst_ni ) , 
     .Q ( reply_error_q[1] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \cdc_sync_q_reg[3] ( .D ( cdc_meta_q[3] ) , .SI ( cdc_sync_q[2] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
     .Q ( cdc_sync_q[3] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \cdc_sync_q_reg[2] ( .D ( cdc_meta_q[2] ) , .SI ( n548 ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_12 ) , 
     .Q ( cdc_sync_q[2] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \reply_cmd_q_reg[4] ( .D ( n587 ) , .SI ( reply_cmd_q[3] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
-    .Q ( reply_cmd_q[4] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \reply_cmd_q_reg[3] ( .D ( n588 ) , .SI ( reply_cmd_q[2] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
-    .Q ( reply_cmd_q[3] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \reply_cmd_q_reg[4] ( .D ( HOLD_ECO_NET_31 ) , 
+    .SI ( reply_cmd_q[3] ) , .SE ( HFSNET_20 ) , .CK ( ZCTSNET_1 ) , 
+    .RN ( HFSNET_15 ) , .Q ( reply_cmd_q[4] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \reply_cmd_q_reg[3] ( .D ( HOLD_ECO_NET_30 ) , 
+    .SI ( reply_cmd_q[2] ) , .SE ( HFSNET_24 ) , .CK ( ZCTSNET_1 ) , 
+    .RN ( HFSNET_15 ) , .Q ( reply_cmd_q[3] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[32] ( .D ( n272 ) , .SI ( tx_words_q[31] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( adc_dout_o[0] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL frame_overrun_o_reg ( .D ( n601 ) , .SI ( frame_fault_q ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
+    .SE ( scan_en ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( frame_overrun_o ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[47] ( .D ( n610 ) , .SI ( adc_dout_o[14] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_15 ) , 
     .Q ( adc_dout_o[15] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[33] ( .D ( n609 ) , .SI ( adc_dout_o[0] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( scan_en ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( adc_dout_o[1] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[34] ( .D ( n608 ) , .SI ( adc_dout_o[1] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( scan_en ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( adc_dout_o[2] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[35] ( .D ( n263 ) , .SI ( adc_dout_o[2] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( adc_dout_o[3] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[36] ( .D ( n595 ) , .SI ( adc_dout_o[3] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( adc_dout_o[4] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[37] ( .D ( n596 ) , .SI ( adc_dout_o[4] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( adc_dout_o[5] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[38] ( .D ( n597 ) , .SI ( adc_dout_o[5] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( adc_dout_o[6] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[39] ( .D ( n598 ) , .SI ( adc_dout_o[6] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( adc_dout_o[7] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[40] ( .D ( n599 ) , .SI ( adc_dout_o[7] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
+    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( adc_dout_o[8] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[41] ( .D ( n245 ) , .SI ( adc_dout_o[8] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
+    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_15 ) , 
     .Q ( adc_dout_o[9] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[42] ( .D ( n242 ) , .SI ( adc_dout_o[9] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
+    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_15 ) , 
     .Q ( adc_dout_o[10] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[43] ( .D ( n600 ) , .SI ( adc_dout_o[10] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
+    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
     .Q ( adc_dout_o[11] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[44] ( .D ( n233 ) , .SI ( adc_dout_o[11] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
+    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
     .Q ( adc_dout_o[12] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[46] ( .D ( n607 ) , .SI ( adc_dout_o[13] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_15 ) , 
     .Q ( adc_dout_o[14] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_words_q_reg[45] ( .D ( n229 ) , .SI ( adc_dout_o[12] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
+    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
     .Q ( adc_dout_o[13] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \mode_wait_q_reg[7] ( .D ( n325 ) , .SI ( mode_wait_q[6] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_7 ) , .RN ( HFSNET_13 ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( rst_ni ) , 
     .Q ( mode_wait_q[7] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \mode_wait_q_reg[11] ( .D ( n321 ) , .SI ( mode_wait_q[10] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( rst_ni ) , 
     .Q ( mode_wait_q[11] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFSXL \cdc_sync_q_reg[1] ( .D ( cdc_meta_q[1] ) , .SI ( ZBUF_508_0 ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .SN ( rst_ni ) , .Q ( n548 ) , 
+SDFFSXL \cdc_sync_q_reg[1] ( .D ( cdc_meta_q[1] ) , .SI ( ZBUF_429_0 ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .SN ( HFSNET_12 ) , .Q ( n548 ) , 
     .QN ( n360 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \mode_wait_q_reg[9] ( .D ( n323 ) , .SI ( mode_wait_q[8] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_7 ) , .RN ( HFSNET_13 ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( rst_ni ) , 
     .Q ( mode_wait_q[9] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \mode_wait_q_reg[10] ( .D ( n322 ) , .SI ( mode_wait_q[9] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_7 ) , .RN ( HFSNET_13 ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( rst_ni ) , 
     .Q ( mode_wait_q[10] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \mode_wait_q_reg[8] ( .D ( n324 ) , .SI ( mode_wait_q[7] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_7 ) , .RN ( HFSNET_13 ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( rst_ni ) , 
     .Q ( mode_wait_q[8] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL tx_first_q_reg ( .D ( n334 ) , .SI ( sar_seen_q ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( scan_en ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( tx_first_q ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL cmd_sync_q_reg ( .D ( cmd_meta_q ) , .SI ( cmd_state_q[2] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( rst_ni ) , 
     .Q ( cmd_sync_q ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL cmd_seen_q_reg ( .D ( n594 ) , .SI ( cmd_meta_q ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( rst_ni ) , 
     .Q ( cmd_seen_q ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \reply_cmd_q_reg[2] ( .D ( n589 ) , .SI ( reply_cmd_q[1] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
-    .Q ( reply_cmd_q[2] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \reply_cmd_q_reg[2] ( .D ( HOLD_ECO_NET_29 ) , 
+    .SI ( reply_cmd_q[1] ) , .SE ( HFSNET_24 ) , .CK ( ZCTSNET_1 ) , 
+    .RN ( HFSNET_15 ) , .Q ( reply_cmd_q[2] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFSXL cal_req_trial_o_reg ( .D ( n333 ) , .SI ( ala_pending_q ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .SN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .SN ( HFSNET_15 ) , 
     .Q ( cal_req_trial_o ) , .QN ( n226 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \mode_wait_q_reg[6] ( .D ( n326 ) , .SI ( mode_wait_q[5] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_7 ) , .RN ( HFSNET_13 ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_12 ) , 
     .Q ( mode_wait_q[6] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \reply_cmd_q_reg[1] ( .D ( n590 ) , .SI ( reply_cmd_q[0] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
-    .Q ( reply_cmd_q[1] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \reply_cmd_q_reg[0] ( .D ( n591 ) , .SI ( raw_toggle_q ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
-    .Q ( reply_cmd_q[0] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \reply_cmd_q_reg[1] ( .D ( HOLD_ECO_NET_28 ) , 
+    .SI ( reply_cmd_q[0] ) , .SE ( HFSNET_24 ) , .CK ( ZCTSNET_1 ) , 
+    .RN ( HFSNET_15 ) , .Q ( reply_cmd_q[1] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \reply_cmd_q_reg[0] ( .D ( HOLD_ECO_NET_27 ) , 
+    .SI ( raw_toggle_q ) , .SE ( HFSNET_24 ) , .CK ( ZCTSNET_1 ) , 
+    .RN ( HFSNET_15 ) , .Q ( reply_cmd_q[0] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFNSXL cali_en_o_reg ( .D ( cali_en_meta_q ) , .SI ( n617 ) , 
-    .SE ( HFSNET_24 ) , .CKN ( n628 ) , .SN ( rst_ni ) , .Q ( cali_en_o ) , 
+    .SE ( HFSNET_21 ) , .CKN ( n628 ) , .SN ( rst_ni ) , .Q ( cali_en_o ) , 
     .QN ( n225 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL meas_start_q_reg ( .D ( N130 ) , .SI ( frame_valid_q ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+SDFFRHQXL meas_start_q_reg ( .D ( HOLD_ECO_NET_6 ) , .SI ( frame_valid_q ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
     .Q ( meas_start_q ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \mode_wait_q_reg[5] ( .D ( n327 ) , .SI ( mode_wait_q[4] ) , 
-    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_7 ) , .RN ( HFSNET_13 ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_12 ) , 
     .Q ( mode_wait_q[5] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL ala_enable_q_reg ( .D ( n346 ) , .SI ( n225 ) , .SE ( HFSNET_25 ) , 
-    .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , .Q ( ala_enable_q ) , 
-    .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL ala_enable_q_reg ( .D ( HOLD_ECO_NET_1 ) , .SI ( n225 ) , 
+    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
+    .Q ( ala_enable_q ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \mode_wait_q_reg[4] ( .D ( n328 ) , .SI ( mode_wait_q[3] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_7 ) , .RN ( HFSNET_13 ) , 
+    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_12 ) , 
     .Q ( mode_wait_q[4] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \cdc_sync_q_reg[0] ( .D ( cdc_meta_q[0] ) , .SI ( cdc_meta_q[5] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_12 ) , 
     .Q ( cdc_sync_q[0] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \mode_wait_q_reg[3] ( .D ( n329 ) , .SI ( mode_wait_q[2] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_23 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_12 ) , 
     .Q ( mode_wait_q[3] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \cdc_sync_q_reg[4] ( .D ( cdc_meta_q[4] ) , .SI ( cdc_sync_q[3] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
     .Q ( cdc_sync_q[4] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \mode_wait_q_reg[2] ( .D ( n330 ) , .SI ( mode_wait_q[1] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( HFSNET_13 ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_12 ) , 
     .Q ( mode_wait_q[2] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL run_q_reg ( .D ( n344 ) , .SI ( reply_error_q[2] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , .Q ( run_q ) , 
+    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , .Q ( run_q ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \mode_wait_q_reg[0] ( .D ( n332 ) , .SI ( meas_start_q ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_12 ) , 
     .Q ( mode_wait_q[0] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL ala_pending_q_reg ( .D ( n549 ) , .SI ( ala_enable_q ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
+    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( ala_pending_q ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL frame_valid_q_reg ( .D ( n343 ) , .SI ( frame_overrun_o ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
+    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( frame_valid_q ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \mode_wait_q_reg[1] ( .D ( n331 ) , .SI ( mode_wait_q[0] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_12 ) , 
     .Q ( mode_wait_q[1] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \cdc_sync_q_reg[5] ( .D ( cdc_meta_q[5] ) , .SI ( cdc_sync_q[4] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
     .Q ( cdc_sync_q[5] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL raw_seen_q_reg ( .D ( cdc_sync_q[5] ) , .SI ( raw_bits_q[19] ) , 
-    .SE ( HFSNET_25 ) , .CK ( ZCTSNET_2 ) , .RN ( HFSNET_16 ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
     .Q ( raw_seen_q ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \cmd_state_q_reg[1] ( .D ( n336 ) , .SI ( cmd_state_q[0] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
-    .Q ( cmd_state_q[1] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+SDFFRHQXL \cmd_state_q_reg[1] ( .D ( HOLD_ECO_NET_36 ) , 
+    .SI ( cmd_state_q[0] ) , .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , 
+    .RN ( rst_ni ) , .Q ( cmd_state_q[1] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \cmd_state_q_reg[0] ( .D ( n338 ) , .SI ( cmd_seen_q ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( rst_ni ) , 
     .Q ( cmd_state_q[0] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \cmd_state_q_reg[2] ( .D ( n564 ) , .SI ( cmd_state_q[1] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( rst_ni ) , 
     .Q ( cmd_state_q[2] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_remaining_q_reg[0] ( .D ( n340 ) , .SI ( tx_first_q ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( scan_en ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( tx_remaining_q[0] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \tx_remaining_q_reg[1] ( .D ( n611 ) , .SI ( tx_remaining_q[0] ) , 
-    .SE ( scan_en ) , .CK ( ZCTSNET_4 ) , .RN ( HFSNET_14 ) , 
+    .SE ( HFSNET_19 ) , .CK ( ZCTSNET_3 ) , .RN ( HFSNET_13 ) , 
     .Q ( tx_remaining_q[1] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFNSXL cali_en_meta_q_reg ( .D ( cali_en_req_q ) , .SI ( scan_in ) , 
-    .SE ( HFSNET_24 ) , .CKN ( n628 ) , .SN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CKN ( n628 ) , .SN ( rst_ni ) , 
     .Q ( cali_en_meta_q ) , .QN ( n617 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \cdc_meta_q_reg[4] ( .D ( epoch_q ) , .SI ( cdc_meta_q[3] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
     .Q ( cdc_meta_q[4] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \cdc_meta_q_reg[3] ( .D ( trial_fail_i ) , .SI ( cdc_meta_q[2] ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+SDFFRHQXL \cdc_meta_q_reg[3] ( .D ( HOLD_ECO_NET_4 ) , .SI ( cdc_meta_q[2] ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_12 ) , 
     .Q ( cdc_meta_q[3] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \cdc_meta_q_reg[2] ( .D ( trial_done_i ) , .SI ( n616 ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+SDFFRHQXL \cdc_meta_q_reg[2] ( .D ( HOLD_ECO_NET_3 ) , .SI ( n616 ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_12 ) , 
     .Q ( cdc_meta_q[2] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL \cdc_meta_q_reg[0] ( .D ( cmp_done_i ) , .SI ( cali_en_req_q ) , 
-    .SE ( HFSNET_22 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+SDFFRHQXL \cdc_meta_q_reg[0] ( .D ( HOLD_ECO_NET_2 ) , .SI ( cali_en_req_q ) , 
+    .SE ( HFSNET_20 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
     .Q ( cdc_meta_q[0] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-SDFFRHQXL cmd_meta_q_reg ( .D ( cmd_toggle_i ) , .SI ( cdc_sync_q[5] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .RN ( rst_ni ) , 
+SDFFRHQXL cmd_meta_q_reg ( .D ( HOLD_ECO_NET_5 ) , .SI ( cdc_sync_q[5] ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( rst_ni ) , 
     .Q ( cmd_meta_q ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFRHQXL \cdc_meta_q_reg[5] ( .D ( raw_toggle_q ) , .SI ( cdc_meta_q[4] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_2 ) , .RN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .RN ( HFSNET_15 ) , 
     .Q ( cdc_meta_q[5] ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 SDFFSXL \cdc_meta_q_reg[1] ( .D ( cali_en_o ) , .SI ( cdc_meta_q[0] ) , 
-    .SE ( HFSNET_24 ) , .CK ( ZCTSNET_7 ) , .SN ( rst_ni ) , 
+    .SE ( HFSNET_21 ) , .CK ( ZCTSNET_1 ) , .SN ( HFSNET_12 ) , 
     .Q ( cdc_meta_q[1] ) , .QN ( n616 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-INVX4 ZCTSINV_12_301 ( .A ( clk_in_i ) , .Y ( ZCTSNET_10 ) , .VDD ( VDD ) , 
+INVX4 ZCTSINV_12_300 ( .A ( clk_in_i ) , .Y ( ZCTSNET_9 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 INVXL U682 ( .A ( test_clk_i ) , .Y ( n618 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-MXI2X2 U683 ( .A ( ZCTSNET_10 ) , .B ( n618 ) , .S0 ( test_mode_i ) , 
+MXI2X1 U683 ( .A ( ZCTSNET_9 ) , .B ( n618 ) , .S0 ( test_mode_i ) , 
     .Y ( n628 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-INVX4 ZCTSINV_12_300 ( .A ( clk_dig_i ) , .Y ( ZCTSNET_9 ) , .VDD ( VDD ) , 
+INVX4 ZCTSINV_12_299 ( .A ( clk_dig_i ) , .Y ( ZCTSNET_8 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 INVXL U685 ( .A ( test_clk_i ) , .Y ( n620 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-MXI2X4 U686 ( .A ( ZCTSNET_9 ) , .B ( n620 ) , .S0 ( test_mode_i ) , 
+MXI2X4 U686 ( .A ( ZCTSNET_8 ) , .B ( n620 ) , .S0 ( test_mode_i ) , 
     .Y ( n630 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-INVX4 ZCTSINV_10_299 ( .A ( n633 ) , .Y ( ZCTSNET_8 ) , .VDD ( VDD ) , 
+INVX4 ZCTSINV_10_298 ( .A ( n633 ) , .Y ( ZCTSNET_7 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 INVXL U688 ( .A ( test_clk_i ) , .Y ( n622 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-MXI2X4 U689 ( .A ( ZCTSNET_8 ) , .B ( n622 ) , .S0 ( test_mode_i ) , 
+MXI2X4 U689 ( .A ( ZCTSNET_7 ) , .B ( n622 ) , .S0 ( test_mode_i ) , 
     .Y ( n632 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 INVXL U690 ( .A ( cts1 ) , .Y ( n625 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-INVXL U691 ( .A ( HFSNET_14 ) , .Y ( n624 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+INVXL U691 ( .A ( HFSNET_13 ) , .Y ( n624 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
 MXI2XL U692 ( .A ( n625 ) , .B ( n624 ) , .S0 ( test_mode_i ) , .Y ( n634 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-INVX4 ZCTSINV_12_302 ( .A ( srm_reset_i ) , .Y ( ZCTSNET_11 ) , .VDD ( VDD ) , 
+INVX4 ZCTSINV_12_301 ( .A ( srm_reset_i ) , .Y ( ZCTSNET_10 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 INVXL U694 ( .A ( test_clk_i ) , .Y ( n626 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
-MXI2X4 U695 ( .A ( ZCTSNET_11 ) , .B ( n626 ) , .S0 ( test_mode_i ) , 
+MXI2X2 U695 ( .A ( ZCTSNET_10 ) , .B ( n626 ) , .S0 ( test_mode_i ) , 
     .Y ( n637 ) , .VDD ( VDD ) , .VSS ( VSS ) ) ;
+DLY3X1 HOLD_ECO_1 ( .A ( n346 ) , .Y ( HOLD_ECO_NET_1 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY3X1 HOLD_ECO_2 ( .A ( cmp_done_i ) , .Y ( HOLD_ECO_NET_2 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY3X1 HOLD_ECO_3 ( .A ( trial_done_i ) , .Y ( HOLD_ECO_NET_3 ) , 
+    .VDD ( VDD ) , .VSS ( VSS ) ) ;
+DLY3X1 HOLD_ECO_4 ( .A ( trial_fail_i ) , .Y ( HOLD_ECO_NET_4 ) , 
+    .VDD ( VDD ) , .VSS ( VSS ) ) ;
+DLY3X1 HOLD_ECO_5 ( .A ( cmd_toggle_i ) , .Y ( HOLD_ECO_NET_5 ) , 
+    .VDD ( VDD ) , .VSS ( VSS ) ) ;
+DLY1X1 HOLD_ECO_6 ( .A ( N130 ) , .Y ( HOLD_ECO_NET_6 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_7 ( .A ( n566 ) , .Y ( HOLD_ECO_NET_7 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_8 ( .A ( n576 ) , .Y ( HOLD_ECO_NET_8 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_9 ( .A ( n577 ) , .Y ( HOLD_ECO_NET_9 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_10 ( .A ( n578 ) , .Y ( HOLD_ECO_NET_10 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_11 ( .A ( n579 ) , .Y ( HOLD_ECO_NET_11 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_12 ( .A ( n580 ) , .Y ( HOLD_ECO_NET_12 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_13 ( .A ( n581 ) , .Y ( HOLD_ECO_NET_13 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_14 ( .A ( n582 ) , .Y ( HOLD_ECO_NET_14 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_15 ( .A ( n583 ) , .Y ( HOLD_ECO_NET_15 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_16 ( .A ( n584 ) , .Y ( HOLD_ECO_NET_16 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_17 ( .A ( n585 ) , .Y ( HOLD_ECO_NET_17 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_18 ( .A ( n567 ) , .Y ( HOLD_ECO_NET_18 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_19 ( .A ( n568 ) , .Y ( HOLD_ECO_NET_19 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_20 ( .A ( n569 ) , .Y ( HOLD_ECO_NET_20 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_21 ( .A ( n570 ) , .Y ( HOLD_ECO_NET_21 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_22 ( .A ( n571 ) , .Y ( HOLD_ECO_NET_22 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_23 ( .A ( n572 ) , .Y ( HOLD_ECO_NET_23 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_24 ( .A ( n573 ) , .Y ( HOLD_ECO_NET_24 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_25 ( .A ( n574 ) , .Y ( HOLD_ECO_NET_25 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_26 ( .A ( n575 ) , .Y ( HOLD_ECO_NET_26 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY3X1 HOLD_ECO_27 ( .A ( n591 ) , .Y ( HOLD_ECO_NET_27 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY3X1 HOLD_ECO_28 ( .A ( n590 ) , .Y ( HOLD_ECO_NET_28 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY3X1 HOLD_ECO_29 ( .A ( n589 ) , .Y ( HOLD_ECO_NET_29 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_30 ( .A ( n588 ) , .Y ( HOLD_ECO_NET_30 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY3X1 HOLD_ECO_31 ( .A ( n587 ) , .Y ( HOLD_ECO_NET_31 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY3X1 HOLD_ECO_32 ( .A ( n586 ) , .Y ( HOLD_ECO_NET_32 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY3X1 HOLD_ECO_33 ( .A ( n348 ) , .Y ( HOLD_ECO_NET_33 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY3X1 HOLD_ECO_34 ( .A ( n347 ) , .Y ( HOLD_ECO_NET_34 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+DLY2X1 HOLD_ECO_36 ( .A ( n336 ) , .Y ( HOLD_ECO_NET_36 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
 CLKBUFX2 U345_Y_bdp0 ( .A ( n141 ) , .Y ( cts0 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-CLKBUFX2 U409_Y_bdp1 ( .A ( ZCTSNET_12 ) , .Y ( cts1 ) , .VDD ( VDD ) , 
+CLKBUFX2 U409_Y_bdp1 ( .A ( ZCTSNET_11 ) , .Y ( cts1 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 CLKBUFX2 \with_ala.u_ala_owner_o_bdp2 ( .A ( cts2 ) , .Y ( ala_owner_o ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
@@ -3029,51 +3094,51 @@ CLKBUFX2 sar_set19_i_bip3 ( .A ( sar_set19_i ) , .Y ( cts3 ) , .VDD ( VDD ) ,
     .VSS ( VSS ) ) ;
 CLKBUFX2 srm_reset_i_bip4 ( .A ( srm_reset_i ) , .Y ( cts4 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-CLKBUFX8 ZCTSBUF_202_290 ( .A ( n632 ) , .Y ( ZCTSNET_0 ) , .VDD ( VDD ) , 
+CLKBUFX8 ZCTSBUF_206_290 ( .A ( n632 ) , .Y ( ZCTSNET_0 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-BUFX16 ZCTSBUF_6999_291 ( .A ( ZCTSNET_7 ) , .Y ( ZCTSNET_1 ) , .VDD ( VDD ) , 
+BUFX16 ZCTSBUF_4833_291 ( .A ( ZCTSNET_6 ) , .Y ( ZCTSNET_1 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-BUFX12 ZCTSBUF_4510_293 ( .A ( ZCTSNET_7 ) , .Y ( ZCTSNET_2 ) , .VDD ( VDD ) , 
+BUFX8 ZCTSBUF_2589_292 ( .A ( ZCTSNET_6 ) , .Y ( ZCTSNET_2 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-INVX4 HFSINV_975_1061 ( .A ( HFSNET_17 ) , .Y ( HFSNET_13 ) , .VDD ( VDD ) , 
-    .VSS ( VSS ) ) ;
-BUFX8 ZCTSBUF_14153_295 ( .A ( ZCTSNET_7 ) , .Y ( ZCTSNET_4 ) , .VDD ( VDD ) , 
-    .VSS ( VSS ) ) ;
-BUFX16 ZCTSBUF_11033_296 ( .A ( ZCTSNET_7 ) , .Y ( ZCTSNET_5 ) , 
+BUFX16 ZCTSBUF_12931_294 ( .A ( ZCTSNET_6 ) , .Y ( ZCTSNET_3 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-BUFX16 ZCTSBUF_12888_297 ( .A ( ZCTSNET_7 ) , .Y ( ZCTSNET_6 ) , 
+BUFX12 ZCTSBUF_10412_295 ( .A ( ZCTSNET_6 ) , .Y ( ZCTSNET_4 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-BUFX12 ZCTSBUF_15115_298 ( .A ( n630 ) , .Y ( ZCTSNET_7 ) , .VDD ( VDD ) , 
+BUFX12 ZCTSBUF_8311_296 ( .A ( ZCTSNET_6 ) , .Y ( ZCTSNET_5 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-INVX4 HFSINV_486_1062 ( .A ( HFSNET_17 ) , .Y ( HFSNET_14 ) , .VDD ( VDD ) , 
+BUFX12 ZCTSBUF_14772_297 ( .A ( n630 ) , .Y ( ZCTSNET_6 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-INVX4 HFSINV_314_1063 ( .A ( HFSNET_17 ) , .Y ( HFSNET_15 ) , .VDD ( VDD ) , 
+INVX4 HFSINV_1062_1060 ( .A ( HFSNET_16 ) , .Y ( HFSNET_12 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-CLKINVX4 HFSINV_679_1064 ( .A ( HFSNET_17 ) , .Y ( HFSNET_16 ) , 
+INVX4 HFSINV_473_1061 ( .A ( HFSNET_16 ) , .Y ( HFSNET_13 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+INVX4 HFSINV_637_1062 ( .A ( HFSNET_16 ) , .Y ( HFSNET_14 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+INVX4 HFSINV_270_1063 ( .A ( HFSNET_16 ) , .Y ( HFSNET_15 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+INVX2 HFSINV_1270_1064 ( .A ( rst_ni ) , .Y ( HFSNET_16 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+BUFX1 HFSBUF_467_1065 ( .A ( HFSNET_19 ) , .Y ( HFSNET_17 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+BUFX1 HFSBUF_325_1066 ( .A ( HFSNET_19 ) , .Y ( HFSNET_18 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+CLKINVX1 HFSINV_646_1067 ( .A ( HFSNET_25 ) , .Y ( HFSNET_19 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-INVX2 HFSINV_1213_1065 ( .A ( rst_ni ) , .Y ( HFSNET_17 ) , .VDD ( VDD ) , 
+INVX1 HFSINV_977_1068 ( .A ( HFSNET_25 ) , .Y ( HFSNET_20 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-INVXL HFSINV_2673_1067 ( .A ( HFSNET_19 ) , .Y ( HFSNET_18 ) , .VDD ( VDD ) , 
-    .VSS ( VSS ) ) ;
-INVXL HFSINV_2694_1068 ( .A ( scan_en ) , .Y ( HFSNET_19 ) , .VDD ( VDD ) , 
-    .VSS ( VSS ) ) ;
-INVX1 HFSINV_558_1069 ( .A ( HFSNET_26 ) , .Y ( HFSNET_20 ) , .VDD ( VDD ) , 
-    .VSS ( VSS ) ) ;
-CLKINVX1 HFSINV_331_1071 ( .A ( HFSNET_26 ) , .Y ( HFSNET_21 ) , 
+CLKINVX2 HFSINV_1776_1069 ( .A ( HFSNET_25 ) , .Y ( HFSNET_21 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-CLKINVX1 HFSINV_1531_1072 ( .A ( HFSNET_26 ) , .Y ( HFSNET_22 ) , 
+CLKINVX1 HFSINV_1120_1070 ( .A ( HFSNET_25 ) , .Y ( HFSNET_22 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-CLKINVX1 HFSINV_1080_1073 ( .A ( HFSNET_26 ) , .Y ( HFSNET_23 ) , 
-    .VDD ( VDD ) , .VSS ( VSS ) ) ;
-CLKINVX1 HFSINV_905_1075 ( .A ( HFSNET_26 ) , .Y ( HFSNET_24 ) , 
-    .VDD ( VDD ) , .VSS ( VSS ) ) ;
-INVX1 HFSINV_1798_1076 ( .A ( HFSNET_26 ) , .Y ( HFSNET_25 ) , .VDD ( VDD ) , 
+INVX1 HFSINV_1394_1072 ( .A ( HFSNET_25 ) , .Y ( HFSNET_23 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-INVXL HFSINV_2473_1077 ( .A ( scan_en ) , .Y ( HFSNET_26 ) , .VDD ( VDD ) , 
+INVX1 HFSINV_835_1073 ( .A ( HFSNET_25 ) , .Y ( HFSNET_24 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
-BUFX2 ZBUF_508_inst_1081 ( .A ( cdc_sync_q[0] ) , .Y ( ZBUF_508_0 ) , 
+INVXL HFSINV_3005_1074 ( .A ( scan_en ) , .Y ( HFSNET_25 ) , .VDD ( VDD ) , 
+    .VSS ( VSS ) ) ;
+BUFX2 ZBUF_429_inst_1079 ( .A ( cdc_sync_q[0] ) , .Y ( ZBUF_429_0 ) , 
     .VDD ( VDD ) , .VSS ( VSS ) ) ;
-CLKBUFX2 ZBUF_607_inst_1082 ( .A ( n361 ) , .Y ( ZBUF_607_0 ) , .VDD ( VDD ) , 
+CLKBUFX2 ZBUF_674_inst_1080 ( .A ( n361 ) , .Y ( ZBUF_674_0 ) , .VDD ( VDD ) , 
     .VSS ( VSS ) ) ;
 endmodule
 

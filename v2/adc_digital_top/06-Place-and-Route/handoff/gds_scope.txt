@@ -1,5 +1,5 @@
 Top structure: adc_digital_top
 Defined structures: 1
 Embedded library structures: 0
-External reference types: 88
-SHA256: 7f8c466bcffccd7485c39f8c32af61d46bf4667c8f89ea6e884840d0d10b904c
+External reference types: 92
+SHA256: de01e6031199e376c88b58ab258f80385d77f70f0d8535eaeb0e4d975d56f51c

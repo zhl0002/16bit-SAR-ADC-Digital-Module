@@ -1,6 +1,6 @@
 *DESIGN "adc_digital_top"
 *C_UNIT 1 PF
 *R_UNIT 1 KOHM
-D_NET: 1468
-b449047daffb0566d60cb0f3e284c4b10afd43f56474cbc807eadec80cb26f39  PEX/runs/v2_top_icc2_01/adc_digital_top_icc2_engineering.smic18_trial_25.spef
-28c34f977268f990b56d7f20cf437cd123ca5138696e504be71fd4b2ad54e702  PEX/runs/v2_top_icc2_01/adc_digital_top_icc2_25c.spef.gz
+ICC2 D_NET: 1502
+b3865507b9a733321344d4a8d0645d190d0f501b54bf6badb885e5e24a87a7cc  PEX/runs/v2_top_icc2_hold_03/adc_digital_top_icc2_engineering.smic18_trial_25.spef
+c6ffd6ecd5f66a7fe5d459527679b2fd88d55b5927120b3b5e7dad0bc26134e4  PEX/runs/v2_top_icc2_hold_03/adc_digital_top_icc2_25c.spef.gz

@@ -4,14 +4,14 @@ Report : design
         -physical
 Design : adc_digital_top
 Version: V-2023.12-SP5
-Date   : Fri Dec  4 00:03:21 2026
+Date   : Fri Dec  4 00:47:45 2026
 ****************************************
 
 Physical Information:
-  Total moveable cell area: 64199.520
+  Total moveable cell area: 65992.450
   Total fixed cell area: 0.000
-  Total physical cell area: 64199.520
-  Core area: {10 10} {264.76 262}
+  Total physical cell area: 65992.450
+  Core area: {10 10} {266.74 267.04}
                                   Count                           Area
-  TOTAL LEAF CELLS                 3505                      64199.520
+  TOTAL LEAF CELLS                 3625                      65992.450
 1

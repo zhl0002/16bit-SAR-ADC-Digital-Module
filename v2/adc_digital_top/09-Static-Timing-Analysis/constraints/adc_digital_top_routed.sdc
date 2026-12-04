@@ -2,7 +2,7 @@
 #
 # Design name:  adc_digital_top
 #
-# Created by icc2 write_sdc on Fri Dec  4 00:03:22 2026
+# Created by icc2 write_sdc on Fri Dec  4 00:47:46 2026
 #
 ################################################################################
 
@@ -25,11 +25,11 @@ set_units -time ns -resistance kOhm -capacitance pF -voltage V -current mA
 # Corner: typ_trial
 # Scenario: func_typ_trial
 
-# /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/P&R/runs/v2_top_physical_01/run_pnr.tcl, \
-#   line 116
+# /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/P&R/runs/v2_top_physical_hold_03/run_pnr.tcl, \
+#   line 117
 set_case_analysis 0 [get_ports {test_mode_i}]
-# /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/P&R/runs/v2_top_physical_01/run_pnr.tcl, \
-#   line 116
+# /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/P&R/runs/v2_top_physical_hold_03/run_pnr.tcl, \
+#   line 117
 set_case_analysis 0 [get_ports {scan_en}]
 # /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/DC/runs/v2_top_typical_02_ala_on/adc_digital_top.sdc, \
 #   line 9
@@ -58,18 +58,18 @@ set_propagated_clock [get_clocks {srm_reset_event}]
 # /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/DC/runs/v2_top_typical_02_ala_on/adc_digital_top.sdc, \
 #   line 294
 set_false_path -from [get_ports {rst_ni test_clk_i scan_in}]
-# /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/P&R/runs/v2_top_physical_01/run_pnr.tcl, \
-#   line 116
+# /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/P&R/runs/v2_top_physical_hold_03/run_pnr.tcl, \
+#   line 117
 set_false_path -to [get_ports {scan_out}]
 # Warning: Libcell power domain derates are skipped!
 
 # Set latency for io paths.
 # -origin useful_skew
-set_clock_latency 0.374985 [get_clocks {dig_clk}]
+set_clock_latency 0.376701 [get_clocks {dig_clk}]
 # -origin useful_skew
-set_clock_latency 0.0828362 [get_clocks {analog_in_clk}]
+set_clock_latency 0.0823975 [get_clocks {analog_in_clk}]
 # -origin useful_skew
-set_clock_latency 0.3405 [get_clocks {sar_capture_event}]
+set_clock_latency 0.343552 [get_clocks {sar_capture_event}]
 # Set propagated on clock sources to avoid removing latency for IO paths.
 set_propagated_clock  [get_ports {clk_in_i}]
 set_propagated_clock  [get_ports {clk_dig_i}]

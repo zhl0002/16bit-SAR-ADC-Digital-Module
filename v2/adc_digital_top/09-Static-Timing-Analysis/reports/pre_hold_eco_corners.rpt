@@ -1,0 +1,30 @@
+
+typical
+setup: 5.0443
+hold: -0.2458
+setup_reg_to_reg: 5.0443
+hold_reg_to_reg: 0.2961
+No setup violations found.
+WNS    -0.2458    0.0000   -0.2458    0.0000    0.0000
+TNS    -5.3186    0.0000   -5.3186    0.0000    0.0000
+NUM         35         0        35         0         0
+
+fast
+setup: 6.4157
+hold: -0.1836
+setup_reg_to_reg: 6.4157
+hold_reg_to_reg: 0.2093
+No setup violations found.
+WNS    -0.1836    0.0000   -0.1836    0.0000    0.0000
+TNS    -3.9791    0.0000   -3.9791    0.0000    0.0000
+NUM         35         0        35         0         0
+
+slow
+setup: 2.1180
+hold: -0.3901
+setup_reg_to_reg: 2.1180
+hold_reg_to_reg: 0.5093
+No setup violations found.
+WNS    -0.3901    0.0000   -0.3901    0.0000    0.0000
+TNS    -7.8418    0.0000   -7.8418    0.0000    0.0000
+NUM         35         0        35         0         0

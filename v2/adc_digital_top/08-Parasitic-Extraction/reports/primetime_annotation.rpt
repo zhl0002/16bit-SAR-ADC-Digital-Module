@@ -8,14 +8,14 @@ Report : annotated_parasitics
 	-pin_to_pin_nets
 Design : adc_digital_top
 Version: W-2024.09-SP3
-Date   : Fri Dec  4 00:12:56 2026
+Date   : Fri Dec  4 00:50:59 2026
 ****************************************
 
                     |         |         |         |   RC    |   Not   |
 Net Type            |  Total  | Lumped  |  RC pi  | network |Annotated|
 --------------------+---------+---------+---------+---------+---------+
 Internal nets       |         |         |         |         |         |
-  - Pin to pin nets |    1320 |       0 |       0 |    1320 |       0 |
+  - Pin to pin nets |    1354 |       0 |       0 |    1354 |       0 |
   - Driverless nets |       3 |       0 |       0 |       0 |       3 |
   - Loadless nets   |       0 |       0 |       0 |       0 |       0 |
 --------------------+---------+---------+---------+---------+---------+
@@ -24,6 +24,6 @@ Boundary/port nets  |         |         |         |         |         |
   - Driverless nets |       0 |       0 |       0 |       0 |       0 |
   - Loadless nets   |       0 |       0 |       0 |       0 |       0 |
 --------------------+---------+---------+---------+---------+---------+
-                    |    1471 |       0 |       0 |    1468 |       3 |
+                    |    1505 |       0 |       0 |    1502 |       3 |
 
 1

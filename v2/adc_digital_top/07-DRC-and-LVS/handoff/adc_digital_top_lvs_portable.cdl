@@ -42,28 +42,27 @@ XU22 NAND2BX1 $PINS AN=A[1] B=SUM[0] Y=n10
 *.CALIBRE v2lvs warning: in source_pg.v line 55, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NAND2BX1.
 .ENDS
 
-.SUBCKT ala_logic_0001_test_1 clk_i rst_ni start_i slot_sync_i slot_live_i cmp_done_i cmp_p_i owner_o cmp_clk_o step_down_o[9] step_down_o[8] step_down_o[7] step_down_o[6] step_down_o[5] step_down_o[4] step_down_o[3] step_down_o[2] step_down_o[1] step_down_o[0] step_up_o[9] step_up_o[8] step_up_o[7] step_up_o[6] step_up_o[5] step_up_o[4] step_up_o[3] step_up_o[2] step_up_o[1] step_up_o[0] done_o fault_o search_sum_o[4] search_sum_o[3] search_sum_o[2] search_sum_o[1] search_sum_o[0] avg_sum_o[4] avg_sum_o[3] avg_sum_o[2] avg_sum_o[1] avg_sum_o[0] avg_count_o[3] avg_count_o[2] avg_count_o[1] avg_count_o[0] test_si test_so test_se VDD VSS ZCTSNET_0 ZCTSNET_1 ZCTSNET_2 HFSNET_5 HFSNET_6 HFSNET_7 HFSNET_8
+.SUBCKT ala_logic_0001_test_1 clk_i rst_ni start_i slot_sync_i slot_live_i cmp_done_i cmp_p_i owner_o cmp_clk_o step_down_o[9] step_down_o[8] step_down_o[7] step_down_o[6] step_down_o[5] step_down_o[4] step_down_o[3] step_down_o[2] step_down_o[1] step_down_o[0] step_up_o[9] step_up_o[8] step_up_o[7] step_up_o[6] step_up_o[5] step_up_o[4] step_up_o[3] step_up_o[2] step_up_o[1] step_up_o[0] done_o fault_o search_sum_o[4] search_sum_o[3] search_sum_o[2] search_sum_o[1] search_sum_o[0] avg_sum_o[4] avg_sum_o[3] avg_sum_o[2] avg_sum_o[1] avg_sum_o[0] avg_count_o[3] avg_count_o[2] avg_count_o[1] avg_count_o[0] test_si test_so test_se VDD VSS ZCTSNET_0 ZCTSNET_1 HFSNET_3 HFSNET_4 HFSNET_5
 XU3 NAND2X1 $PINS A=n44 B=n57 Y=n1
-*.CALIBRE v2lvs warning: in source_pg.v line 100, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NAND2X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 100, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NAND2X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 98, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NAND2X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 98, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NAND2X1.
 XU4 NAND2X1 $PINS A=previous_q B=n44 Y=n2
 XU5 INVX1 $PINS A=n114 Y=n19
 XU6 INVX1 $PINS A=n137 Y=n28
-XZCTSINV_1122_303 CLKINVX8 $PINS A=owner_o Y=ZCTSNET_3
-*.CALIBRE v2lvs warning: in source_pg.v line 106, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit CLKINVX8.
-*.CALIBRE v2lvs warning: in source_pg.v line 106, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit CLKINVX8.
-XHFSINV_2603_1066 INVX1 $PINS A=HFSNET_5 Y=HFSNET_4
+XZCTSINV_1100_302 CLKINVX8 $PINS A=owner_o Y=ZCTSNET_2
+*.CALIBRE v2lvs warning: in source_pg.v line 104, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit CLKINVX8.
+*.CALIBRE v2lvs warning: in source_pg.v line 104, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit CLKINVX8.
 XU9 NAND2X1 $PINS A=n21 B=n27 Y=n114
 XU10 NAND3X1 $PINS A=n153 B=n143 C=n171 Y=n145
-*.CALIBRE v2lvs warning: in source_pg.v line 112, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NAND3X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 112, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NAND3X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 108, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NAND3X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 108, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NAND3X1.
 XU11 NOR3X1 $PINS A=n213 B=n163 C=n43 Y=n171
-*.CALIBRE v2lvs warning: in source_pg.v line 114, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NOR3X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 114, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NOR3X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 110, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NOR3X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 110, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NOR3X1.
 XU12 NAND2X1 $PINS A=n145 B=n136 Y=n146
 XU13 OAI21XL $PINS A0=n40 A1=n150 B0=n97 Y=n142
-*.CALIBRE v2lvs warning: in source_pg.v line 118, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OAI21XL.
-*.CALIBRE v2lvs warning: in source_pg.v line 118, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OAI21XL.
+*.CALIBRE v2lvs warning: in source_pg.v line 114, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OAI21XL.
+*.CALIBRE v2lvs warning: in source_pg.v line 114, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OAI21XL.
 XU14 NAND2X1 $PINS A=n44 B=n142 Y=n139
 XU15 INVX1 $PINS A=n91 Y=n39
 XU16 INVX1 $PINS A=n93 Y=n30
@@ -76,43 +75,46 @@ XU22 INVX1 $PINS A=n86 Y=n34
 XU23 NAND2X1 $PINS A=n138 B=n136 Y=n137
 XU24 INVX1 $PINS A=n101 Y=n48
 XU25 INVX1 $PINS A=n132 Y=n49
+Xropt_mt_inst_1241 CLKBUFXL $PINS A=test_si Y=ropt_net_2
+*.CALIBRE v2lvs warning: in source_pg.v line 130, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit CLKBUFXL.
+*.CALIBRE v2lvs warning: in source_pg.v line 130, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit CLKBUFXL.
 XU27 INVX1 $PINS A=n95 Y=n41
 XU28 INVX1 $PINS A=n130 Y=n47
 XU29 INVX1 $PINS A=n136 Y=n40
 XU30 INVX1 $PINS A=n150 Y=n43
 XU31 NAND2X1 $PINS A=n166 B=n136 Y=n154
 XU32 NOR2BX1 $PINS AN=n166 B=n136 Y=n161
-*.CALIBRE v2lvs warning: in source_pg.v line 140, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NOR2BX1.
-*.CALIBRE v2lvs warning: in source_pg.v line 140, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NOR2BX1.
+*.CALIBRE v2lvs warning: in source_pg.v line 138, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NOR2BX1.
+*.CALIBRE v2lvs warning: in source_pg.v line 138, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NOR2BX1.
 XU33 INVX1 $PINS A=n117 Y=n27
 XU34 AND2X2 $PINS A=start_i B=n82 Y=n3
-*.CALIBRE v2lvs warning: in source_pg.v line 143, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AND2X2.
-*.CALIBRE v2lvs warning: in source_pg.v line 143, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AND2X2.
+*.CALIBRE v2lvs warning: in source_pg.v line 141, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AND2X2.
+*.CALIBRE v2lvs warning: in source_pg.v line 141, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AND2X2.
 XU35 INVX1 $PINS A=n3 Y=n97
 XU36 AOI21X1 $PINS A0=n79 A1=n21 B0=n117 Y=n115
-*.CALIBRE v2lvs warning: in source_pg.v line 146, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AOI21X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 146, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AOI21X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 144, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AOI21X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 144, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AOI21X1.
 XU37 AOI21X1 $PINS A0=n13 A1=n160 B0=n161 Y=n156
 XU38 INVX1 $PINS A=n154 Y=n13
 XU39 AND3XL $PINS A=n97 B=n136 C=n173 Y=n143
-*.CALIBRE v2lvs warning: in source_pg.v line 151, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AND3XL.
-*.CALIBRE v2lvs warning: in source_pg.v line 151, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AND3XL.
+*.CALIBRE v2lvs warning: in source_pg.v line 149, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AND3XL.
+*.CALIBRE v2lvs warning: in source_pg.v line 149, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AND3XL.
 XU40 AOI21X1 $PINS A0=n51 A1=n44 B0=n140 Y=n141
 XU41 OAI22X1 $PINS A0=n45 A1=n145 B0=n20 B1=n146 Y=n205
-*.CALIBRE v2lvs warning: in source_pg.v line 155, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OAI22X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 155, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OAI22X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 153, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OAI22X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 153, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OAI22X1.
 XU42 OAI22X1 $PINS A0=n29 A1=n145 B0=n170 B1=n146 Y=n212
 XU43 AOI221X1 $PINS A0=slot_sync_i A1=n82 B0=n43 B1=n135 C0=n138 Y=n170
-*.CALIBRE v2lvs warning: in source_pg.v line 159, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AOI221X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 159, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AOI221X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 157, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AOI221X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 157, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AOI221X1.
 XU44 AOI21X1 $PINS A0=n59 A1=n28 B0=n3 Y=n106
 XU45 NOR2X1 $PINS A=n111 B=n106 Y=n105
 XU46 OAI22X1 $PINS A0=n77 A1=n91 B0=n39 B1=n2 Y=n185
 XU47 OAI22X1 $PINS A0=n71 A1=n85 B0=n33 B1=n2 Y=n191
 XU48 OAI22X1 $PINS A0=n63 A1=n89 B0=n37 B1=n2 Y=n187
 XU49 OAI31X1 $PINS A0=n53 A1=n95 A2=n96 B0=n97 Y=n91
-*.CALIBRE v2lvs warning: in source_pg.v line 171, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OAI31X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 171, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OAI31X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 169, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OAI31X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 169, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OAI31X1.
 XU50 INVX1 $PINS A=n85 Y=n33
 XU51 INVX1 $PINS A=n89 Y=n37
 XU52 OAI22X1 $PINS A0=n39 A1=n1 B0=n76 B1=n91 Y=n182
@@ -140,39 +142,39 @@ XU73 OAI22X1 $PINS A0=n34 A1=n1 B0=n68 B1=n86 Y=n177
 XU74 OAI22X1 $PINS A0=n31 A1=n1 B0=n78 B1=n92 Y=n183
 XU75 OAI22X1 $PINS A0=n32 A1=n1 B0=n72 B1=n84 Y=n175
 XU76 OAI211X1 $PINS A0=slot_sync_i A1=n97 B0=n136 C0=n20 Y=N304
-*.CALIBRE v2lvs warning: in source_pg.v line 223, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OAI211X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 223, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OAI211X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 221, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OAI211X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 221, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OAI211X1.
 XU77 NAND3BX1 $PINS AN=n82 B=n213 C=n164 Y=n136
-*.CALIBRE v2lvs warning: in source_pg.v line 225, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NAND3BX1.
-*.CALIBRE v2lvs warning: in source_pg.v line 225, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NAND3BX1.
+*.CALIBRE v2lvs warning: in source_pg.v line 223, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NAND3BX1.
+*.CALIBRE v2lvs warning: in source_pg.v line 223, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NAND3BX1.
 XU78 NAND2X1 $PINS A=n51 B=n50 Y=n101
 XU79 NAND2X1 $PINS A=n48 B=n52 Y=n96
 XU80 INVX1 $PINS A=slot_sync_i Y=n213
 XU81 NAND2X1 $PINS A=n101 B=n98 Y=n132
 XU82 NOR2X1 $PINS A=n214 B=n111 Y=n138
 XU83 NOR2X4 $PINS A=n94 B=n82 Y=owner_o
-*.CALIBRE v2lvs warning: in source_pg.v line 236, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NOR2X4.
-*.CALIBRE v2lvs warning: in source_pg.v line 236, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NOR2X4.
-XU84 NOR2X1 $PINS A=ZCTSNET_3 B=n77 Y=step_down_o[8]
-XU85 NOR2X1 $PINS A=ZCTSNET_3 B=n58 Y=step_down_o[9]
-XU86 NOR2X1 $PINS A=ZCTSNET_3 B=n67 Y=step_down_o[4]
-XU87 NOR2X1 $PINS A=ZCTSNET_3 B=n65 Y=step_down_o[5]
-XU88 NOR2X1 $PINS A=ZCTSNET_3 B=n63 Y=step_down_o[6]
-XU89 NOR2X1 $PINS A=ZCTSNET_3 B=n61 Y=step_down_o[7]
-XU90 NOR2X1 $PINS A=ZCTSNET_3 B=n74 Y=step_up_o[0]
-XU91 NOR2X1 $PINS A=ZCTSNET_3 B=n72 Y=step_up_o[1]
-XU92 NOR2X1 $PINS A=ZCTSNET_3 B=n70 Y=step_up_o[2]
-XU93 NOR2X1 $PINS A=ZCTSNET_3 B=n68 Y=step_up_o[3]
-XU94 NOR2X1 $PINS A=ZCTSNET_3 B=n66 Y=step_up_o[4]
-XU95 NOR2X1 $PINS A=ZCTSNET_3 B=n64 Y=step_up_o[5]
-XU96 NOR2X1 $PINS A=ZCTSNET_3 B=n62 Y=step_up_o[6]
-XU97 NOR2X1 $PINS A=ZCTSNET_3 B=n60 Y=step_up_o[7]
-XU98 NOR2X1 $PINS A=ZCTSNET_3 B=n76 Y=step_up_o[8]
-XU99 NOR2X1 $PINS A=ZCTSNET_3 B=n78 Y=step_up_o[9]
-XU100 NOR2X1 $PINS A=ZCTSNET_3 B=n75 Y=step_down_o[0]
-XU101 NOR2X1 $PINS A=ZCTSNET_3 B=n73 Y=step_down_o[1]
-XU102 NOR2X1 $PINS A=ZCTSNET_3 B=n71 Y=step_down_o[2]
-XU103 NOR2X1 $PINS A=ZCTSNET_3 B=n69 Y=step_down_o[3]
+*.CALIBRE v2lvs warning: in source_pg.v line 234, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NOR2X4.
+*.CALIBRE v2lvs warning: in source_pg.v line 234, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NOR2X4.
+XU84 NOR2X1 $PINS A=ZCTSNET_2 B=n77 Y=step_down_o[8]
+XU85 NOR2X1 $PINS A=ZCTSNET_2 B=n58 Y=step_down_o[9]
+XU86 NOR2X1 $PINS A=ZCTSNET_2 B=n67 Y=step_down_o[4]
+XU87 NOR2X1 $PINS A=ZCTSNET_2 B=n65 Y=step_down_o[5]
+XU88 NOR2X1 $PINS A=ZCTSNET_2 B=n63 Y=step_down_o[6]
+XU89 NOR2X1 $PINS A=ZCTSNET_2 B=n61 Y=step_down_o[7]
+XU90 NOR2X1 $PINS A=ZCTSNET_2 B=n74 Y=step_up_o[0]
+XU91 NOR2X1 $PINS A=ZCTSNET_2 B=n72 Y=step_up_o[1]
+XU92 NOR2X1 $PINS A=ZCTSNET_2 B=n70 Y=step_up_o[2]
+XU93 NOR2X1 $PINS A=ZCTSNET_2 B=n68 Y=step_up_o[3]
+XU94 NOR2X1 $PINS A=ZCTSNET_2 B=n66 Y=step_up_o[4]
+XU95 NOR2X1 $PINS A=ZCTSNET_2 B=n64 Y=step_up_o[5]
+XU96 NOR2X1 $PINS A=ZCTSNET_2 B=n62 Y=step_up_o[6]
+XU97 NOR2X1 $PINS A=ZCTSNET_2 B=n60 Y=step_up_o[7]
+XU98 NOR2X1 $PINS A=ZCTSNET_2 B=n76 Y=step_up_o[8]
+XU99 NOR2X1 $PINS A=ZCTSNET_2 B=n78 Y=step_up_o[9]
+XU100 NOR2X1 $PINS A=ZCTSNET_2 B=n75 Y=step_down_o[0]
+XU101 NOR2X1 $PINS A=ZCTSNET_2 B=n73 Y=step_down_o[1]
+XU102 NOR2X1 $PINS A=ZCTSNET_2 B=n71 Y=step_down_o[2]
+XU103 NOR2X1 $PINS A=ZCTSNET_2 B=n69 Y=step_down_o[3]
 XU104 NAND3X1 $PINS A=n136 B=n59 C=n43 Y=n95
 XU105 NAND3X1 $PINS A=n52 B=n53 C=n41 Y=n102
 XU106 OAI21XL $PINS A0=n48 A1=n52 B0=n96 Y=n130
@@ -198,8 +200,8 @@ XU125 INVX1 $PINS A=n9 Y=n8
 XU126 AOI21X1 $PINS A0=n28 A1=averaging_q B0=n3 Y=n117
 XU127 NAND3X1 $PINS A=avg_count_o[0] B=n19 C=avg_count_o[1] Y=n112
 XU128 OAI32X1 $PINS A0=n81 A1=avg_count_o[3] A2=n112 B0=n116 B1=n83 Y=n197
-*.CALIBRE v2lvs warning: in source_pg.v line 316, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OAI32X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 316, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OAI32X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 314, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OAI32X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 314, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OAI32X1.
 XU129 INVX1 $PINS A=avg_count_o[3] Y=n83
 XU130 AOI21X1 $PINS A0=n21 A1=n81 B0=n113 Y=n116
 XU131 INVX1 $PINS A=avg_count_o[2] Y=n81
@@ -208,8 +210,8 @@ XU133 OAI32X1 $PINS A0=n79 A1=avg_count_o[1] A2=n114 B0=n115 B1=n80 Y=n195
 XU134 INVX1 $PINS A=avg_count_o[1] Y=n80
 XU135 INVX1 $PINS A=n118 Y=n14
 XU136 AOI22X1 $PINS A0=V2_INTERNAL_UPPER_110 A1=n19 B0=avg_sum_o[3] B1=n117 Y=n118
-*.CALIBRE v2lvs warning: in source_pg.v line 331, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AOI22X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 331, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AOI22X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 329, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AOI22X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 329, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AOI22X1.
 XU137 INVX1 $PINS A=n119 Y=n15
 XU138 AOI22X1 $PINS A0=V2_INTERNAL_UPPER_109 A1=n19 B0=avg_sum_o[2] B1=n117 Y=n119
 XU139 INVX1 $PINS A=n120 Y=n16
@@ -220,11 +222,11 @@ XU143 INVX1 $PINS A=avg_sum_o[0] Y=V2_INTERNAL_UPPER_107
 XU144 INVX1 $PINS A=n122 Y=n18
 XU145 AOI22X1 $PINS A0=V2_INTERNAL_UPPER_111 A1=n19 B0=avg_sum_o[4] B1=n117 Y=n122
 XU146 XOR3X2 $PINS A=avg_sum_o[4] B=add_99/B[1] C=add_96/carry[4] Y=V2_INTERNAL_UPPER_111
-*.CALIBRE v2lvs warning: in source_pg.v line 346, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit XOR3X2.
-*.CALIBRE v2lvs warning: in source_pg.v line 346, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit XOR3X2.
+*.CALIBRE v2lvs warning: in source_pg.v line 344, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit XOR3X2.
+*.CALIBRE v2lvs warning: in source_pg.v line 344, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit XOR3X2.
 XU147 NAND4BXL $PINS AN=n163 B=n164 C=n111 D=n165 Y=n160
-*.CALIBRE v2lvs warning: in source_pg.v line 348, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NAND4BXL.
-*.CALIBRE v2lvs warning: in source_pg.v line 348, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NAND4BXL.
+*.CALIBRE v2lvs warning: in source_pg.v line 346, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NAND4BXL.
+*.CALIBRE v2lvs warning: in source_pg.v line 346, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NAND4BXL.
 XU148 AOI221X1 $PINS A0=n82 A1=n215 B0=cmp_done_i B1=n44 C0=n152 Y=n165
 XU149 INVX1 $PINS A=start_i Y=n215
 XU150 OAI22X1 $PINS A0=n153 A1=n154 B0=n155 B1=n156 Y=n208
@@ -233,8 +235,8 @@ XU152 OAI22X1 $PINS A0=n153 A1=n154 B0=n158 B1=n156 Y=n209
 XU153 AOI21X1 $PINS A0=wait_q[2] A1=n56 B0=n159 Y=n158
 XU154 OAI22X1 $PINS A0=n153 A1=n154 B0=wait_q[0] B1=n156 Y=n210
 XU155 OAI2BB2X1 $PINS B0=avg_count_o[2] B1=n112 A0N=n113 A1N=avg_count_o[2] Y=n194
-*.CALIBRE v2lvs warning: in source_pg.v line 363, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OAI2BB2X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 363, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OAI2BB2X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 361, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OAI2BB2X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 361, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OAI2BB2X1.
 XU156 OAI21XL $PINS A0=n153 A1=n154 B0=n162 Y=n211
 XU157 OAI211X1 $PINS A0=n161 A1=n160 B0=n55 C0=test_so Y=n162
 XU158 OAI21XL $PINS A0=n46 A1=n145 B0=n151 Y=n207
@@ -245,8 +247,8 @@ XU162 OAI21XL $PINS A0=index_q[0] A1=n149 B0=n142 Y=n140
 XU163 OAI32X1 $PINS A0=n139 A1=index_q[2] A2=n98 B0=n141 B1=n52 Y=n202
 XU164 OAI2BB1X1 $PINS A0N=n147 A1N=index_q[3] B0=n148 Y=n206
 XU165 OR4X2 $PINS A=n139 B=n52 C=n98 D=index_q[3] Y=n148
-*.CALIBRE v2lvs warning: in source_pg.v line 381, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OR4X2.
-*.CALIBRE v2lvs warning: in source_pg.v line 381, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OR4X2.
+*.CALIBRE v2lvs warning: in source_pg.v line 379, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OR4X2.
+*.CALIBRE v2lvs warning: in source_pg.v line 379, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OR4X2.
 XU166 OAI21XL $PINS A0=n149 A1=index_q[2] B0=n141 Y=n147
 XU167 INVX1 $PINS A=n104 Y=n26
 XU168 AOI22X1 $PINS A0=V2_INTERNAL_UPPER_119 A1=n105 B0=search_sum_o[3] B1=n106 Y=n104
@@ -273,8 +275,8 @@ XU188 NOR3X1 $PINS A=n213 B=n44 C=n21 Y=n144
 XU189 OAI22X1 $PINS A0=n50 A1=n142 B0=index_q[0] B1=n139 Y=n203
 XU190 INVX1 $PINS A=cmp_p_i Y=add_99/B[1]
 XU191 ADDFX2 $PINS A=avg_sum_o[1] B=add_99/B[1] CI=avg_sum_o[0] CO=add_96/carry[2] S=V2_INTERNAL_UPPER_108
-*.CALIBRE v2lvs warning: in source_pg.v line 429, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit ADDFX2.
-*.CALIBRE v2lvs warning: in source_pg.v line 429, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit ADDFX2.
+*.CALIBRE v2lvs warning: in source_pg.v line 427, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit ADDFX2.
+*.CALIBRE v2lvs warning: in source_pg.v line 427, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit ADDFX2.
 XU192 ADDFX2 $PINS A=search_sum_o[1] B=add_99/B[1] CI=search_sum_o[0] CO=add_99/carry[2] S=V2_INTERNAL_UPPER_117
 XU193 ADDFX2 $PINS A=avg_sum_o[2] B=add_99/B[1] CI=add_96/carry[2] CO=add_96/carry[3] S=V2_INTERNAL_UPPER_109
 XU194 ADDFX2 $PINS A=search_sum_o[2] B=add_99/B[1] CI=add_99/carry[2] CO=add_99/carry[3] S=V2_INTERNAL_UPPER_118
@@ -283,12 +285,12 @@ XU196 ADDFX2 $PINS A=search_sum_o[3] B=add_99/B[1] CI=add_99/carry[3] CO=add_99/
 XU197 NOR2BX1 $PINS AN=n172 B=state_q[2] Y=n82
 XU198 NOR2X1 $PINS A=state_q[1] B=state_q[0] Y=n172
 XU199 OAI222XL $PINS A0=n47 A1=n128 B0=n129 B1=n130 C0=n77 C1=n131 Y=n127
-*.CALIBRE v2lvs warning: in source_pg.v line 450, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OAI222XL.
-*.CALIBRE v2lvs warning: in source_pg.v line 450, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OAI222XL.
+*.CALIBRE v2lvs warning: in source_pg.v line 448, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OAI222XL.
+*.CALIBRE v2lvs warning: in source_pg.v line 448, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OAI222XL.
 XU200 AOI22X1 $PINS A0=n49 A1=down_q[4] B0=down_q[6] B1=n132 Y=n128
 XU201 AOI32X1 $PINS A0=down_q[0] A1=n131 A2=n49 B0=down_q[2] B1=n132 Y=n129
-*.CALIBRE v2lvs warning: in source_pg.v line 455, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AOI32X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 455, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AOI32X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 453, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AOI32X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 453, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AOI32X1.
 XU202 INVX1 $PINS A=index_q[0] Y=n50
 XU203 NAND2X1 $PINS A=index_q[3] B=n96 Y=n131
 XU204 OAI222XL $PINS A0=n47 A1=n133 B0=n134 B1=n130 C0=n58 C1=n131 Y=n126
@@ -339,60 +341,60 @@ XU248 INVX1 $PINS A=index_q[3] Y=n53
 XU249 INVX1 $PINS A=avg_count_o[0] Y=n79
 XU250 INVX1 $PINS A=previous_q Y=n57
 XU251 INVX1 $PINS A=rst_ni Y=n9
-Xfault_o_reg SDFFRHQXL $PINS D=n204 SI=down_q[9] SE=HFSNET_6 CK=ZCTSNET_1 RN=n7 Q=fault_o
-*.CALIBRE v2lvs warning: in source_pg.v line 527, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit SDFFRHQXL.
-*.CALIBRE v2lvs warning: in source_pg.v line 527, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit SDFFRHQXL.
-Xavg_count_o_reg[3] SDFFRHQXL $PINS D=n197 SI=avg_count_o[2] SE=HFSNET_4 CK=ZCTSNET_2 RN=n4 Q=avg_count_o[3]
-Xdone_o_reg SDFFRHQXL $PINS D=N304 SI=avg_sum_o[4] SE=test_se CK=ZCTSNET_2 RN=n7 Q=done_o
-Xavg_count_o_reg[2] SDFFRHQXL $PINS D=n194 SI=avg_count_o[1] SE=HFSNET_4 CK=ZCTSNET_2 RN=n4 Q=avg_count_o[2]
-Xavg_count_o_reg[1] SDFFRHQXL $PINS D=n195 SI=avg_count_o[0] SE=HFSNET_4 CK=ZCTSNET_2 RN=n4 Q=avg_count_o[1]
-Xsearch_sum_o_reg[4] SDFFRHQXL $PINS D=n22 SI=search_sum_o[3] SE=HFSNET_7 CK=clk_i RN=n6 Q=search_sum_o[4]
-Xavg_sum_o_reg[4] SDFFRHQXL $PINS D=n18 SI=avg_sum_o[3] SE=HFSNET_4 CK=ZCTSNET_2 RN=n4 Q=avg_sum_o[4]
-Xavg_count_o_reg[0] SDFFRHQXL $PINS D=n196 SI=averaging_q SE=test_se CK=ZCTSNET_2 RN=n4 Q=avg_count_o[0]
-Xprevious_q_reg SDFFRHQXL $PINS D=n200 SI=index_q[3] SE=HFSNET_7 CK=ZCTSNET_1 RN=n6 Q=previous_q
-Xsearch_sum_o_reg[3] SDFFRHQXL $PINS D=n26 SI=search_sum_o[2] SE=HFSNET_7 CK=ZCTSNET_2 RN=n6 Q=search_sum_o[3]
-Xavg_sum_o_reg[3] SDFFRHQXL $PINS D=n14 SI=avg_sum_o[2] SE=HFSNET_4 CK=ZCTSNET_2 RN=n4 Q=avg_sum_o[3]
-Xsearch_sum_o_reg[2] SDFFRHQXL $PINS D=n25 SI=search_sum_o[1] SE=HFSNET_7 CK=clk_i RN=n6 Q=search_sum_o[2]
-Xavg_sum_o_reg[2] SDFFRHQXL $PINS D=n15 SI=avg_sum_o[1] SE=HFSNET_8 CK=ZCTSNET_0 RN=n4 Q=avg_sum_o[2]
-Xsearch_sum_o_reg[0] SDFFRHQXL $PINS D=n23 SI=previous_q SE=HFSNET_7 CK=ZCTSNET_1 RN=n6 Q=search_sum_o[0]
-Xavg_sum_o_reg[0] SDFFRHQXL $PINS D=n17 SI=avg_count_o[3] SE=HFSNET_8 CK=ZCTSNET_0 RN=n4 Q=avg_sum_o[0]
-Xaveraging_q_reg SDFFRHQXL $PINS D=n198 SI=test_si SE=HFSNET_7 CK=ZCTSNET_1 RN=n6 Q=averaging_q
-Xsearch_sum_o_reg[1] SDFFRHQXL $PINS D=n24 SI=search_sum_o[0] SE=test_se CK=ZCTSNET_2 RN=n6 Q=search_sum_o[1]
-Xavg_sum_o_reg[1] SDFFRHQXL $PINS D=n16 SI=avg_sum_o[0] SE=HFSNET_8 CK=ZCTSNET_0 RN=n4 Q=avg_sum_o[1]
-Xup_q_reg[7] SDFFRHQXL $PINS D=n181 SI=up_q[6] SE=test_se CK=ZCTSNET_2 RN=n6 Q=up_q[7]
-Xup_q_reg[6] SDFFRHQXL $PINS D=n180 SI=up_q[5] SE=HFSNET_4 CK=ZCTSNET_2 RN=n6 Q=up_q[6]
-Xup_q_reg[5] SDFFRHQXL $PINS D=n179 SI=up_q[4] SE=HFSNET_4 CK=ZCTSNET_2 RN=n5 Q=up_q[5]
-Xup_q_reg[4] SDFFRHQXL $PINS D=n178 SI=up_q[3] SE=HFSNET_4 CK=ZCTSNET_2 RN=n5 Q=up_q[4]
-Xup_q_reg[3] SDFFRHQXL $PINS D=n177 SI=up_q[2] SE=HFSNET_4 CK=ZCTSNET_2 RN=n5 Q=up_q[3]
-Xup_q_reg[2] SDFFRHQXL $PINS D=n176 SI=up_q[1] SE=HFSNET_4 CK=ZCTSNET_2 RN=n5 Q=up_q[2]
-Xup_q_reg[1] SDFFRHQXL $PINS D=n175 SI=up_q[0] SE=HFSNET_4 CK=ZCTSNET_2 RN=n5 Q=up_q[1]
-Xup_q_reg[0] SDFFRHQXL $PINS D=n184 SI=state_q[2] SE=HFSNET_4 CK=ZCTSNET_2 RN=n5 Q=up_q[0]
-Xup_q_reg[8] SDFFRHQXL $PINS D=n182 SI=up_q[7] SE=HFSNET_4 CK=ZCTSNET_2 RN=n4 Q=up_q[8]
-Xup_q_reg[9] SDFFRHQXL $PINS D=n183 SI=up_q[8] SE=test_se CK=ZCTSNET_2 RN=n4 Q=up_q[9]
-Xdown_q_reg[3] SDFFRHQXL $PINS D=n190 SI=down_q[2] SE=HFSNET_4 CK=ZCTSNET_2 RN=n5 Q=down_q[3]
-Xdown_q_reg[9] SDFFRHQXL $PINS D=n199 SI=down_q[8] SE=test_se CK=ZCTSNET_2 RN=n6 Q=down_q[9]
-Xdown_q_reg[8] SDFFRHQXL $PINS D=n185 SI=down_q[7] SE=HFSNET_4 CK=ZCTSNET_2 RN=n4 Q=down_q[8]
-Xdown_q_reg[2] SDFFRHQXL $PINS D=n191 SI=down_q[1] SE=HFSNET_4 CK=ZCTSNET_2 RN=n5 Q=down_q[2]
-Xdown_q_reg[1] SDFFRHQXL $PINS D=n192 SI=down_q[0] SE=HFSNET_4 CK=ZCTSNET_2 RN=n5 Q=down_q[1]
-Xdown_q_reg[7] SDFFRHQXL $PINS D=n186 SI=down_q[6] SE=test_se CK=ZCTSNET_2 RN=n6 Q=down_q[7]
-Xdown_q_reg[6] SDFFRHQXL $PINS D=n187 SI=down_q[5] SE=test_se CK=ZCTSNET_2 RN=n6 Q=down_q[6]
-Xdown_q_reg[5] SDFFRHQXL $PINS D=n188 SI=down_q[4] SE=HFSNET_4 CK=ZCTSNET_2 RN=n5 Q=down_q[5]
-Xdown_q_reg[4] SDFFRHQXL $PINS D=n189 SI=down_q[3] SE=HFSNET_4 CK=ZCTSNET_2 RN=n5 Q=down_q[4]
-Xdown_q_reg[0] SDFFRHQXL $PINS D=n193 SI=done_o SE=HFSNET_4 CK=ZCTSNET_2 RN=n5 Q=down_q[0]
-Xwait_q_reg[3] SDFFRHQXL $PINS D=n211 SI=wait_q[2] SE=HFSNET_6 CK=ZCTSNET_1 RN=n7 Q=test_so
-Xwait_q_reg[2] SDFFRHQXL $PINS D=n209 SI=wait_q[1] SE=HFSNET_6 CK=ZCTSNET_1 RN=n7 Q=wait_q[2]
-Xindex_q_reg[3] SDFFRHQXL $PINS D=n206 SI=index_q[2] SE=HFSNET_6 CK=ZCTSNET_1 RN=n7 Q=index_q[3]
-Xwait_q_reg[1] SDFFRHQXL $PINS D=n208 SI=wait_q[0] SE=HFSNET_6 CK=ZCTSNET_1 RN=n7 Q=wait_q[1]
-Xwait_q_reg[0] SDFFRHQXL $PINS D=n210 SI=up_q[9] SE=HFSNET_6 CK=ZCTSNET_1 RN=n7 Q=wait_q[0]
-Xindex_q_reg[2] SDFFRHQXL $PINS D=n202 SI=index_q[1] SE=HFSNET_6 CK=ZCTSNET_1 RN=n7 Q=index_q[2]
-Xindex_q_reg[1] SDFFRHQXL $PINS D=n201 SI=index_q[0] SE=HFSNET_6 CK=ZCTSNET_1 RN=n7 Q=index_q[1]
-Xstate_q_reg[2] SDFFRHQXL $PINS D=n205 SI=state_q[1] SE=HFSNET_6 CK=ZCTSNET_1 RN=n7 Q=state_q[2]
-Xstate_q_reg[0] SDFFRHQXL $PINS D=n212 SI=search_sum_o[4] SE=HFSNET_6 CK=ZCTSNET_1 RN=n8 Q=state_q[0]
-Xindex_q_reg[0] SDFFRHQXL $PINS D=n203 SI=fault_o SE=HFSNET_6 CK=ZCTSNET_1 RN=n7 Q=index_q[0]
-Xstate_q_reg[1] SDFFRHQXL $PINS D=n207 SI=state_q[0] SE=HFSNET_6 CK=ZCTSNET_1 RN=n7 Q=state_q[1]
+Xfault_o_reg SDFFRHQXL $PINS D=n204 SI=down_q[9] SE=test_se CK=ZCTSNET_1 RN=n7 Q=fault_o
+*.CALIBRE v2lvs warning: in source_pg.v line 525, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit SDFFRHQXL.
+*.CALIBRE v2lvs warning: in source_pg.v line 525, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit SDFFRHQXL.
+Xavg_count_o_reg[3] SDFFRHQXL $PINS D=n197 SI=avg_count_o[2] SE=HFSNET_4 CK=ZCTSNET_0 RN=n4 Q=avg_count_o[3]
+Xdone_o_reg SDFFRHQXL $PINS D=N304 SI=avg_sum_o[4] SE=test_se CK=ZCTSNET_1 RN=n7 Q=done_o
+Xavg_count_o_reg[2] SDFFRHQXL $PINS D=n194 SI=avg_count_o[1] SE=HFSNET_4 CK=ZCTSNET_0 RN=n4 Q=avg_count_o[2]
+Xavg_count_o_reg[1] SDFFRHQXL $PINS D=n195 SI=avg_count_o[0] SE=test_se CK=ZCTSNET_0 RN=n4 Q=avg_count_o[1]
+Xsearch_sum_o_reg[4] SDFFRHQXL $PINS D=n22 SI=search_sum_o[3] SE=test_se CK=ZCTSNET_0 RN=n6 Q=search_sum_o[4]
+Xavg_sum_o_reg[4] SDFFRHQXL $PINS D=n18 SI=avg_sum_o[3] SE=HFSNET_4 CK=ZCTSNET_0 RN=n4 Q=avg_sum_o[4]
+Xavg_count_o_reg[0] SDFFRHQXL $PINS D=n196 SI=averaging_q SE=test_se CK=ZCTSNET_0 RN=n4 Q=avg_count_o[0]
+Xprevious_q_reg SDFFRHQXL $PINS D=n200 SI=index_q[3] SE=test_se CK=ZCTSNET_0 RN=n6 Q=previous_q
+Xsearch_sum_o_reg[3] SDFFRHQXL $PINS D=n26 SI=search_sum_o[2] SE=test_se CK=ZCTSNET_0 RN=n6 Q=search_sum_o[3]
+Xavg_sum_o_reg[3] SDFFRHQXL $PINS D=n14 SI=avg_sum_o[2] SE=HFSNET_4 CK=ZCTSNET_0 RN=n4 Q=avg_sum_o[3]
+Xsearch_sum_o_reg[2] SDFFRHQXL $PINS D=n25 SI=search_sum_o[1] SE=test_se CK=ZCTSNET_0 RN=n6 Q=search_sum_o[2]
+Xavg_sum_o_reg[2] SDFFRHQXL $PINS D=n15 SI=avg_sum_o[1] SE=HFSNET_4 CK=clk_i RN=n4 Q=avg_sum_o[2]
+Xsearch_sum_o_reg[0] SDFFRHQXL $PINS D=n23 SI=previous_q SE=test_se CK=ZCTSNET_0 RN=n6 Q=search_sum_o[0]
+Xavg_sum_o_reg[0] SDFFRHQXL $PINS D=n17 SI=avg_count_o[3] SE=HFSNET_4 CK=ZCTSNET_0 RN=n4 Q=avg_sum_o[0]
+Xaveraging_q_reg SDFFRHQXL $PINS D=n198 SI=ropt_net_2 SE=test_se CK=ZCTSNET_1 RN=n6 Q=averaging_q
+Xsearch_sum_o_reg[1] SDFFRHQXL $PINS D=n24 SI=search_sum_o[0] SE=test_se CK=ZCTSNET_0 RN=n6 Q=search_sum_o[1]
+Xavg_sum_o_reg[1] SDFFRHQXL $PINS D=n16 SI=avg_sum_o[0] SE=HFSNET_4 CK=clk_i RN=n4 Q=avg_sum_o[1]
+Xup_q_reg[7] SDFFRHQXL $PINS D=n181 SI=up_q[6] SE=HFSNET_4 CK=ZCTSNET_0 RN=n6 Q=up_q[7]
+Xup_q_reg[6] SDFFRHQXL $PINS D=n180 SI=up_q[5] SE=HFSNET_4 CK=ZCTSNET_0 RN=n6 Q=up_q[6]
+Xup_q_reg[5] SDFFRHQXL $PINS D=n179 SI=up_q[4] SE=HFSNET_5 CK=clk_i RN=n5 Q=up_q[5]
+Xup_q_reg[4] SDFFRHQXL $PINS D=n178 SI=up_q[3] SE=HFSNET_5 CK=clk_i RN=n5 Q=up_q[4]
+Xup_q_reg[3] SDFFRHQXL $PINS D=n177 SI=up_q[2] SE=HFSNET_5 CK=clk_i RN=n5 Q=up_q[3]
+Xup_q_reg[2] SDFFRHQXL $PINS D=n176 SI=up_q[1] SE=HFSNET_5 CK=clk_i RN=n5 Q=up_q[2]
+Xup_q_reg[1] SDFFRHQXL $PINS D=n175 SI=up_q[0] SE=HFSNET_5 CK=clk_i RN=n5 Q=up_q[1]
+Xup_q_reg[0] SDFFRHQXL $PINS D=n184 SI=state_q[2] SE=HFSNET_5 CK=clk_i RN=n5 Q=up_q[0]
+Xup_q_reg[8] SDFFRHQXL $PINS D=n182 SI=up_q[7] SE=HFSNET_4 CK=ZCTSNET_0 RN=n4 Q=up_q[8]
+Xup_q_reg[9] SDFFRHQXL $PINS D=n183 SI=up_q[8] SE=HFSNET_4 CK=ZCTSNET_0 RN=n4 Q=up_q[9]
+Xdown_q_reg[3] SDFFRHQXL $PINS D=n190 SI=down_q[2] SE=HFSNET_4 CK=ZCTSNET_0 RN=n5 Q=down_q[3]
+Xdown_q_reg[9] SDFFRHQXL $PINS D=n199 SI=down_q[8] SE=HFSNET_4 CK=ZCTSNET_0 RN=n6 Q=down_q[9]
+Xdown_q_reg[8] SDFFRHQXL $PINS D=n185 SI=down_q[7] SE=HFSNET_4 CK=ZCTSNET_0 RN=n4 Q=down_q[8]
+Xdown_q_reg[2] SDFFRHQXL $PINS D=n191 SI=down_q[1] SE=HFSNET_4 CK=ZCTSNET_0 RN=n5 Q=down_q[2]
+Xdown_q_reg[1] SDFFRHQXL $PINS D=n192 SI=down_q[0] SE=HFSNET_4 CK=clk_i RN=n5 Q=down_q[1]
+Xdown_q_reg[7] SDFFRHQXL $PINS D=n186 SI=down_q[6] SE=HFSNET_4 CK=ZCTSNET_0 RN=n6 Q=down_q[7]
+Xdown_q_reg[6] SDFFRHQXL $PINS D=n187 SI=down_q[5] SE=HFSNET_4 CK=ZCTSNET_0 RN=n6 Q=down_q[6]
+Xdown_q_reg[5] SDFFRHQXL $PINS D=n188 SI=down_q[4] SE=HFSNET_4 CK=ZCTSNET_0 RN=n5 Q=down_q[5]
+Xdown_q_reg[4] SDFFRHQXL $PINS D=n189 SI=down_q[3] SE=HFSNET_4 CK=ZCTSNET_0 RN=n5 Q=down_q[4]
+Xdown_q_reg[0] SDFFRHQXL $PINS D=n193 SI=done_o SE=HFSNET_5 CK=clk_i RN=n5 Q=down_q[0]
+Xwait_q_reg[3] SDFFRHQXL $PINS D=n211 SI=wait_q[2] SE=HFSNET_3 CK=ZCTSNET_1 RN=n7 Q=test_so
+Xwait_q_reg[2] SDFFRHQXL $PINS D=n209 SI=wait_q[1] SE=HFSNET_3 CK=ZCTSNET_1 RN=n7 Q=wait_q[2]
+Xindex_q_reg[3] SDFFRHQXL $PINS D=n206 SI=index_q[2] SE=test_se CK=ZCTSNET_0 RN=n7 Q=index_q[3]
+Xwait_q_reg[1] SDFFRHQXL $PINS D=n208 SI=wait_q[0] SE=HFSNET_3 CK=ZCTSNET_1 RN=n7 Q=wait_q[1]
+Xwait_q_reg[0] SDFFRHQXL $PINS D=n210 SI=up_q[9] SE=HFSNET_3 CK=ZCTSNET_1 RN=n7 Q=wait_q[0]
+Xindex_q_reg[2] SDFFRHQXL $PINS D=n202 SI=index_q[1] SE=test_se CK=ZCTSNET_1 RN=n7 Q=index_q[2]
+Xindex_q_reg[1] SDFFRHQXL $PINS D=n201 SI=index_q[0] SE=test_se CK=ZCTSNET_1 RN=n7 Q=index_q[1]
+Xstate_q_reg[2] SDFFRHQXL $PINS D=n205 SI=state_q[1] SE=HFSNET_3 CK=ZCTSNET_1 RN=n7 Q=state_q[2]
+Xstate_q_reg[0] SDFFRHQXL $PINS D=n212 SI=search_sum_o[4] SE=HFSNET_3 CK=ZCTSNET_1 RN=n8 Q=state_q[0]
+Xindex_q_reg[0] SDFFRHQXL $PINS D=n203 SI=fault_o SE=HFSNET_3 CK=ZCTSNET_1 RN=n7 Q=index_q[0]
+Xstate_q_reg[1] SDFFRHQXL $PINS D=n207 SI=state_q[0] SE=HFSNET_3 CK=ZCTSNET_1 RN=n7 Q=state_q[1]
 .ENDS
 
-.SUBCKT cali_logic_0009_0004_test_1 clk_i rst_ni start_i target_i[4] target_i[3] target_i[2] target_i[1] target_i[0] reverse_i cmp_done_i cmp_p_i cmp_clk_o clamp_o az_o bitp_o[19] bitp_o[18] bitp_o[17] bitp_o[16] bitp_o[15] bitp_o[14] bitp_o[13] bitp_o[12] bitp_o[11] bitp_o[10] bitp_o[9] bitp_o[8] bitp_o[7] bitp_o[6] bitp_o[5] bitp_o[4] bitp_o[3] bitp_o[2] bitp_o[1] bitp_o[0] bitn_o[19] bitn_o[18] bitn_o[17] bitn_o[16] bitn_o[15] bitn_o[14] bitn_o[13] bitn_o[12] bitn_o[11] bitn_o[10] bitn_o[9] bitn_o[8] bitn_o[7] bitn_o[6] bitn_o[5] bitn_o[4] bitn_o[3] bitn_o[2] bitn_o[1] bitn_o[0] set_o[19] set_o[18] set_o[17] set_o[16] set_o[15] set_o[14] set_o[13] set_o[12] set_o[11] set_o[10] set_o[9] set_o[8] set_o[7] set_o[6] set_o[5] set_o[4] set_o[3] set_o[2] set_o[1] set_o[0] done_o timeout_o code_o[16] code_o[15] code_o[14] code_o[13] code_o[12] code_o[11] code_o[10] code_o[9] code_o[8] code_o[7] code_o[6] code_o[5] code_o[4] code_o[3] code_o[2] code_o[1] code_o[0] test_si2 test_si1 test_so1 test_se VDD VSS ZCTSNET_0 ZCTSNET_2 HFSNET_3 HFSNET_5 HFSNET_6 HFSNET_7
+.SUBCKT cali_logic_0009_0004_test_1 clk_i rst_ni start_i target_i[4] target_i[3] target_i[2] target_i[1] target_i[0] reverse_i cmp_done_i cmp_p_i cmp_clk_o clamp_o az_o bitp_o[19] bitp_o[18] bitp_o[17] bitp_o[16] bitp_o[15] bitp_o[14] bitp_o[13] bitp_o[12] bitp_o[11] bitp_o[10] bitp_o[9] bitp_o[8] bitp_o[7] bitp_o[6] bitp_o[5] bitp_o[4] bitp_o[3] bitp_o[2] bitp_o[1] bitp_o[0] bitn_o[19] bitn_o[18] bitn_o[17] bitn_o[16] bitn_o[15] bitn_o[14] bitn_o[13] bitn_o[12] bitn_o[11] bitn_o[10] bitn_o[9] bitn_o[8] bitn_o[7] bitn_o[6] bitn_o[5] bitn_o[4] bitn_o[3] bitn_o[2] bitn_o[1] bitn_o[0] set_o[19] set_o[18] set_o[17] set_o[16] set_o[15] set_o[14] set_o[13] set_o[12] set_o[11] set_o[10] set_o[9] set_o[8] set_o[7] set_o[6] set_o[5] set_o[4] set_o[3] set_o[2] set_o[1] set_o[0] done_o timeout_o code_o[16] code_o[15] code_o[14] code_o[13] code_o[12] code_o[11] code_o[10] code_o[9] code_o[8] code_o[7] code_o[6] code_o[5] code_o[4] code_o[3] code_o[2] code_o[1] code_o[0] test_si2 test_si1 test_so1 test_se VDD VSS ZCTSNET_0 ZCTSNET_2 ZCTSNET_3 HFSNET_4 HFSNET_5 HFSNET_6 HFSNET_8
 XU3 NOR2X1 $PINS A=n188 B=n189 Y=n1
 XU4 NOR3X1 $PINS A=n86 B=n16 C=n302 Y=n2
 XU5 INVX1 $PINS A=n189 Y=n63
@@ -420,8 +422,8 @@ XU26 INVX1 $PINS A=n242 Y=n89
 XU27 INVX1 $PINS A=n191 Y=n69
 XU28 INVX1 $PINS A=n249 Y=n73
 XU29 AOI31X1 $PINS A0=n99 A1=n97 A2=n257 B0=n16 Y=n211
-*.CALIBRE v2lvs warning: in source_pg.v line 756, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AOI31X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 756, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AOI31X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 755, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AOI31X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 755, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AOI31X1.
 XU30 OAI2BB2X1 $PINS B0=n209 B1=n109 A0N=n74 A1N=n209 Y=n354
 XU31 OAI31X1 $PINS A0=n210 A1=n96 A2=n183 B0=n177 Y=n209
 XU32 AOI31X1 $PINS A0=n202 A1=n105 A2=n208 B0=n59 Y=n177
@@ -442,15 +444,15 @@ XU46 OAI211X1 $PINS A0=n183 A1=n196 B0=n184 C0=n14 Y=n198
 XU47 OAI2BB2X1 $PINS B0=n193 B1=n108 A0N=n193 A1N=n74 Y=n351
 XU48 NAND3BX1 $PINS AN=n190 B=n14 C=n195 Y=n193
 XU49 OR3XL $PINS A=n196 B=n180 C=n90 Y=n195
-*.CALIBRE v2lvs warning: in source_pg.v line 791, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OR3XL.
-*.CALIBRE v2lvs warning: in source_pg.v line 791, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OR3XL.
+*.CALIBRE v2lvs warning: in source_pg.v line 790, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit OR3XL.
+*.CALIBRE v2lvs warning: in source_pg.v line 790, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit OR3XL.
 XU50 OAI22X1 $PINS A0=n78 A1=n85 B0=n73 B1=n279 Y=n280
 XU51 OAI22X1 $PINS A0=n125 A1=n43 B0=n141 B1=n423 Y=n336
 XU52 INVX1 $PINS A=n141 Y=n43
 XU53 OAI211X1 $PINS A0=n69 A1=n142 B0=n143 C0=n1 Y=n141
 XU54 AOI2BB1X1 $PINS A0N=n279 A1N=n75 B0=n280 Y=n176
-*.CALIBRE v2lvs warning: in source_pg.v line 800, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AOI2BB1X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 800, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AOI2BB1X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 799, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AOI2BB1X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 799, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AOI2BB1X1.
 XU55 INVX1 $PINS A=n321 Y=n86
 XU56 INVX1 $PINS A=n292 Y=n85
 XU57 OAI22X1 $PINS A0=n144 A1=n64 B0=n178 B1=n411 Y=n348
@@ -522,8 +524,8 @@ XU122 OAI2BB2X1 $PINS B0=n212 B1=n110 A0N=n74 A1N=n212 Y=n355
 XU123 OAI211X1 $PINS A0=n88 A1=n213 B0=n174 C0=n14 Y=n212
 XU124 OAI21XL $PINS A0=n322 A1=n69 B0=n323 Y=n302
 XU125 AND4XL $PINS A=n79 B=n273 C=n210 D=n327 Y=n323
-*.CALIBRE v2lvs warning: in source_pg.v line 924, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AND4XL.
-*.CALIBRE v2lvs warning: in source_pg.v line 924, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AND4XL.
+*.CALIBRE v2lvs warning: in source_pg.v line 923, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AND4XL.
+*.CALIBRE v2lvs warning: in source_pg.v line 923, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AND4XL.
 XU126 AOI21X1 $PINS A0=n278 A1=n321 B0=n280 Y=n327
 XU127 NOR2X1 $PINS A=n2 B=n315 Y=n407
 XU128 AOI21X1 $PINS A0=V2_INTERNAL_UPPER_73 A1=n301 B0=n302 Y=n315
@@ -536,8 +538,8 @@ XU134 OAI22X1 $PINS A0=n84 A1=n290 B0=n71 B1=n295 Y=n398
 XU135 AND4XL $PINS A=n296 B=n63 C=n297 D=n75 Y=n295
 XU136 OAI22X1 $PINS A0=n87 A1=n290 B0=n71 B1=n291 Y=n397
 XU137 AOI211X1 $PINS A0=n292 A1=cmp_clk_o B0=n293 C0=n294 Y=n291
-*.CALIBRE v2lvs warning: in source_pg.v line 947, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AOI211X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 947, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AOI211X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 946, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AOI211X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 946, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AOI211X1.
 XU138 NAND2X1 $PINS A=n76 B=n73 Y=n293
 XU139 NAND2X1 $PINS A=n225 B=n260 Y=n170
 XU140 NAND3X1 $PINS A=n257 B=n252 C=bit_q[2] Y=n139
@@ -588,7 +590,9 @@ XU184 INVX1 $PINS A=n25 Y=V2_INTERNAL_UPPER_112
 XU185 INVX1 $PINS A=n30 Y=V2_INTERNAL_UPPER_272
 XU186 NAND2X1 $PINS A=n322 B=n191 Y=n297
 XU187 NAND2X1 $PINS A=n202 B=n203 Y=n184
-XU189 AOI21X1 $PINS A0=n91 A1=n191 B0=n192 Y=n144
+XU189 AOI21XL $PINS A0=n91 A1=n191 B0=n192 Y=n144
+*.CALIBRE v2lvs warning: in source_pg.v line 1041, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AOI21XL.
+*.CALIBRE v2lvs warning: in source_pg.v line 1041, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AOI21XL.
 XU190 NAND2X1 $PINS A=n278 B=n86 Y=n309
 XU191 INVX1 $PINS A=n278 Y=n75
 XU192 NAND2X1 $PINS A=n208 B=n235 Y=n128
@@ -614,8 +618,8 @@ XU211 INVX1 $PINS A=n254 Y=n93
 XU212 INVX1 $PINS A=n252 Y=n101
 XU213 INVX1 $PINS A=n180 Y=n99
 XU214 NAND4X1 $PINS A=n223 B=bit_q[2] C=n191 D=n95 Y=n168
-*.CALIBRE v2lvs warning: in source_pg.v line 1088, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NAND4X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 1088, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NAND4X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 1087, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NAND4X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 1087, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NAND4X1.
 XU215 AND2X2 $PINS A=n319 B=n321 Y=N512
 XU216 AOI2BB1X1 $PINS A0N=n73 A1N=n279 B0=cmp_clk_o Y=n296
 XU217 INVX1 $PINS A=bit_q[2] Y=n97
@@ -670,11 +674,11 @@ XU265 NAND2X1 $PINS A=n187 B=n1 Y=n186
 XU266 AOI31X1 $PINS A0=n185 A1=bit_q[0] A2=n99 B0=n190 Y=n187
 XU267 NAND3X1 $PINS A=n231 B=n97 C=bit_q[1] Y=n196
 XU268 NOR2BX1 $PINS AN=n328 B=wait_q[0] Y=n321
-XU269 NOR4X1 $PINS A=wait_q[4] B=wait_q[5] C=n329_CDR2 D=n330_CDR2 Y=n328
-*.CALIBRE v2lvs warning: in source_pg.v line 1184, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NOR4X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 1184, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NOR4X1.
-XU270 OR3XL $PINS A=wait_q[7] B=wait_q[8] C=wait_q[6] Y=n329_CDR2
-XU271 OR4X2 $PINS A=test_so1 B=wait_q[1] C=wait_q[2] D=wait_q[3] Y=n330_CDR2
+XU269 NOR4X1 $PINS A=wait_q[5] B=wait_q[4] C=n329_CDR1 D=n330_CDR1 Y=n328
+*.CALIBRE v2lvs warning: in source_pg.v line 1183, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NOR4X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 1183, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NOR4X1.
+XU270 OR3XL $PINS A=wait_q[6] B=wait_q[8] C=wait_q[7] Y=n329_CDR1
+XU271 OR4X2 $PINS A=test_so1 B=wait_q[1] C=wait_q[2] D=wait_q[3] Y=n330_CDR1
 XU272 NOR2X1 $PINS A=n86 B=cmp_done_i Y=n292
 XU273 OAI2BB2X1 $PINS B0=n253 B1=n251 A0N=code_o[2] A1N=n253 Y=n372
 XU274 AND2X2 $PINS A=n134 B=n15 Y=n253
@@ -733,8 +737,8 @@ XU326 NOR3X1 $PINS A=state_q[1] B=state_q[2] C=n77 Y=n320
 XU327 AND2X2 $PINS A=V2_INTERNAL_UPPER_69 B=n320 Y=az_o
 XU328 INVX1 $PINS A=n281 Y=n41
 XU329 AOI222X1 $PINS A0=n282 A1=V2_INTERNAL_UPPER_275 B0=n239 B1=n283 C0=bit_q[4] C1=n284 Y=n281
-*.CALIBRE v2lvs warning: in source_pg.v line 1301, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AOI222X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 1301, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AOI222X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 1300, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AOI222X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 1300, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AOI222X1.
 XU330 AOI2BB1X1 $PINS A0N=V2_INTERNAL_UPPER_109 A1N=V2_INTERNAL_UPPER_115 B0=n284 Y=n283
 XU331 NOR3X1 $PINS A=state_q[0] B=state_q[1] C=n84 Y=cmp_clk_o
 XU332 OAI21XL $PINS A0=n102 A1=n188 B0=n277 Y=n392
@@ -781,7 +785,7 @@ XU373 INVX1 $PINS A=negative_q[13] Y=n112
 XU374 INVX1 $PINS A=negative_q[14] Y=n111
 XU375 INVX1 $PINS A=negative_q[15] Y=n110
 XU376 INVX1 $PINS A=negative_q[16] Y=n109
-XU377 INVX1 $PINS A=negative_q[19] Y=n108
+XU377 INVX1 $PINS A=ropt_net_3 Y=n108
 XU378 INVX1 $PINS A=negative_q[17] Y=n107
 XU379 INVX1 $PINS A=negative_q[18] Y=n106
 XU380 INVX1 $PINS A=negative_q[5] Y=n120
@@ -789,8 +793,8 @@ XU381 NOR2X1 $PINS A=bit_q[1] B=bit_q[2] Y=n230
 XU382 INVX1 $PINS A=bit_q[1] Y=n95
 XU383 INVX1 $PINS A=bit_q[0] Y=n90
 XU385 NAND2XL $PINS A=n249 B=n272 Y=n251
-*.CALIBRE v2lvs warning: in source_pg.v line 1403, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NAND2XL.
-*.CALIBRE v2lvs warning: in source_pg.v line 1403, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NAND2XL.
+*.CALIBRE v2lvs warning: in source_pg.v line 1401, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NAND2XL.
+*.CALIBRE v2lvs warning: in source_pg.v line 1401, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NAND2XL.
 XU386 XNOR2X1 $PINS A=decision_q B=n142 Y=n272
 XU387 INVX1 $PINS A=set_o[19] Y=n428
 XU388 INVX1 $PINS A=set_o[18] Y=n427
@@ -810,7 +814,7 @@ XU401 INVX1 $PINS A=set_o[5] Y=n414
 XU402 INVX1 $PINS A=set_o[4] Y=n413
 XU403 INVX1 $PINS A=set_o[3] Y=n412
 XU404 INVX1 $PINS A=set_o[2] Y=n411
-XU405 INVX1 $PINS A=ropt_net_2 Y=n410
+XU405 INVX1 $PINS A=set_o[1] Y=n410
 XU406 INVX1 $PINS A=set_o[0] Y=n299
 XU407 NOR2X1 $PINS A=negative_q[0] B=n428 Y=bitn_o[0]
 XU408 NOR2X1 $PINS A=negative_q[1] B=n427 Y=bitn_o[1]
@@ -831,7 +835,7 @@ XU422 NOR2X1 $PINS A=negative_q[15] B=n413 Y=bitn_o[15]
 XU423 NOR2X1 $PINS A=negative_q[16] B=n412 Y=bitn_o[16]
 XU424 NOR2X1 $PINS A=negative_q[17] B=n411 Y=bitn_o[17]
 XU425 NOR2X1 $PINS A=negative_q[18] B=n410 Y=bitn_o[18]
-XU426 NOR2X1 $PINS A=negative_q[19] B=n299 Y=bitn_o[19]
+XU426 NOR2X1 $PINS A=ropt_net_3 B=n299 Y=bitn_o[19]
 XU427 INVX1 $PINS A=target_i[2] Y=n29
 XU428 NAND3X1 $PINS A=state_q[1] B=n77 C=state_q[2] Y=n210
 XU429 OAI2BB2X1 $PINS B0=n429 B1=n273 A0N=n273 A1N=decision_q Y=n388
@@ -894,146 +898,143 @@ XU485 OAI21XL $PINS A0=n31 A1=n97 B0=n32 Y=V2_INTERNAL_UPPER_273
 XU486 XNOR2X1 $PINS A=bit_q[3] B=n32 Y=V2_INTERNAL_UPPER_274
 XU487 NOR2X1 $PINS A=bit_q[3] B=n32 Y=n33
 XU488 XOR2XL $PINS A=bit_q[4] B=n33 Y=V2_INTERNAL_UPPER_275
-XU489 AOI21X1 $PINS A0=wait_q[1] A1=wait_q[0] B0=test_so1 Y=n37_CDR1
-XU490 NOR2X1 $PINS A=wait_q[2] B=wait_q[3] Y=n36_CDR2
-XU491 NOR2X1 $PINS A=wait_q[4] B=wait_q[5] Y=n35_CDR2
-XU492 NOR3X1 $PINS A=wait_q[7] B=wait_q[6] C=wait_q[8] Y=n34_CDR2
-XU493 NAND4X1 $PINS A=n37_CDR1 B=n36_CDR2 C=n35_CDR2 D=n34_CDR2 Y=V2_INTERNAL_UPPER_69
+XU489 AOI21X1 $PINS A0=wait_q[1] A1=wait_q[0] B0=wait_q[2] Y=n37
+XU490 NOR2X1 $PINS A=wait_q[3] B=test_so1 Y=n36_CDR1
+XU491 NOR2X1 $PINS A=wait_q[5] B=wait_q[4] Y=n35_CDR2
+XU492 NOR3X1 $PINS A=wait_q[7] B=wait_q[8] C=wait_q[6] Y=n34_CDR2
+XU493 NAND4X1 $PINS A=n37 B=n36_CDR1 C=n35_CDR2 D=n34_CDR2 Y=V2_INTERNAL_UPPER_69
 XU494 NOR3X1 $PINS A=target_i[1] B=target_i[3] C=target_i[2] Y=n38
 XU495 NOR2BX1 $PINS AN=target_i[4] B=n38 Y=V2_INTERNAL_UPPER_109
 XU496 NOR3X1 $PINS A=target_q[1] B=target_q[3] C=target_q[2] Y=n39
 XU497 NOR2BX1 $PINS AN=target_q[4] B=n39 Y=V2_INTERNAL_UPPER_172
 XU498 AOI211X1 $PINS A0=bit_q[2] A1=bit_q[1] B0=bit_q[4] C0=bit_q[3] Y=n40
-Xcode_o_reg[14] SDFFRHQXL $PINS D=n384 SI=code_o[13] SE=HFSNET_4 CK=ZCTSNET_0 RN=n4 Q=code_o[14]
-Xcode_o_reg[15] SDFFRHQXL $PINS D=n385 SI=code_o[14] SE=HFSNET_4 CK=ZCTSNET_0 RN=n4 Q=code_o[15]
-Xtimeout_o_reg SDFFRHQXL $PINS D=n392 SI=target_q[4] SE=HFSNET_6 CK=ZCTSNET_1 RN=n8 Q=timeout_o
-Xcode_o_reg[1] SDFFRHQXL $PINS D=n371 SI=code_o[0] SE=HFSNET_3 CK=clk_i RN=n6 Q=code_o[1]
-Xcode_o_reg[2] SDFFRHQXL $PINS D=n372 SI=code_o[1] SE=HFSNET_3 CK=ZCTSNET_0 RN=n5 Q=code_o[2]
-Xcode_o_reg[3] SDFFRHQXL $PINS D=n373 SI=code_o[2] SE=HFSNET_3 CK=clk_i RN=n5 Q=code_o[3]
-Xcode_o_reg[4] SDFFRHQXL $PINS D=n374 SI=code_o[3] SE=HFSNET_3 CK=clk_i RN=n5 Q=code_o[4]
-Xcode_o_reg[5] SDFFRHQXL $PINS D=n375 SI=code_o[4] SE=HFSNET_3 CK=clk_i RN=n5 Q=code_o[5]
-Xcode_o_reg[6] SDFFRHQXL $PINS D=n376 SI=code_o[5] SE=HFSNET_3 CK=clk_i RN=n5 Q=code_o[6]
-Xcode_o_reg[7] SDFFRHQXL $PINS D=n377 SI=code_o[6] SE=HFSNET_3 CK=clk_i RN=n5 Q=code_o[7]
-Xcode_o_reg[8] SDFFRHQXL $PINS D=n378 SI=code_o[7] SE=HFSNET_3 CK=clk_i RN=n5 Q=code_o[8]
-Xcode_o_reg[9] SDFFRHQXL $PINS D=n379 SI=code_o[8] SE=HFSNET_3 CK=clk_i RN=n5 Q=code_o[9]
-Xcode_o_reg[10] SDFFRHQXL $PINS D=n380 SI=code_o[9] SE=HFSNET_3 CK=clk_i RN=n5 Q=code_o[10]
-Xcode_o_reg[11] SDFFRHQXL $PINS D=n381 SI=code_o[10] SE=HFSNET_3 CK=clk_i RN=n5 Q=code_o[11]
-Xcode_o_reg[12] SDFFRHQXL $PINS D=n382 SI=code_o[11] SE=HFSNET_3 CK=clk_i RN=n5 Q=code_o[12]
-Xcode_o_reg[13] SDFFRHQXL $PINS D=n383 SI=code_o[12] SE=HFSNET_3 CK=clk_i RN=n5 Q=code_o[13]
-Xcode_o_reg[16] SDFFRHQXL $PINS D=n386 SI=code_o[15] SE=HFSNET_3 CK=ZCTSNET_0 RN=n4 Q=code_o[16]
-Xcode_o_reg[0] SDFFRHQXL $PINS D=n387 SI=bit_q[4] SE=HFSNET_3 CK=ZCTSNET_0 RN=n4 Q=code_o[0]
-Xreverse_q_reg SDFFRHQXL $PINS D=n81 SI=ropt_net_2 SE=HFSNET_8 CK=ZCTSNET_1 RN=n7 Q=reverse_q
-Xdecision_q_reg SDFFRHQXL $PINS D=n388 SI=code_o[16] SE=HFSNET_6 CK=ZCTSNET_1 RN=n7 Q=decision_q
-Xdone_o_reg SDFFRHQXL $PINS D=N512 SI=decision_q SE=HFSNET_6 CK=ZCTSNET_1 RN=n8 Q=done_o
-Xtarget_q_reg[0] SDFFRHQXL $PINS D=n389 SI=state_q[2] SE=HFSNET_8 CK=ZCTSNET_1 RN=n7 Q=target_q[0]
-Xtarget_q_reg[4] SDFFRHQXL $PINS D=n83 SI=target_q[3] SE=HFSNET_6 CK=ZCTSNET_1 RN=n8 Q=target_q[4]
-Xtarget_q_reg[2] SDFFRHQXL $PINS D=n391 SI=target_q[1] SE=HFSNET_8 CK=ZCTSNET_1 RN=n8 Q=target_q[2]
-Xtarget_q_reg[1] SDFFRHQXL $PINS D=n390 SI=target_q[0] SE=HFSNET_8 CK=ZCTSNET_1 RN=n8 Q=target_q[1]
-Xtarget_q_reg[3] SDFFRHQXL $PINS D=n82 SI=target_q[2] SE=HFSNET_6 CK=ZCTSNET_1 RN=n8 Q=target_q[3]
-Xon_q_reg[19] SDFFRHQXL $PINS D=n350 SI=test_si2 SE=HFSNET_4 CK=ZCTSNET_0 RN=n4 Q=set_o[0]
-Xon_q_reg[18] SDFFRHQXL $PINS D=n349 SI=set_o[2] SE=test_se CK=ZCTSNET_0 RN=n4 Q=set_o[1]
-Xon_q_reg[17] SDFFRHQXL $PINS D=n348 SI=set_o[3] SE=HFSNET_4 CK=ZCTSNET_0 RN=n4 Q=set_o[2]
-Xon_q_reg[16] SDFFRHQXL $PINS D=n347 SI=set_o[4] SE=test_se CK=ZCTSNET_0 RN=n4 Q=set_o[3]
-Xon_q_reg[15] SDFFRHQXL $PINS D=n346 SI=set_o[5] SE=test_se CK=ZCTSNET_0 RN=n4 Q=set_o[4]
-Xon_q_reg[14] SDFFRHQXL $PINS D=n345 SI=set_o[6] SE=test_se CK=ZCTSNET_0 RN=n4 Q=set_o[5]
-Xon_q_reg[13] SDFFRHQXL $PINS D=n344 SI=set_o[7] SE=test_se CK=ZCTSNET_0 RN=n4 Q=set_o[6]
-Xon_q_reg[12] SDFFRHQXL $PINS D=n343 SI=set_o[8] SE=test_se CK=ZCTSNET_0 RN=n4 Q=set_o[7]
-Xon_q_reg[11] SDFFRHQXL $PINS D=n342 SI=set_o[9] SE=test_se CK=ZCTSNET_0 RN=n3 Q=set_o[8]
-Xon_q_reg[10] SDFFRHQXL $PINS D=n341 SI=set_o[10] SE=test_se CK=ZCTSNET_0 RN=n3 Q=set_o[9]
-Xon_q_reg[9] SDFFRHQXL $PINS D=n340 SI=set_o[11] SE=test_se CK=ZCTSNET_0 RN=n3 Q=set_o[10]
-Xon_q_reg[8] SDFFRHQXL $PINS D=n339 SI=set_o[12] SE=test_se CK=ZCTSNET_0 RN=n3 Q=set_o[11]
-Xon_q_reg[7] SDFFRHQXL $PINS D=n338 SI=set_o[13] SE=test_se CK=ZCTSNET_0 RN=n3 Q=set_o[12]
-Xon_q_reg[6] SDFFRHQXL $PINS D=n337 SI=set_o[14] SE=test_se CK=ZCTSNET_0 RN=n3 Q=set_o[13]
-Xon_q_reg[5] SDFFRHQXL $PINS D=n336 SI=set_o[15] SE=test_se CK=ZCTSNET_0 RN=n3 Q=set_o[14]
-Xon_q_reg[4] SDFFRHQXL $PINS D=n335 SI=set_o[16] SE=test_se CK=ZCTSNET_0 RN=n3 Q=set_o[15]
-Xon_q_reg[3] SDFFRHQXL $PINS D=n334 SI=set_o[17] SE=HFSNET_4 CK=ZCTSNET_0 RN=n3 Q=set_o[16]
-Xon_q_reg[2] SDFFRHQXL $PINS D=n333 SI=set_o[18] SE=HFSNET_4 CK=ZCTSNET_0 RN=n3 Q=set_o[17]
-Xon_q_reg[1] SDFFRHQXL $PINS D=n332 SI=set_o[19] SE=HFSNET_4 CK=ZCTSNET_0 RN=n3 Q=set_o[18]
-Xon_q_reg[0] SDFFRHQXL $PINS D=n331 SI=negative_q[19] SE=HFSNET_4 CK=ZCTSNET_0 RN=n3 Q=set_o[19]
-Xnegative_q_reg[18] SDFFRHQXL $PINS D=n352 SI=negative_q[17] SE=HFSNET_8 CK=ZCTSNET_1 RN=n7 Q=negative_q[18]
-Xnegative_q_reg[17] SDFFRHQXL $PINS D=n353 SI=negative_q[16] SE=HFSNET_8 CK=ZCTSNET_1 RN=n7 Q=negative_q[17]
-Xnegative_q_reg[5] SDFFRHQXL $PINS D=n365 SI=negative_q[4] SE=HFSNET_4 CK=ZCTSNET_0 RN=n6 Q=negative_q[5]
-Xnegative_q_reg[19] SDFFRHQXL $PINS D=n351 SI=negative_q[18] SE=HFSNET_8 CK=ZCTSNET_1 RN=n7 Q=negative_q[19]
-Xnegative_q_reg[16] SDFFRHQXL $PINS D=n354 SI=negative_q[15] SE=HFSNET_8 CK=ZCTSNET_1 RN=n7 Q=negative_q[16]
-Xnegative_q_reg[15] SDFFRHQXL $PINS D=n355 SI=negative_q[14] SE=HFSNET_8 CK=ZCTSNET_1 RN=n7 Q=negative_q[15]
-Xnegative_q_reg[14] SDFFRHQXL $PINS D=n356 SI=negative_q[13] SE=HFSNET_8 CK=ZCTSNET_1 RN=n7 Q=negative_q[14]
-Xnegative_q_reg[13] SDFFRHQXL $PINS D=n357 SI=negative_q[12] SE=HFSNET_8 CK=ZCTSNET_1 RN=n7 Q=negative_q[13]
-Xnegative_q_reg[12] SDFFRHQXL $PINS D=n358 SI=negative_q[11] SE=HFSNET_8 CK=ZCTSNET_1 RN=n7 Q=negative_q[12]
-Xnegative_q_reg[11] SDFFRHQXL $PINS D=n359 SI=negative_q[10] SE=HFSNET_8 CK=ZCTSNET_1 RN=n7 Q=negative_q[11]
-Xnegative_q_reg[10] SDFFRHQXL $PINS D=n360 SI=negative_q[9] SE=HFSNET_8 CK=ZCTSNET_1 RN=n6 Q=negative_q[10]
-Xnegative_q_reg[9] SDFFRHQXL $PINS D=n361 SI=negative_q[8] SE=HFSNET_4 CK=ZCTSNET_1 RN=n6 Q=negative_q[9]
-Xnegative_q_reg[8] SDFFRHQXL $PINS D=n362 SI=negative_q[7] SE=HFSNET_4 CK=ZCTSNET_1 RN=n6 Q=negative_q[8]
-Xnegative_q_reg[7] SDFFRHQXL $PINS D=n363 SI=negative_q[6] SE=HFSNET_4 CK=ZCTSNET_1 RN=n6 Q=negative_q[7]
-Xnegative_q_reg[6] SDFFRHQXL $PINS D=n364 SI=negative_q[5] SE=HFSNET_4 CK=ZCTSNET_0 RN=n6 Q=negative_q[6]
-Xnegative_q_reg[4] SDFFRHQXL $PINS D=n366 SI=negative_q[3] SE=HFSNET_4 CK=ZCTSNET_0 RN=n6 Q=negative_q[4]
-Xnegative_q_reg[3] SDFFRHQXL $PINS D=n367 SI=negative_q[2] SE=HFSNET_4 CK=ZCTSNET_0 RN=n6 Q=negative_q[3]
-Xnegative_q_reg[2] SDFFRHQXL $PINS D=n368 SI=negative_q[1] SE=HFSNET_4 CK=ZCTSNET_0 RN=n6 Q=negative_q[2]
-Xnegative_q_reg[1] SDFFRHQXL $PINS D=n369 SI=negative_q[0] SE=HFSNET_4 CK=ZCTSNET_0 RN=n6 Q=negative_q[1]
-Xnegative_q_reg[0] SDFFRHQXL $PINS D=n370 SI=done_o SE=HFSNET_8 CK=ZCTSNET_1 RN=n6 Q=negative_q[0]
-Xbit_q_reg[2] SDFFRHQXL $PINS D=n394 SI=bit_q[1] SE=HFSNET_3 CK=clk_i RN=n9 Q=bit_q[2]
-Xbit_q_reg[3] SDFFRHQXL $PINS D=n393 SI=bit_q[2] SE=HFSNET_6 CK=clk_i RN=n9 Q=bit_q[3]
-Xbit_q_reg[4] SDFFRHQXL $PINS D=n41 SI=bit_q[3] SE=HFSNET_6 CK=clk_i RN=n9 Q=bit_q[4]
+Xcode_o_reg[14] SDFFRHQXL $PINS D=n384 SI=code_o[13] SE=test_se CK=ZCTSNET_2 RN=n4 Q=code_o[14]
+Xcode_o_reg[15] SDFFRHQXL $PINS D=n385 SI=code_o[14] SE=test_se CK=ZCTSNET_2 RN=n4 Q=code_o[15]
+Xtimeout_o_reg SDFFRHQXL $PINS D=n392 SI=target_q[4] SE=HFSNET_6 CK=ZCTSNET_3 RN=n8 Q=timeout_o
+Xcode_o_reg[1] SDFFRHQXL $PINS D=n371 SI=code_o[0] SE=test_se CK=ZCTSNET_2 RN=n6 Q=code_o[1]
+Xcode_o_reg[2] SDFFRHQXL $PINS D=n372 SI=code_o[1] SE=test_se CK=ZCTSNET_0 RN=n5 Q=code_o[2]
+Xcode_o_reg[3] SDFFRHQXL $PINS D=n373 SI=code_o[2] SE=test_se CK=ZCTSNET_0 RN=n5 Q=code_o[3]
+Xcode_o_reg[4] SDFFRHQXL $PINS D=n374 SI=code_o[3] SE=test_se CK=ZCTSNET_0 RN=n5 Q=code_o[4]
+Xcode_o_reg[5] SDFFRHQXL $PINS D=n375 SI=code_o[4] SE=test_se CK=ZCTSNET_0 RN=n5 Q=code_o[5]
+Xcode_o_reg[6] SDFFRHQXL $PINS D=n376 SI=code_o[5] SE=test_se CK=ZCTSNET_0 RN=n5 Q=code_o[6]
+Xcode_o_reg[7] SDFFRHQXL $PINS D=n377 SI=code_o[6] SE=HFSNET_5 CK=ZCTSNET_0 RN=n5 Q=code_o[7]
+Xcode_o_reg[8] SDFFRHQXL $PINS D=n378 SI=code_o[7] SE=HFSNET_5 CK=clk_i RN=n5 Q=code_o[8]
+Xcode_o_reg[9] SDFFRHQXL $PINS D=n379 SI=code_o[8] SE=HFSNET_5 CK=clk_i RN=n5 Q=code_o[9]
+Xcode_o_reg[10] SDFFRHQXL $PINS D=n380 SI=code_o[9] SE=HFSNET_5 CK=clk_i RN=n5 Q=code_o[10]
+Xcode_o_reg[11] SDFFRHQXL $PINS D=n381 SI=code_o[10] SE=HFSNET_5 CK=clk_i RN=n5 Q=code_o[11]
+Xcode_o_reg[12] SDFFRHQXL $PINS D=n382 SI=code_o[11] SE=test_se CK=clk_i RN=n5 Q=code_o[12]
+Xcode_o_reg[13] SDFFRHQXL $PINS D=n383 SI=code_o[12] SE=test_se CK=ZCTSNET_0 RN=n5 Q=code_o[13]
+Xcode_o_reg[16] SDFFRHQXL $PINS D=n386 SI=code_o[15] SE=test_se CK=ZCTSNET_2 RN=n4 Q=code_o[16]
+Xcode_o_reg[0] SDFFRHQXL $PINS D=n387 SI=bit_q[4] SE=test_se CK=ZCTSNET_0 RN=n4 Q=code_o[0]
+Xreverse_q_reg SDFFRHQXL $PINS D=n81 SI=set_o[1] SE=HFSNET_7 CK=ZCTSNET_3 RN=n7 Q=reverse_q
+Xdecision_q_reg SDFFRHQXL $PINS D=HOLD_ECO_NET_35 SI=code_o[16] SE=HFSNET_6 CK=clk_i RN=n7 Q=decision_q
+Xdone_o_reg SDFFRHQXL $PINS D=N512 SI=decision_q SE=HFSNET_6 CK=clk_i RN=n8 Q=done_o
+Xtarget_q_reg[0] SDFFRHQXL $PINS D=n389 SI=state_q[2] SE=HFSNET_7 CK=ZCTSNET_3 RN=n7 Q=target_q[0]
+Xtarget_q_reg[4] SDFFRHQXL $PINS D=n83 SI=target_q[3] SE=HFSNET_6 CK=clk_i RN=n8 Q=target_q[4]
+Xtarget_q_reg[2] SDFFRHQXL $PINS D=n391 SI=target_q[1] SE=HFSNET_7 CK=ZCTSNET_3 RN=n8 Q=target_q[2]
+Xtarget_q_reg[1] SDFFRHQXL $PINS D=n390 SI=target_q[0] SE=HFSNET_7 CK=ZCTSNET_3 RN=n8 Q=target_q[1]
+Xtarget_q_reg[3] SDFFRHQXL $PINS D=n82 SI=target_q[2] SE=HFSNET_6 CK=clk_i RN=n8 Q=target_q[3]
+Xon_q_reg[19] SDFFRHQXL $PINS D=n350 SI=test_si2 SE=HFSNET_4 CK=ZCTSNET_2 RN=n4 Q=set_o[0]
+Xon_q_reg[18] SDFFRHQXL $PINS D=n349 SI=set_o[2] SE=test_se CK=ZCTSNET_2 RN=n4 Q=set_o[1]
+Xon_q_reg[17] SDFFRHQXL $PINS D=n348 SI=set_o[3] SE=HFSNET_4 CK=ZCTSNET_2 RN=n4 Q=set_o[2]
+Xon_q_reg[16] SDFFRHQXL $PINS D=n347 SI=set_o[4] SE=HFSNET_4 CK=ZCTSNET_2 RN=n4 Q=set_o[3]
+Xon_q_reg[15] SDFFRHQXL $PINS D=n346 SI=set_o[5] SE=HFSNET_4 CK=ZCTSNET_2 RN=n4 Q=set_o[4]
+Xon_q_reg[14] SDFFRHQXL $PINS D=n345 SI=set_o[6] SE=HFSNET_4 CK=ZCTSNET_2 RN=n4 Q=set_o[5]
+Xon_q_reg[13] SDFFRHQXL $PINS D=n344 SI=set_o[7] SE=HFSNET_4 CK=ZCTSNET_2 RN=n4 Q=set_o[6]
+Xon_q_reg[12] SDFFRHQXL $PINS D=n343 SI=set_o[8] SE=HFSNET_4 CK=ZCTSNET_2 RN=n4 Q=set_o[7]
+Xon_q_reg[11] SDFFRHQXL $PINS D=n342 SI=set_o[9] SE=HFSNET_4 CK=ZCTSNET_2 RN=n3 Q=set_o[8]
+Xon_q_reg[10] SDFFRHQXL $PINS D=n341 SI=set_o[10] SE=HFSNET_4 CK=ZCTSNET_2 RN=n3 Q=set_o[9]
+Xon_q_reg[9] SDFFRHQXL $PINS D=n340 SI=set_o[11] SE=HFSNET_4 CK=ZCTSNET_2 RN=n3 Q=set_o[10]
+Xon_q_reg[8] SDFFRHQXL $PINS D=n339 SI=set_o[12] SE=HFSNET_4 CK=ZCTSNET_2 RN=n3 Q=set_o[11]
+Xon_q_reg[7] SDFFRHQXL $PINS D=n338 SI=set_o[13] SE=HFSNET_4 CK=ZCTSNET_2 RN=n3 Q=set_o[12]
+Xon_q_reg[6] SDFFRHQXL $PINS D=n337 SI=set_o[14] SE=HFSNET_4 CK=ZCTSNET_2 RN=n3 Q=set_o[13]
+Xon_q_reg[5] SDFFRHQXL $PINS D=n336 SI=set_o[15] SE=HFSNET_4 CK=ZCTSNET_2 RN=n3 Q=set_o[14]
+Xon_q_reg[4] SDFFRHQXL $PINS D=n335 SI=set_o[16] SE=HFSNET_4 CK=ZCTSNET_2 RN=n3 Q=set_o[15]
+Xon_q_reg[3] SDFFRHQXL $PINS D=n334 SI=set_o[17] SE=HFSNET_4 CK=ZCTSNET_2 RN=n3 Q=set_o[16]
+Xon_q_reg[2] SDFFRHQXL $PINS D=n333 SI=set_o[18] SE=HFSNET_4 CK=ZCTSNET_2 RN=n3 Q=set_o[17]
+Xon_q_reg[1] SDFFRHQXL $PINS D=n332 SI=set_o[19] SE=HFSNET_4 CK=ZCTSNET_2 RN=n3 Q=set_o[18]
+Xon_q_reg[0] SDFFRHQXL $PINS D=n331 SI=ropt_net_3 SE=HFSNET_4 CK=ZCTSNET_2 RN=n3 Q=set_o[19]
+Xnegative_q_reg[18] SDFFRHQXL $PINS D=n352 SI=negative_q[17] SE=HFSNET_7 CK=ZCTSNET_3 RN=n7 Q=negative_q[18]
+Xnegative_q_reg[17] SDFFRHQXL $PINS D=n353 SI=negative_q[16] SE=HFSNET_7 CK=ZCTSNET_3 RN=n7 Q=negative_q[17]
+Xnegative_q_reg[5] SDFFRHQXL $PINS D=n365 SI=negative_q[4] SE=HFSNET_4 CK=ZCTSNET_2 RN=n6 Q=negative_q[5]
+Xnegative_q_reg[19] SDFFRHQXL $PINS D=n351 SI=negative_q[18] SE=HFSNET_7 CK=ZCTSNET_3 RN=n7 Q=negative_q[19]
+Xnegative_q_reg[16] SDFFRHQXL $PINS D=n354 SI=negative_q[15] SE=HFSNET_7 CK=ZCTSNET_3 RN=n7 Q=negative_q[16]
+Xnegative_q_reg[15] SDFFRHQXL $PINS D=n355 SI=negative_q[14] SE=HFSNET_7 CK=ZCTSNET_3 RN=n7 Q=negative_q[15]
+Xnegative_q_reg[14] SDFFRHQXL $PINS D=n356 SI=negative_q[13] SE=HFSNET_7 CK=ZCTSNET_3 RN=n7 Q=negative_q[14]
+Xnegative_q_reg[13] SDFFRHQXL $PINS D=n357 SI=negative_q[12] SE=HFSNET_7 CK=ZCTSNET_3 RN=n7 Q=negative_q[13]
+Xnegative_q_reg[12] SDFFRHQXL $PINS D=n358 SI=negative_q[11] SE=HFSNET_7 CK=ZCTSNET_3 RN=n7 Q=negative_q[12]
+Xnegative_q_reg[11] SDFFRHQXL $PINS D=n359 SI=negative_q[10] SE=HFSNET_7 CK=ZCTSNET_3 RN=n7 Q=negative_q[11]
+Xnegative_q_reg[10] SDFFRHQXL $PINS D=n360 SI=negative_q[9] SE=HFSNET_7 CK=ZCTSNET_3 RN=n6 Q=negative_q[10]
+Xnegative_q_reg[9] SDFFRHQXL $PINS D=n361 SI=negative_q[8] SE=HFSNET_7 CK=ZCTSNET_3 RN=n6 Q=negative_q[9]
+Xnegative_q_reg[8] SDFFRHQXL $PINS D=n362 SI=negative_q[7] SE=HFSNET_4 CK=ZCTSNET_2 RN=n6 Q=negative_q[8]
+Xnegative_q_reg[7] SDFFRHQXL $PINS D=n363 SI=negative_q[6] SE=HFSNET_4 CK=ZCTSNET_2 RN=n6 Q=negative_q[7]
+Xnegative_q_reg[6] SDFFRHQXL $PINS D=n364 SI=negative_q[5] SE=HFSNET_4 CK=ZCTSNET_2 RN=n6 Q=negative_q[6]
+Xnegative_q_reg[4] SDFFRHQXL $PINS D=n366 SI=negative_q[3] SE=HFSNET_4 CK=ZCTSNET_2 RN=n6 Q=negative_q[4]
+Xnegative_q_reg[3] SDFFRHQXL $PINS D=n367 SI=negative_q[2] SE=HFSNET_4 CK=ZCTSNET_2 RN=n6 Q=negative_q[3]
+Xnegative_q_reg[2] SDFFRHQXL $PINS D=n368 SI=negative_q[1] SE=HFSNET_4 CK=ZCTSNET_2 RN=n6 Q=negative_q[2]
+Xnegative_q_reg[1] SDFFRHQXL $PINS D=n369 SI=negative_q[0] SE=HFSNET_4 CK=ZCTSNET_2 RN=n6 Q=negative_q[1]
+Xnegative_q_reg[0] SDFFRHQXL $PINS D=n370 SI=done_o SE=HFSNET_7 CK=ZCTSNET_3 RN=n6 Q=negative_q[0]
+Xbit_q_reg[2] SDFFRHQXL $PINS D=n394 SI=bit_q[1] SE=HFSNET_5 CK=clk_i RN=n9 Q=bit_q[2]
+Xbit_q_reg[3] SDFFRHQXL $PINS D=n393 SI=bit_q[2] SE=HFSNET_5 CK=clk_i RN=n9 Q=bit_q[3]
+Xbit_q_reg[4] SDFFRHQXL $PINS D=n41 SI=bit_q[3] SE=HFSNET_5 CK=clk_i RN=n9 Q=bit_q[4]
 Xbit_q_reg[0] SDFFRHQXL $PINS D=n396 SI=test_si1 SE=HFSNET_5 CK=clk_i RN=n9 Q=bit_q[0]
-Xbit_q_reg[1] SDFFRHQXL $PINS D=n395 SI=bit_q[0] SE=HFSNET_3 CK=clk_i RN=n9 Q=bit_q[1]
-Xwait_q_reg[6] SDFFRHQXL $PINS D=n404 SI=wait_q[5] SE=HFSNET_8 CK=ZCTSNET_1 RN=n8 Q=wait_q[6]
-Xwait_q_reg[5] SDFFRHQXL $PINS D=n403 SI=wait_q[4] SE=HFSNET_8 CK=ZCTSNET_1 RN=n8 Q=wait_q[5]
-Xwait_q_reg[9] SDFFRHQXL $PINS D=n408 SI=wait_q[8] SE=HFSNET_8 CK=ZCTSNET_1 RN=n9 Q=test_so1
-Xwait_q_reg[2] SDFFRHQXL $PINS D=n400 SI=wait_q[1] SE=HFSNET_6 CK=ZCTSNET_1 RN=n9 Q=wait_q[2]
-Xwait_q_reg[8] SDFFRHQXL $PINS D=n406 SI=wait_q[7] SE=HFSNET_8 CK=ZCTSNET_1 RN=n8 Q=wait_q[8]
-Xwait_q_reg[7] SDFFRHQXL $PINS D=n405 SI=wait_q[6] SE=HFSNET_8 CK=ZCTSNET_1 RN=n8 Q=wait_q[7]
-Xwait_q_reg[0] SDFFRHQXL $PINS D=n407 SI=timeout_o SE=HFSNET_6 CK=ZCTSNET_1 RN=n9 Q=wait_q[0]
-Xwait_q_reg[1] SDFFRHQXL $PINS D=n399 SI=wait_q[0] SE=HFSNET_6 CK=ZCTSNET_1 RN=n9 Q=wait_q[1]
-Xwait_q_reg[4] SDFFRHQXL $PINS D=n402 SI=wait_q[3] SE=HFSNET_8 CK=ZCTSNET_1 RN=n8 Q=wait_q[4]
-Xwait_q_reg[3] SDFFRHQXL $PINS D=n401 SI=wait_q[2] SE=HFSNET_8 CK=ZCTSNET_1 RN=n8 Q=wait_q[3]
-Xstate_q_reg[1] SDFFRHQXL $PINS D=n397 SI=state_q[0] SE=HFSNET_8 CK=ZCTSNET_1 RN=n9 Q=state_q[1]
-Xstate_q_reg[0] SDFFRHQXL $PINS D=n409 SI=reverse_q SE=HFSNET_8 CK=ZCTSNET_1 RN=n9 Q=state_q[0]
-Xstate_q_reg[2] SDFFRHQXL $PINS D=n398 SI=state_q[1] SE=HFSNET_8 CK=ZCTSNET_1 RN=n9 Q=state_q[2]
-XZCTSBUF_8497_292 BUFX16 $PINS A=ZCTSNET_2 Y=ZCTSNET_1
-*.CALIBRE v2lvs warning: in source_pg.v line 1852, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit BUFX16.
-*.CALIBRE v2lvs warning: in source_pg.v line 1852, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit BUFX16.
-XHFSINV_422_1070 INVXL $PINS A=HFSNET_7 Y=HFSNET_4
-*.CALIBRE v2lvs warning: in source_pg.v line 1854, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit INVXL.
-*.CALIBRE v2lvs warning: in source_pg.v line 1854, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit INVXL.
-XHFSINV_1202_1074 INVX1 $PINS A=HFSNET_7 Y=HFSNET_8
-Xropt_mt_inst_1243 BUFX1 $PINS A=set_o[1] Y=ropt_net_2
-*.CALIBRE v2lvs warning: in source_pg.v line 1858, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit BUFX1.
-*.CALIBRE v2lvs warning: in source_pg.v line 1858, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit BUFX1.
+Xbit_q_reg[1] SDFFRHQXL $PINS D=n395 SI=bit_q[0] SE=HFSNET_5 CK=clk_i RN=n9 Q=bit_q[1]
+Xwait_q_reg[6] SDFFRHQXL $PINS D=n404 SI=wait_q[5] SE=HFSNET_7 CK=ZCTSNET_3 RN=n8 Q=wait_q[6]
+Xwait_q_reg[5] SDFFRHQXL $PINS D=n403 SI=wait_q[4] SE=HFSNET_7 CK=ZCTSNET_3 RN=n8 Q=wait_q[5]
+Xwait_q_reg[9] SDFFRHQXL $PINS D=n408 SI=wait_q[8] SE=HFSNET_7 CK=ZCTSNET_3 RN=n9 Q=test_so1
+Xwait_q_reg[2] SDFFRHQXL $PINS D=n400 SI=wait_q[1] SE=HFSNET_6 CK=ZCTSNET_3 RN=n9 Q=wait_q[2]
+Xwait_q_reg[8] SDFFRHQXL $PINS D=n406 SI=wait_q[7] SE=HFSNET_7 CK=ZCTSNET_3 RN=n8 Q=wait_q[8]
+Xwait_q_reg[7] SDFFRHQXL $PINS D=n405 SI=wait_q[6] SE=HFSNET_7 CK=ZCTSNET_3 RN=n8 Q=wait_q[7]
+Xwait_q_reg[0] SDFFRHQXL $PINS D=n407 SI=timeout_o SE=HFSNET_6 CK=ZCTSNET_3 RN=n9 Q=wait_q[0]
+Xwait_q_reg[1] SDFFRHQXL $PINS D=n399 SI=wait_q[0] SE=HFSNET_6 CK=ZCTSNET_3 RN=n9 Q=wait_q[1]
+Xwait_q_reg[4] SDFFRHQXL $PINS D=n402 SI=wait_q[3] SE=HFSNET_6 CK=ZCTSNET_3 RN=n8 Q=wait_q[4]
+Xwait_q_reg[3] SDFFRHQXL $PINS D=n401 SI=wait_q[2] SE=HFSNET_6 CK=ZCTSNET_3 RN=n8 Q=wait_q[3]
+Xstate_q_reg[1] SDFFRHQXL $PINS D=n397 SI=state_q[0] SE=HFSNET_6 CK=ZCTSNET_3 RN=n9 Q=state_q[1]
+Xstate_q_reg[0] SDFFRHQXL $PINS D=n409 SI=reverse_q SE=HFSNET_7 CK=ZCTSNET_3 RN=n9 Q=state_q[0]
+Xstate_q_reg[2] SDFFRHQXL $PINS D=n398 SI=state_q[1] SE=HFSNET_6 CK=ZCTSNET_3 RN=n9 Q=state_q[2]
+XHOLD_ECO_35 DLY3X1 $PINS A=n388 Y=HOLD_ECO_NET_35
+*.CALIBRE v2lvs warning: in source_pg.v line 1849, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit DLY3X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 1849, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit DLY3X1.
+XHFSINV_1257_1071 INVX1 $PINS A=HFSNET_8 Y=HFSNET_7
+Xropt_mt_inst_1242 BUFX1 $PINS A=negative_q[19] Y=ropt_net_3
+*.CALIBRE v2lvs warning: in source_pg.v line 1853, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit BUFX1.
+*.CALIBRE v2lvs warning: in source_pg.v line 1853, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit BUFX1.
 .ENDS
 
 .SUBCKT adc_digital_top clk_dig_i rst_ni clk_in_i cmd_toggle_i cmd_pins_i[7] cmd_pins_i[6] cmd_pins_i[5] cmd_pins_i[4] cmd_pins_i[3] cmd_pins_i[2] cmd_pins_i[1] cmd_pins_i[0] adc_dout_o[15] adc_dout_o[14] adc_dout_o[13] adc_dout_o[12] adc_dout_o[11] adc_dout_o[10] adc_dout_o[9] adc_dout_o[8] adc_dout_o[7] adc_dout_o[6] adc_dout_o[5] adc_dout_o[4] adc_dout_o[3] adc_dout_o[2] adc_dout_o[1] adc_dout_o[0] data_valid_o data_first_o frame_overrun_o srm_reset_i sar_set19_i sar_bitp_i[19] sar_bitp_i[18] sar_bitp_i[17] sar_bitp_i[16] sar_bitp_i[15] sar_bitp_i[14] sar_bitp_i[13] sar_bitp_i[12] sar_bitp_i[11] sar_bitp_i[10] sar_bitp_i[9] sar_bitp_i[8] sar_bitp_i[7] sar_bitp_i[6] sar_bitp_i[5] sar_bitp_i[4] sar_bitp_i[3] sar_bitp_i[2] sar_bitp_i[1] sar_bitp_i[0] cmp_done_i cmp_p_i trial_done_i trial_fail_i cali_en_o cal_req_trial_o cal_cmp_clk_o cal_clamp_o cal_az_o cal_bitp_o[19] cal_bitp_o[18] cal_bitp_o[17] cal_bitp_o[16] cal_bitp_o[15] cal_bitp_o[14] cal_bitp_o[13] cal_bitp_o[12] cal_bitp_o[11] cal_bitp_o[10] cal_bitp_o[9] cal_bitp_o[8] cal_bitp_o[7] cal_bitp_o[6] cal_bitp_o[5] cal_bitp_o[4] cal_bitp_o[3] cal_bitp_o[2] cal_bitp_o[1] cal_bitp_o[0] cal_bitn_o[19] cal_bitn_o[18] cal_bitn_o[17] cal_bitn_o[16] cal_bitn_o[15] cal_bitn_o[14] cal_bitn_o[13] cal_bitn_o[12] cal_bitn_o[11] cal_bitn_o[10] cal_bitn_o[9] cal_bitn_o[8] cal_bitn_o[7] cal_bitn_o[6] cal_bitn_o[5] cal_bitn_o[4] cal_bitn_o[3] cal_bitn_o[2] cal_bitn_o[1] cal_bitn_o[0] cal_set_o[19] cal_set_o[18] cal_set_o[17] cal_set_o[16] cal_set_o[15] cal_set_o[14] cal_set_o[13] cal_set_o[12] cal_set_o[11] cal_set_o[10] cal_set_o[9] cal_set_o[8] cal_set_o[7] cal_set_o[6] cal_set_o[5] cal_set_o[4] cal_set_o[3] cal_set_o[2] cal_set_o[1] cal_set_o[0] ala_owner_o ala_cmp_clk_o ala_step_down_o[9] ala_step_down_o[8] ala_step_down_o[7] ala_step_down_o[6] ala_step_down_o[5] ala_step_down_o[4] ala_step_down_o[3] ala_step_down_o[2] ala_step_down_o[1] ala_step_down_o[0] ala_step_up_o[9] ala_step_up_o[8] ala_step_up_o[7] ala_step_up_o[6] ala_step_up_o[5] ala_step_up_o[4] ala_step_up_o[3] ala_step_up_o[2] ala_step_up_o[1] ala_step_up_o[0] test_clk_i test_mode_i scan_in scan_en scan_out VDD VSS
 *.CONNECT scan_out cal_set_o[0]
-Xu_cali cali_logic_0009_0004_test_1 $PINS clk_i=ZCTSNET_1 rst_ni=HFSNET_15 start_i=meas_start_q target_i[4]=reply_cmd_q[4] target_i[3]=reply_cmd_q[3] target_i[2]=reply_cmd_q[2] target_i[1]=reply_cmd_q[1] target_i[0]=reply_cmd_q[0] reverse_i=reply_cmd_q[5] cmp_done_i=ZBUF_508_0 cmp_p_i=cmp_p_i cmp_clk_o=cal_cmp_clk_o clamp_o=cal_clamp_o az_o=cal_az_o bitp_o[19]=cal_bitp_o[19] bitp_o[18]=cal_bitp_o[18] bitp_o[17]=cal_bitp_o[17] bitp_o[16]=cal_bitp_o[16] bitp_o[15]=cal_bitp_o[15] bitp_o[14]=cal_bitp_o[14] bitp_o[13]=cal_bitp_o[13] bitp_o[12]=cal_bitp_o[12] bitp_o[11]=cal_bitp_o[11] bitp_o[10]=cal_bitp_o[10] bitp_o[9]=cal_bitp_o[9] bitp_o[8]=cal_bitp_o[8] bitp_o[7]=cal_bitp_o[7] bitp_o[6]=cal_bitp_o[6] bitp_o[5]=cal_bitp_o[5] bitp_o[4]=cal_bitp_o[4] bitp_o[3]=cal_bitp_o[3] bitp_o[2]=cal_bitp_o[2] bitp_o[1]=cal_bitp_o[1] bitp_o[0]=cal_bitp_o[0] bitn_o[19]=cal_bitn_o[19] bitn_o[18]=cal_bitn_o[18] bitn_o[17]=cal_bitn_o[17] bitn_o[16]=cal_bitn_o[16] bitn_o[15]=cal_bitn_o[15] bitn_o[14]=cal_bitn_o[14] bitn_o[13]=cal_bitn_o[13] bitn_o[12]=cal_bitn_o[12] bitn_o[11]=cal_bitn_o[11] bitn_o[10]=cal_bitn_o[10] bitn_o[9]=cal_bitn_o[9] bitn_o[8]=cal_bitn_o[8] bitn_o[7]=cal_bitn_o[7] bitn_o[6]=cal_bitn_o[6] bitn_o[5]=cal_bitn_o[5] bitn_o[4]=cal_bitn_o[4] bitn_o[3]=cal_bitn_o[3] bitn_o[2]=cal_bitn_o[2] bitn_o[1]=cal_bitn_o[1] bitn_o[0]=cal_bitn_o[0] set_o[19]=cal_set_o[19] set_o[18]=cal_set_o[18] set_o[17]=cal_set_o[17] set_o[16]=cal_set_o[16] set_o[15]=cal_set_o[15] set_o[14]=cal_set_o[14] set_o[13]=cal_set_o[13] set_o[12]=cal_set_o[12] set_o[11]=cal_set_o[11] set_o[10]=cal_set_o[10] set_o[9]=cal_set_o[9] set_o[8]=cal_set_o[8] set_o[7]=cal_set_o[7] set_o[6]=cal_set_o[6] set_o[5]=cal_set_o[5] set_o[4]=cal_set_o[4] set_o[3]=cal_set_o[3] set_o[2]=cal_set_o[2] set_o[1]=cal_set_o[1] set_o[0]=cal_set_o[0] done_o=meas_done timeout_o=meas_timeout code_o[16]=meas_code[16] code_o[15]=meas_code[15] code_o[14]=meas_code[14] code_o[13]=meas_code[13] code_o[12]=meas_code[12] code_o[11]=meas_code[11] code_o[10]=meas_code[10] code_o[9]=meas_code[9] code_o[8]=meas_code[8] code_o[7]=meas_code[7] code_o[6]=meas_code[6] code_o[5]=meas_code[5] code_o[4]=meas_code[4] code_o[3]=meas_code[3] code_o[2]=meas_code[2] code_o[1]=meas_code[1] code_o[0]=meas_code[0] test_si2=n613 test_si1=adc_dout_o[15] test_so1=n614 test_se=HFSNET_20 VDD=VDD VSS=VSS ZCTSNET_0=ZCTSNET_5 ZCTSNET_2=ZCTSNET_7 HFSNET_3=HFSNET_21 HFSNET_5=HFSNET_22 HFSNET_6=HFSNET_23 HFSNET_7=HFSNET_26
-Xwith_ala.u_ala ala_logic_0001_test_1 $PINS clk_i=ZCTSNET_1 rst_ni=HFSNET_15 start_i=ala_start slot_sync_i=slot_sync slot_live_i=_0_net_ cmp_done_i=ZBUF_508_0 cmp_p_i=cmp_p_i owner_o=cts2 cmp_clk_o=ala_cmp_clk_o step_down_o[9]=ala_step_down_o[9] step_down_o[8]=ala_step_down_o[8] step_down_o[7]=ala_step_down_o[7] step_down_o[6]=ala_step_down_o[6] step_down_o[5]=ala_step_down_o[5] step_down_o[4]=ala_step_down_o[4] step_down_o[3]=ala_step_down_o[3] step_down_o[2]=ala_step_down_o[2] step_down_o[1]=ala_step_down_o[1] step_down_o[0]=ala_step_down_o[0] step_up_o[9]=ala_step_up_o[9] step_up_o[8]=ala_step_up_o[8] step_up_o[7]=ala_step_up_o[7] step_up_o[6]=ala_step_up_o[6] step_up_o[5]=ala_step_up_o[5] step_up_o[4]=ala_step_up_o[4] step_up_o[3]=ala_step_up_o[3] step_up_o[2]=ala_step_up_o[2] step_up_o[1]=ala_step_up_o[1] step_up_o[0]=ala_step_up_o[0] done_o=ala_done fault_o=ala_fault search_sum_o[4]=ala_search[4] search_sum_o[3]=ala_search[3] search_sum_o[2]=ala_search[2] search_sum_o[1]=ala_search[1] search_sum_o[0]=ala_search[0] avg_sum_o[4]=ala_sum[4] avg_sum_o[3]=ala_sum[3] avg_sum_o[2]=ala_sum[2] avg_sum_o[1]=ala_sum[1] avg_sum_o[0]=ala_sum[0] avg_count_o[3]=ala_count[3] avg_count_o[2]=ala_count[2] avg_count_o[1]=ala_count[1] avg_count_o[0]=ala_count[0] test_si=n614 test_so=n613 test_se=HFSNET_18 VDD=VDD VSS=VSS ZCTSNET_0=ZCTSNET_4 ZCTSNET_1=ZCTSNET_5 ZCTSNET_2=ZCTSNET_6 HFSNET_5=HFSNET_19 HFSNET_6=HFSNET_20 HFSNET_7=HFSNET_21 HFSNET_8=scan_en
+Xu_cali cali_logic_0009_0004_test_1 $PINS clk_i=ZCTSNET_2 rst_ni=HFSNET_14 start_i=meas_start_q target_i[4]=reply_cmd_q[4] target_i[3]=reply_cmd_q[3] target_i[2]=reply_cmd_q[2] target_i[1]=reply_cmd_q[1] target_i[0]=reply_cmd_q[0] reverse_i=reply_cmd_q[5] cmp_done_i=ZBUF_429_0 cmp_p_i=cmp_p_i cmp_clk_o=cal_cmp_clk_o clamp_o=cal_clamp_o az_o=cal_az_o bitp_o[19]=cal_bitp_o[19] bitp_o[18]=cal_bitp_o[18] bitp_o[17]=cal_bitp_o[17] bitp_o[16]=cal_bitp_o[16] bitp_o[15]=cal_bitp_o[15] bitp_o[14]=cal_bitp_o[14] bitp_o[13]=cal_bitp_o[13] bitp_o[12]=cal_bitp_o[12] bitp_o[11]=cal_bitp_o[11] bitp_o[10]=cal_bitp_o[10] bitp_o[9]=cal_bitp_o[9] bitp_o[8]=cal_bitp_o[8] bitp_o[7]=cal_bitp_o[7] bitp_o[6]=cal_bitp_o[6] bitp_o[5]=cal_bitp_o[5] bitp_o[4]=cal_bitp_o[4] bitp_o[3]=cal_bitp_o[3] bitp_o[2]=cal_bitp_o[2] bitp_o[1]=cal_bitp_o[1] bitp_o[0]=cal_bitp_o[0] bitn_o[19]=cal_bitn_o[19] bitn_o[18]=cal_bitn_o[18] bitn_o[17]=cal_bitn_o[17] bitn_o[16]=cal_bitn_o[16] bitn_o[15]=cal_bitn_o[15] bitn_o[14]=cal_bitn_o[14] bitn_o[13]=cal_bitn_o[13] bitn_o[12]=cal_bitn_o[12] bitn_o[11]=cal_bitn_o[11] bitn_o[10]=cal_bitn_o[10] bitn_o[9]=cal_bitn_o[9] bitn_o[8]=cal_bitn_o[8] bitn_o[7]=cal_bitn_o[7] bitn_o[6]=cal_bitn_o[6] bitn_o[5]=cal_bitn_o[5] bitn_o[4]=cal_bitn_o[4] bitn_o[3]=cal_bitn_o[3] bitn_o[2]=cal_bitn_o[2] bitn_o[1]=cal_bitn_o[1] bitn_o[0]=cal_bitn_o[0] set_o[19]=cal_set_o[19] set_o[18]=cal_set_o[18] set_o[17]=cal_set_o[17] set_o[16]=cal_set_o[16] set_o[15]=cal_set_o[15] set_o[14]=cal_set_o[14] set_o[13]=cal_set_o[13] set_o[12]=cal_set_o[12] set_o[11]=cal_set_o[11] set_o[10]=cal_set_o[10] set_o[9]=cal_set_o[9] set_o[8]=cal_set_o[8] set_o[7]=cal_set_o[7] set_o[6]=cal_set_o[6] set_o[5]=cal_set_o[5] set_o[4]=cal_set_o[4] set_o[3]=cal_set_o[3] set_o[2]=cal_set_o[2] set_o[1]=cal_set_o[1] set_o[0]=cal_set_o[0] done_o=meas_done timeout_o=meas_timeout code_o[16]=meas_code[16] code_o[15]=meas_code[15] code_o[14]=meas_code[14] code_o[13]=meas_code[13] code_o[12]=meas_code[12] code_o[11]=meas_code[11] code_o[10]=meas_code[10] code_o[9]=meas_code[9] code_o[8]=meas_code[8] code_o[7]=meas_code[7] code_o[6]=meas_code[6] code_o[5]=meas_code[5] code_o[4]=meas_code[4] code_o[3]=meas_code[3] code_o[2]=meas_code[2] code_o[1]=meas_code[1] code_o[0]=meas_code[0] test_si2=n613 test_si1=adc_dout_o[15] test_so1=n614 test_se=HFSNET_17 VDD=VDD VSS=VSS ZCTSNET_0=ZCTSNET_4 ZCTSNET_2=ZCTSNET_5 ZCTSNET_3=ZCTSNET_6 HFSNET_4=HFSNET_18 HFSNET_5=HFSNET_22 HFSNET_6=HFSNET_23 HFSNET_8=HFSNET_25
+Xwith_ala.u_ala ala_logic_0001_test_1 $PINS clk_i=ZCTSNET_3 rst_ni=HFSNET_14 start_i=ala_start slot_sync_i=slot_sync slot_live_i=_0_net_ cmp_done_i=ZBUF_429_0 cmp_p_i=cmp_p_i owner_o=cts2 cmp_clk_o=ala_cmp_clk_o step_down_o[9]=ala_step_down_o[9] step_down_o[8]=ala_step_down_o[8] step_down_o[7]=ala_step_down_o[7] step_down_o[6]=ala_step_down_o[6] step_down_o[5]=ala_step_down_o[5] step_down_o[4]=ala_step_down_o[4] step_down_o[3]=ala_step_down_o[3] step_down_o[2]=ala_step_down_o[2] step_down_o[1]=ala_step_down_o[1] step_down_o[0]=ala_step_down_o[0] step_up_o[9]=ala_step_up_o[9] step_up_o[8]=ala_step_up_o[8] step_up_o[7]=ala_step_up_o[7] step_up_o[6]=ala_step_up_o[6] step_up_o[5]=ala_step_up_o[5] step_up_o[4]=ala_step_up_o[4] step_up_o[3]=ala_step_up_o[3] step_up_o[2]=ala_step_up_o[2] step_up_o[1]=ala_step_up_o[1] step_up_o[0]=ala_step_up_o[0] done_o=ala_done fault_o=ala_fault search_sum_o[4]=ala_search[4] search_sum_o[3]=ala_search[3] search_sum_o[2]=ala_search[2] search_sum_o[1]=ala_search[1] search_sum_o[0]=ala_search[0] avg_sum_o[4]=ala_sum[4] avg_sum_o[3]=ala_sum[3] avg_sum_o[2]=ala_sum[2] avg_sum_o[1]=ala_sum[1] avg_sum_o[0]=ala_sum[0] avg_count_o[3]=ala_count[3] avg_count_o[2]=ala_count[2] avg_count_o[1]=ala_count[1] avg_count_o[0]=ala_count[0] test_si=n614 test_so=n613 test_se=HFSNET_17 VDD=VDD VSS=VSS ZCTSNET_0=ZCTSNET_4 ZCTSNET_1=ZCTSNET_5 HFSNET_3=HFSNET_18 HFSNET_4=HFSNET_19 HFSNET_5=scan_en
 Xsub_171 adc_digital_top_DW01_dec_0_DW01_dec_3 $PINS A[11]=mode_wait_q[11] A[10]=mode_wait_q[10] A[9]=mode_wait_q[9] A[8]=mode_wait_q[8] A[7]=mode_wait_q[7] A[6]=mode_wait_q[6] A[5]=mode_wait_q[5] A[4]=mode_wait_q[4] A[3]=mode_wait_q[3] A[2]=mode_wait_q[2] A[1]=mode_wait_q[1] A[0]=mode_wait_q[0] SUM[11]=N51 SUM[10]=N50 SUM[9]=N49 SUM[8]=N48 SUM[7]=N47 SUM[6]=N46 SUM[5]=N45 SUM[4]=N44 SUM[3]=N43 SUM[2]=N42 SUM[1]=N41 SUM[0]=N40 VDD=VDD VSS=VSS
-XU345 NAND3BX4 $PINS AN=cts4 B=n225 C=HFSNET_14 Y=n141
-*.CALIBRE v2lvs warning: in source_pg.v line 1954, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NAND3BX4.
-*.CALIBRE v2lvs warning: in source_pg.v line 1954, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NAND3BX4.
-XU343 AND4X2 $PINS A=cts3 B=ZCTSNET_12 C=sar_seen_q D=run_q Y=_0_net_
-*.CALIBRE v2lvs warning: in source_pg.v line 1956, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AND4X2.
-*.CALIBRE v2lvs warning: in source_pg.v line 1956, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AND4X2.
+XU345 NAND3BX4 $PINS AN=cts4 B=n225 C=HFSNET_13 Y=n141
+*.CALIBRE v2lvs warning: in source_pg.v line 1949, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NAND3BX4.
+*.CALIBRE v2lvs warning: in source_pg.v line 1949, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NAND3BX4.
+XU343 AND4X2 $PINS A=cts3 B=ZCTSNET_11 C=sar_seen_q D=run_q Y=_0_net_
+*.CALIBRE v2lvs warning: in source_pg.v line 1951, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AND4X2.
+*.CALIBRE v2lvs warning: in source_pg.v line 1951, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AND4X2.
 XU359 NAND3X1 $PINS A=run_q B=n408 C=n544 Y=n359
 XU360 NOR3XL $PINS A=sar_seen_q B=cts0 C=n367 Y=n361
-*.CALIBRE v2lvs warning: in source_pg.v line 1960, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NOR3XL.
-*.CALIBRE v2lvs warning: in source_pg.v line 1960, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NOR3XL.
+*.CALIBRE v2lvs warning: in source_pg.v line 1955, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NOR3XL.
+*.CALIBRE v2lvs warning: in source_pg.v line 1955, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NOR3XL.
 XU361 INVX1 $PINS A=n363 Y=n362
 XU362 INVX1 $PINS A=n373 Y=n363
 XU363 CLKINVX2 $PINS A=n438 Y=data_valid_o
-*.CALIBRE v2lvs warning: in source_pg.v line 1964, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit CLKINVX2.
-*.CALIBRE v2lvs warning: in source_pg.v line 1964, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit CLKINVX2.
+*.CALIBRE v2lvs warning: in source_pg.v line 1959, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit CLKINVX2.
+*.CALIBRE v2lvs warning: in source_pg.v line 1959, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit CLKINVX2.
 XU364 INVX1 $PINS A=n416 Y=n395
 XU365 INVX1 $PINS A=n365 Y=n364
 XU366 NOR2BX1 $PINS AN=n543 B=data_valid_o Y=n401
 XU367 NOR2X1 $PINS A=n464 B=n395 Y=n471
 XU368 INVX1 $PINS A=n374 Y=n365
 XU369 AND4X1 $PINS A=n401 B=n418 C=reply_cmd_q[6] D=n432 Y=n473
-*.CALIBRE v2lvs warning: in source_pg.v line 1973, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AND4X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 1973, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AND4X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 1968, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AND4X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 1968, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AND4X1.
 XU370 NAND4X1 $PINS A=n529_CDR1 B=n530_CDR1 C=n531_CDR1 D=n532_CDR1 Y=n458
 XU371 NOR2X1 $PINS A=n367 B=n368 Y=slot_sync
 XU372 XOR2XL $PINS A=packet_epoch_q B=cdc_sync_q[4] Y=n368
 XU373 NOR2BX4 $PINS AN=sar_set19_i B=cmp_done_i Y=n633
-*.CALIBRE v2lvs warning: in source_pg.v line 1981, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NOR2BX4.
-*.CALIBRE v2lvs warning: in source_pg.v line 1981, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NOR2BX4.
+*.CALIBRE v2lvs warning: in source_pg.v line 1976, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NOR2BX4.
+*.CALIBRE v2lvs warning: in source_pg.v line 1976, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NOR2BX4.
 XU374 INVX1 $PINS A=n369 Y=n549
 XU375 AOI31X1 $PINS A0=ala_pending_q A1=n370 A2=n371 B0=ala_start Y=n369
 XU376 INVX1 $PINS A=ala_done Y=n370
@@ -1067,35 +1068,35 @@ XU403 INVX1 $PINS A=n387 Y=n563
 XU404 AOI22X1 $PINS A0=n373 A1=tx_words_q[7] B0=ala_sum[3] B1=n374 Y=n387
 XU405 AOI21X1 $PINS A0=n388 A1=n389 B0=n390 Y=n564
 XU406 MXI2X1 $PINS A=cmd_state_q[2] B=n391 S0=n392 Y=n390
-*.CALIBRE v2lvs warning: in source_pg.v line 2031, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit MXI2X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 2031, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit MXI2X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 2026, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit MXI2X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 2026, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit MXI2X1.
 XU407 NAND2X1 $PINS A=cmd_state_q[2] B=n393 Y=n391
 XU408 INVX1 $PINS A=n394 Y=n389
-XZCTSINV_130_304 INVX4 $PINS A=n141 Y=ZCTSNET_12
-*.CALIBRE v2lvs warning: in source_pg.v line 2036, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit INVX4.
-*.CALIBRE v2lvs warning: in source_pg.v line 2036, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit INVX4.
-XU410 MX2X1 $PINS A=raw_bits_q[0] B=sar_bitp_i[0] S0=ZBUF_607_0 Y=n566
-*.CALIBRE v2lvs warning: in source_pg.v line 2038, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit MX2X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 2038, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit MX2X1.
-XU411 MX2X1 $PINS A=raw_bits_q[1] B=sar_bitp_i[1] S0=ZBUF_607_0 Y=n567
-XU412 MX2X1 $PINS A=raw_bits_q[2] B=sar_bitp_i[2] S0=ZBUF_607_0 Y=n568
-XU413 MX2X1 $PINS A=raw_bits_q[3] B=sar_bitp_i[3] S0=ZBUF_607_0 Y=n569
-XU414 MX2X1 $PINS A=raw_bits_q[4] B=sar_bitp_i[4] S0=ZBUF_607_0 Y=n570
-XU415 MX2X1 $PINS A=raw_bits_q[5] B=sar_bitp_i[5] S0=ZBUF_607_0 Y=n571
-XU416 MX2X1 $PINS A=raw_bits_q[6] B=sar_bitp_i[6] S0=ZBUF_607_0 Y=n572
-XU417 MX2X1 $PINS A=raw_bits_q[7] B=sar_bitp_i[7] S0=ZBUF_607_0 Y=n573
-XU418 MX2X1 $PINS A=raw_bits_q[8] B=sar_bitp_i[8] S0=ZBUF_607_0 Y=n574
-XU419 MX2X1 $PINS A=raw_bits_q[9] B=sar_bitp_i[9] S0=ZBUF_607_0 Y=n575
-XU420 MX2X1 $PINS A=raw_bits_q[10] B=sar_bitp_i[10] S0=ZBUF_607_0 Y=n576
-XU421 MX2X1 $PINS A=raw_bits_q[11] B=sar_bitp_i[11] S0=ZBUF_607_0 Y=n577
-XU422 MX2X1 $PINS A=raw_bits_q[12] B=sar_bitp_i[12] S0=ZBUF_607_0 Y=n578
-XU423 MX2X1 $PINS A=raw_bits_q[13] B=sar_bitp_i[13] S0=ZBUF_607_0 Y=n579
-XU424 MX2X1 $PINS A=raw_bits_q[14] B=sar_bitp_i[14] S0=ZBUF_607_0 Y=n580
-XU425 MX2X1 $PINS A=raw_bits_q[15] B=sar_bitp_i[15] S0=ZBUF_607_0 Y=n581
-XU426 MX2X1 $PINS A=raw_bits_q[16] B=sar_bitp_i[16] S0=ZBUF_607_0 Y=n582
-XU427 MX2X1 $PINS A=raw_bits_q[17] B=sar_bitp_i[17] S0=ZBUF_607_0 Y=n583
-XU428 MX2X1 $PINS A=raw_bits_q[18] B=sar_bitp_i[18] S0=ZBUF_607_0 Y=n584
-XU429 MX2X1 $PINS A=raw_bits_q[19] B=sar_bitp_i[19] S0=ZBUF_607_0 Y=n585
+XZCTSINV_74_303 CLKINVX4 $PINS A=n141 Y=ZCTSNET_11
+*.CALIBRE v2lvs warning: in source_pg.v line 2031, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit CLKINVX4.
+*.CALIBRE v2lvs warning: in source_pg.v line 2031, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit CLKINVX4.
+XU410 MX2X1 $PINS A=raw_bits_q[0] B=sar_bitp_i[0] S0=ZBUF_674_0 Y=n566
+*.CALIBRE v2lvs warning: in source_pg.v line 2033, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit MX2X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 2033, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit MX2X1.
+XU411 MX2X1 $PINS A=raw_bits_q[1] B=sar_bitp_i[1] S0=ZBUF_674_0 Y=n567
+XU412 MX2X1 $PINS A=raw_bits_q[2] B=sar_bitp_i[2] S0=ZBUF_674_0 Y=n568
+XU413 MX2X1 $PINS A=raw_bits_q[3] B=sar_bitp_i[3] S0=ZBUF_674_0 Y=n569
+XU414 MX2X1 $PINS A=raw_bits_q[4] B=sar_bitp_i[4] S0=ZBUF_674_0 Y=n570
+XU415 MX2X1 $PINS A=raw_bits_q[5] B=sar_bitp_i[5] S0=ZBUF_674_0 Y=n571
+XU416 MX2X1 $PINS A=raw_bits_q[6] B=sar_bitp_i[6] S0=ZBUF_674_0 Y=n572
+XU417 MX2X1 $PINS A=raw_bits_q[7] B=sar_bitp_i[7] S0=ZBUF_674_0 Y=n573
+XU418 MX2X1 $PINS A=raw_bits_q[8] B=sar_bitp_i[8] S0=ZBUF_674_0 Y=n574
+XU419 MX2X1 $PINS A=raw_bits_q[9] B=sar_bitp_i[9] S0=ZBUF_674_0 Y=n575
+XU420 MX2X1 $PINS A=raw_bits_q[10] B=sar_bitp_i[10] S0=ZBUF_674_0 Y=n576
+XU421 MX2X1 $PINS A=raw_bits_q[11] B=sar_bitp_i[11] S0=ZBUF_674_0 Y=n577
+XU422 MX2X1 $PINS A=raw_bits_q[12] B=sar_bitp_i[12] S0=ZBUF_674_0 Y=n578
+XU423 MX2X1 $PINS A=raw_bits_q[13] B=sar_bitp_i[13] S0=ZBUF_674_0 Y=n579
+XU424 MX2X1 $PINS A=raw_bits_q[14] B=sar_bitp_i[14] S0=ZBUF_674_0 Y=n580
+XU425 MX2X1 $PINS A=raw_bits_q[15] B=sar_bitp_i[15] S0=ZBUF_674_0 Y=n581
+XU426 MX2X1 $PINS A=raw_bits_q[16] B=sar_bitp_i[16] S0=ZBUF_674_0 Y=n582
+XU427 MX2X1 $PINS A=raw_bits_q[17] B=sar_bitp_i[17] S0=ZBUF_674_0 Y=n583
+XU428 MX2X1 $PINS A=raw_bits_q[18] B=sar_bitp_i[18] S0=ZBUF_674_0 Y=n584
+XU429 MX2X1 $PINS A=raw_bits_q[19] B=sar_bitp_i[19] S0=ZBUF_674_0 Y=n585
 XU430 MX2X1 $PINS A=reply_cmd_q[5] B=cmd_pins_i[5] S0=n395 Y=n586
 XU431 MX2X1 $PINS A=reply_cmd_q[4] B=cmd_pins_i[4] S0=n395 Y=n587
 XU432 MX2X1 $PINS A=reply_cmd_q[3] B=cmd_pins_i[3] S0=n395 Y=n588
@@ -1151,8 +1152,8 @@ XU481 AOI21X1 $PINS A0=n433 A1=n422 B0=n416 Y=n430
 XU482 OAI21XL $PINS A0=ala_enable_q A1=n359 B0=n434 Y=n343
 XU483 AOI31X1 $PINS A0=frame_valid_q A1=n435 A2=n371 B0=n436 Y=n434
 XU484 AND2X1 $PINS A=n359 B=run_q Y=n371
-*.CALIBRE v2lvs warning: in source_pg.v line 2186, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AND2X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 2186, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AND2X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 2181, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AND2X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 2181, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AND2X1.
 XU485 MXI2X1 $PINS A=n437 B=ala_fault S0=n436 Y=n341
 XU486 NAND2X1 $PINS A=frame_ala_q B=n359 Y=n437
 XU487 OAI2BB2X1 $PINS B0=tx_remaining_q[0] B1=n438 A0N=n364 A1N=frame_ala_q Y=n340
@@ -1167,8 +1168,8 @@ XU495 NOR3X1 $PINS A=n449 B=cmd_state_q[2] C=n427 Y=n446
 XU496 MXI2X1 $PINS A=n450 B=n451 S0=n392 Y=n336
 XU497 NAND3BX1 $PINS AN=n426 B=n452 C=n453 Y=n392
 XU498 NOR3BX1 $PINS AN=n443 B=n454 C=n395 Y=n453
-*.CALIBRE v2lvs warning: in source_pg.v line 2214, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NOR3BX1.
-*.CALIBRE v2lvs warning: in source_pg.v line 2214, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NOR3BX1.
+*.CALIBRE v2lvs warning: in source_pg.v line 2209, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NOR3BX1.
+*.CALIBRE v2lvs warning: in source_pg.v line 2209, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NOR3BX1.
 XU499 OAI21XL $PINS A0=cmd_state_q[1] A1=n455 B0=cmd_state_q[2] Y=n452
 XU500 MXI2X1 $PINS A=data_valid_o B=n456 S0=n429 Y=n455
 XU501 AND2X1 $PINS A=n457 B=n458 Y=n456
@@ -1198,8 +1199,8 @@ XU524 OAI2BB1X1 $PINS A0N=N50 A1N=n458 B0=n471 Y=n322
 XU525 OAI2BB1X1 $PINS A0N=N51 A1N=n458 B0=n471 Y=n321
 XU526 NOR2BX1 $PINS AN=n454 B=cmd_state_q[2] Y=n464
 XU527 AND4X1 $PINS A=n457 B=cmd_state_q[1] C=cmd_state_q[0] D=n360 Y=n454
-XU528 XOR2XL $PINS A=raw_toggle_q B=ZBUF_607_0 Y=n320
-XU529 MX2X1 $PINS A=packet_epoch_q B=epoch_q S0=ZBUF_607_0 Y=n318
+XU528 XOR2XL $PINS A=raw_toggle_q B=ZBUF_674_0 Y=n320
+XU529 MX2X1 $PINS A=packet_epoch_q B=epoch_q S0=ZBUF_674_0 Y=n318
 XU530 INVX1 $PINS A=run_q Y=n367
 XU531 MX2X1 $PINS A=raw_bits_q[19] B=frame_bits_q[19] S0=n359 Y=n316
 XU532 OAI2BB1X1 $PINS A0N=n364 A1N=frame_bits_q[15] B0=n472 Y=n307
@@ -1299,10 +1300,10 @@ XU625 NAND3X1 $PINS A=n427 B=n461 C=n528 Y=n443
 XU626 AOI21X1 $PINS A0=n457 A1=n360 B0=n429 Y=n528
 XU627 NOR2X1 $PINS A=cdc_sync_q[3] B=cdc_sync_q[2] Y=n457
 XU628 INVX1 $PINS A=n458 Y=n461
-XU629 NOR3X1 $PINS A=mode_wait_q[9] B=mode_wait_q[8] C=mode_wait_q[7] Y=n532_CDR1
-XU630 NOR3X1 $PINS A=mode_wait_q[6] B=mode_wait_q[4] C=mode_wait_q[5] Y=n531_CDR1
-XU631 NOR3X1 $PINS A=mode_wait_q[1] B=mode_wait_q[2] C=mode_wait_q[3] Y=n530_CDR1
-XU632 NOR3X1 $PINS A=mode_wait_q[10] B=mode_wait_q[11] C=mode_wait_q[0] Y=n529_CDR1
+XU629 NOR3X1 $PINS A=mode_wait_q[9] B=mode_wait_q[10] C=mode_wait_q[11] Y=n532_CDR1
+XU630 NOR3X1 $PINS A=mode_wait_q[4] B=mode_wait_q[3] C=mode_wait_q[2] Y=n531_CDR1
+XU631 NOR3X1 $PINS A=mode_wait_q[1] B=mode_wait_q[5] C=mode_wait_q[0] Y=n530_CDR1
+XU632 NOR3X1 $PINS A=mode_wait_q[7] B=mode_wait_q[8] C=mode_wait_q[6] Y=n529_CDR1
 XU633 NOR2X1 $PINS A=n450 B=cmd_state_q[2] Y=n427
 XU634 INVX1 $PINS A=cmd_state_q[1] Y=n450
 XU635 NAND2X1 $PINS A=n394 B=n388 Y=n526
@@ -1310,8 +1311,8 @@ XU636 NOR2X1 $PINS A=n462 B=n449 Y=n394
 XU637 INVX1 $PINS A=n433 Y=n449
 XU638 NAND4X1 $PINS A=n420 B=n533 C=n534 D=n535 Y=n433
 XU639 NOR4BX1 $PINS AN=n414 B=cmd_pins_i[7] C=cmd_pins_i[5] D=cmd_pins_i[4] Y=n535
-*.CALIBRE v2lvs warning: in source_pg.v line 2476, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NOR4BX1.
-*.CALIBRE v2lvs warning: in source_pg.v line 2476, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NOR4BX1.
+*.CALIBRE v2lvs warning: in source_pg.v line 2471, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NOR4BX1.
+*.CALIBRE v2lvs warning: in source_pg.v line 2471, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NOR4BX1.
 XU640 INVX1 $PINS A=cmd_pins_i[6] Y=n414
 XU641 NOR2X1 $PINS A=cmd_pins_i[3] B=cmd_pins_i[2] Y=n534
 XU642 INVX1 $PINS A=cmd_pins_i[0] Y=n420
@@ -1324,17 +1325,15 @@ XU648 OAI2BB1X1 $PINS A0N=data_valid_o A1N=tx_words_q[28] B0=n537 Y=n233
 XU649 AOI22X1 $PINS A0=adc_dout_o[12] A1=n362 B0=reply_error_q[1] B1=n401 Y=n537
 XU650 MXI2X1 $PINS A=n538 B=n539 S0=n436 Y=n230
 XU651 AND3X1 $PINS A=ala_pending_q B=run_q C=ala_done Y=n436
-*.CALIBRE v2lvs warning: in source_pg.v line 2502, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AND3X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 2502, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AND3X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 2497, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit AND3X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 2497, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit AND3X1.
 XU652 INVX1 $PINS A=ala_fault Y=n539
 XU653 NAND2X1 $PINS A=frame_fault_q B=n359 Y=n538
 XU654 INVX1 $PINS A=n540 Y=n229
 XU655 AOI221X1 $PINS A0=n374 A1=frame_fault_q B0=data_valid_o B1=tx_words_q[29] C0=n541 Y=n540
 XU656 INVX1 $PINS A=n542 Y=n541
 XU657 AOI22X1 $PINS A0=adc_dout_o[13] A1=n362 B0=n401 B1=reply_error_q[2] Y=n542
-XU658 NOR2X2 $PINS A=n435 B=n364 Y=n373
-*.CALIBRE v2lvs warning: in source_pg.v line 2514, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit NOR2X2.
-*.CALIBRE v2lvs warning: in source_pg.v line 2514, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit NOR2X2.
+XU658 NOR2X1 $PINS A=n435 B=n364 Y=n373
 XU659 NOR2BX1 $PINS AN=frame_valid_q B=n435 Y=n374
 XU660 AND2X1 $PINS A=tx_first_q B=data_valid_o Y=data_first_o
 XU661 NOR2X1 $PINS A=n419 B=n359 Y=ala_start
@@ -1345,8 +1344,8 @@ XU665 NOR3X1 $PINS A=n429 B=cmd_state_q[1] C=n397 Y=n543
 XU666 INVX1 $PINS A=cmd_state_q[2] Y=n397
 XU667 INVX1 $PINS A=cmd_state_q[0] Y=n429
 XU668 XOR2X1 $PINS A=cdc_sync_q[5] B=raw_seen_q Y=n408
-*.CALIBRE v2lvs warning: in source_pg.v line 2534, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit XOR2X1.
-*.CALIBRE v2lvs warning: in source_pg.v line 2534, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit XOR2X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 2529, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit XOR2X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 2529, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit XOR2X1.
 XU669 INVX1 $PINS A=ala_enable_q Y=n419
 XU670 NOR2X1 $PINS A=n416 B=n445 Y=N130
 XU671 NAND4X1 $PINS A=n545 B=n548 C=cmd_pins_i[6] D=n417 Y=n445
@@ -1359,222 +1358,265 @@ XU677 XOR2X1 $PINS A=cmd_sync_q B=cmd_seen_q Y=n469
 XU678 NOR2X1 $PINS A=n393 B=cmd_state_q[2] Y=n388
 XU679 INVX1 $PINS A=n466 Y=n393
 XU680 NOR2X1 $PINS A=cmd_state_q[1] B=cmd_state_q[0] Y=n466
-Xepoch_q_reg SDFFRHQXL $PINS D=n592 SI=cmd_sync_q SE=scan_en CK=n637 RN=HFSNET_14 Q=epoch_q
-Xraw_bits_q_reg[19] SDFFRHQXL $PINS D=n585 SI=raw_bits_q[18] SE=scan_en CK=ZCTSNET_0 RN=HFSNET_14 Q=raw_bits_q[19]
-Xraw_bits_q_reg[18] SDFFRHQXL $PINS D=n584 SI=raw_bits_q[17] SE=scan_en CK=ZCTSNET_0 RN=HFSNET_14 Q=raw_bits_q[18]
-Xraw_bits_q_reg[17] SDFFRHQXL $PINS D=n583 SI=raw_bits_q[16] SE=scan_en CK=ZCTSNET_0 RN=HFSNET_14 Q=raw_bits_q[17]
-Xraw_bits_q_reg[16] SDFFRHQXL $PINS D=n582 SI=raw_bits_q[15] SE=scan_en CK=ZCTSNET_0 RN=HFSNET_14 Q=raw_bits_q[16]
-Xraw_bits_q_reg[15] SDFFRHQXL $PINS D=n581 SI=raw_bits_q[14] SE=scan_en CK=ZCTSNET_0 RN=HFSNET_14 Q=raw_bits_q[15]
-Xraw_bits_q_reg[14] SDFFRHQXL $PINS D=n580 SI=raw_bits_q[13] SE=HFSNET_22 CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[14]
-Xraw_bits_q_reg[13] SDFFRHQXL $PINS D=n579 SI=raw_bits_q[12] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[13]
-Xraw_bits_q_reg[12] SDFFRHQXL $PINS D=n578 SI=raw_bits_q[11] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[12]
-Xraw_bits_q_reg[11] SDFFRHQXL $PINS D=n577 SI=raw_bits_q[10] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[11]
-Xraw_bits_q_reg[10] SDFFRHQXL $PINS D=n576 SI=raw_bits_q[9] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[10]
-Xraw_bits_q_reg[9] SDFFRHQXL $PINS D=n575 SI=raw_bits_q[8] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[9]
-Xraw_bits_q_reg[8] SDFFRHQXL $PINS D=n574 SI=raw_bits_q[7] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[8]
-Xraw_bits_q_reg[7] SDFFRHQXL $PINS D=n573 SI=raw_bits_q[6] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[7]
-Xraw_bits_q_reg[6] SDFFRHQXL $PINS D=n572 SI=raw_bits_q[5] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[6]
-Xraw_bits_q_reg[5] SDFFRHQXL $PINS D=n571 SI=raw_bits_q[4] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[5]
-Xraw_bits_q_reg[4] SDFFRHQXL $PINS D=n570 SI=raw_bits_q[3] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[4]
-Xraw_bits_q_reg[3] SDFFRHQXL $PINS D=n569 SI=raw_bits_q[2] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[3]
-Xraw_bits_q_reg[2] SDFFRHQXL $PINS D=n568 SI=raw_bits_q[1] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[2]
-Xraw_bits_q_reg[1] SDFFRHQXL $PINS D=n567 SI=raw_bits_q[0] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[1]
-Xraw_bits_q_reg[0] SDFFRHQXL $PINS D=n566 SI=packet_epoch_q SE=HFSNET_22 CK=ZCTSNET_0 RN=HFSNET_15 Q=raw_bits_q[0]
-Xpacket_epoch_q_reg SDFFRHQXL $PINS D=n318 SI=mode_wait_q[11] SE=HFSNET_22 CK=ZCTSNET_0 RN=rst_ni Q=packet_epoch_q
-Xraw_toggle_q_reg SDFFRHQXL $PINS D=n320 SI=raw_seen_q SE=HFSNET_25 CK=ZCTSNET_0 RN=HFSNET_16 Q=raw_toggle_q
+Xepoch_q_reg SDFFRHQXL $PINS D=n592 SI=cmd_sync_q SE=scan_en CK=n637 RN=HFSNET_13 Q=epoch_q
+Xraw_bits_q_reg[19] SDFFRHQXL $PINS D=HOLD_ECO_NET_17 SI=raw_bits_q[18] SE=scan_en CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[19]
+Xraw_bits_q_reg[18] SDFFRHQXL $PINS D=HOLD_ECO_NET_16 SI=raw_bits_q[17] SE=scan_en CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[18]
+Xraw_bits_q_reg[17] SDFFRHQXL $PINS D=HOLD_ECO_NET_15 SI=raw_bits_q[16] SE=scan_en CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[17]
+Xraw_bits_q_reg[16] SDFFRHQXL $PINS D=HOLD_ECO_NET_14 SI=raw_bits_q[15] SE=scan_en CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[16]
+Xraw_bits_q_reg[15] SDFFRHQXL $PINS D=HOLD_ECO_NET_13 SI=raw_bits_q[14] SE=scan_en CK=ZCTSNET_0 RN=HFSNET_13 Q=raw_bits_q[15]
+Xraw_bits_q_reg[14] SDFFRHQXL $PINS D=HOLD_ECO_NET_12 SI=raw_bits_q[13] SE=HFSNET_20 CK=ZCTSNET_0 RN=HFSNET_15 Q=raw_bits_q[14]
+Xraw_bits_q_reg[13] SDFFRHQXL $PINS D=HOLD_ECO_NET_11 SI=raw_bits_q[12] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_12 Q=raw_bits_q[13]
+Xraw_bits_q_reg[12] SDFFRHQXL $PINS D=HOLD_ECO_NET_10 SI=raw_bits_q[11] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_12 Q=raw_bits_q[12]
+Xraw_bits_q_reg[11] SDFFRHQXL $PINS D=HOLD_ECO_NET_9 SI=raw_bits_q[10] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_12 Q=raw_bits_q[11]
+Xraw_bits_q_reg[10] SDFFRHQXL $PINS D=HOLD_ECO_NET_8 SI=raw_bits_q[9] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_12 Q=raw_bits_q[10]
+Xraw_bits_q_reg[9] SDFFRHQXL $PINS D=HOLD_ECO_NET_26 SI=raw_bits_q[8] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_12 Q=raw_bits_q[9]
+Xraw_bits_q_reg[8] SDFFRHQXL $PINS D=HOLD_ECO_NET_25 SI=raw_bits_q[7] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_12 Q=raw_bits_q[8]
+Xraw_bits_q_reg[7] SDFFRHQXL $PINS D=HOLD_ECO_NET_24 SI=raw_bits_q[6] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_12 Q=raw_bits_q[7]
+Xraw_bits_q_reg[6] SDFFRHQXL $PINS D=HOLD_ECO_NET_23 SI=raw_bits_q[5] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_12 Q=raw_bits_q[6]
+Xraw_bits_q_reg[5] SDFFRHQXL $PINS D=HOLD_ECO_NET_22 SI=raw_bits_q[4] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_12 Q=raw_bits_q[5]
+Xraw_bits_q_reg[4] SDFFRHQXL $PINS D=HOLD_ECO_NET_21 SI=raw_bits_q[3] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_12 Q=raw_bits_q[4]
+Xraw_bits_q_reg[3] SDFFRHQXL $PINS D=HOLD_ECO_NET_20 SI=raw_bits_q[2] SE=HFSNET_23 CK=ZCTSNET_0 RN=HFSNET_12 Q=raw_bits_q[3]
+Xraw_bits_q_reg[2] SDFFRHQXL $PINS D=HOLD_ECO_NET_19 SI=raw_bits_q[1] SE=HFSNET_22 CK=ZCTSNET_0 RN=HFSNET_12 Q=raw_bits_q[2]
+Xraw_bits_q_reg[1] SDFFRHQXL $PINS D=HOLD_ECO_NET_18 SI=raw_bits_q[0] SE=HFSNET_22 CK=ZCTSNET_0 RN=HFSNET_12 Q=raw_bits_q[1]
+Xraw_bits_q_reg[0] SDFFRHQXL $PINS D=HOLD_ECO_NET_7 SI=packet_epoch_q SE=HFSNET_20 CK=ZCTSNET_0 RN=HFSNET_15 Q=raw_bits_q[0]
+Xpacket_epoch_q_reg SDFFRHQXL $PINS D=n318 SI=mode_wait_q[11] SE=HFSNET_20 CK=ZCTSNET_0 RN=HFSNET_15 Q=packet_epoch_q
+Xraw_toggle_q_reg SDFFRHQXL $PINS D=n320 SI=raw_seen_q SE=HFSNET_20 CK=ZCTSNET_0 RN=HFSNET_15 Q=raw_toggle_q
 Xsar_seen_q_reg SDFFRHQXL $PINS D=VDD SI=run_q SE=scan_en CK=ZCTSNET_0 RN=n634 Q=sar_seen_q
-Xcali_en_req_q_reg SDFFSXL $PINS D=n337 SI=n226 SE=HFSNET_24 CK=ZCTSNET_7 SN=rst_ni Q=cali_en_req_q QN=n227
-*.CALIBRE v2lvs warning: in source_pg.v line 2631, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit SDFFSXL.
-*.CALIBRE v2lvs warning: in source_pg.v line 2631, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit SDFFSXL.
-Xframe_bits_q_reg[15] SDFFRHQXL $PINS D=n603 SI=frame_bits_q[14] SE=scan_en CK=ZCTSNET_4 RN=HFSNET_14 Q=frame_bits_q[15]
-Xframe_bits_q_reg[14] SDFFRHQXL $PINS D=n602 SI=frame_bits_q[13] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_15 Q=frame_bits_q[14]
-Xtx_words_q_reg[31] SDFFRHQXL $PINS D=n307 SI=tx_words_q[30] SE=scan_en CK=ZCTSNET_4 RN=HFSNET_14 Q=tx_words_q[31]
-Xtx_words_q_reg[30] SDFFRHQXL $PINS D=n303 SI=tx_words_q[29] SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_15 Q=tx_words_q[30]
-Xframe_bits_q_reg[18] SDFFRHQXL $PINS D=n606 SI=frame_bits_q[17] SE=scan_en CK=ZCTSNET_4 RN=HFSNET_14 Q=frame_bits_q[18]
-Xframe_bits_q_reg[17] SDFFRHQXL $PINS D=n605 SI=frame_bits_q[16] SE=scan_en CK=ZCTSNET_4 RN=HFSNET_14 Q=frame_bits_q[17]
-Xframe_ala_q_reg SDFFRHQXL $PINS D=n341 SI=epoch_q SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_15 Q=frame_ala_q
-Xreply_cmd_q_reg[5] SDFFRHQXL $PINS D=n586 SI=reply_cmd_q[4] SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=reply_cmd_q[5]
-Xframe_bits_q_reg[19] SDFFRHQXL $PINS D=n316 SI=frame_bits_q[18] SE=scan_en CK=ZCTSNET_4 RN=HFSNET_14 Q=frame_bits_q[19]
-Xframe_bits_q_reg[16] SDFFRHQXL $PINS D=n604 SI=frame_bits_q[15] SE=scan_en CK=ZCTSNET_4 RN=HFSNET_14 Q=frame_bits_q[16]
-Xframe_bits_q_reg[13] SDFFRHQXL $PINS D=n301 SI=frame_bits_q[12] SE=HFSNET_22 CK=ZCTSNET_1 RN=HFSNET_15 Q=frame_bits_q[13]
-Xframe_bits_q_reg[12] SDFFRHQXL $PINS D=n299 SI=frame_bits_q[11] SE=HFSNET_23 CK=ZCTSNET_1 RN=HFSNET_13 Q=frame_bits_q[12]
-Xframe_bits_q_reg[11] SDFFRHQXL $PINS D=n297 SI=frame_bits_q[10] SE=HFSNET_23 CK=ZCTSNET_1 RN=HFSNET_13 Q=frame_bits_q[11]
-Xframe_bits_q_reg[10] SDFFRHQXL $PINS D=n295 SI=frame_bits_q[9] SE=HFSNET_23 CK=ZCTSNET_1 RN=HFSNET_13 Q=frame_bits_q[10]
-Xframe_bits_q_reg[9] SDFFRHQXL $PINS D=n293 SI=frame_bits_q[8] SE=HFSNET_23 CK=ZCTSNET_1 RN=HFSNET_13 Q=frame_bits_q[9]
-Xframe_bits_q_reg[8] SDFFRHQXL $PINS D=n291 SI=frame_bits_q[7] SE=HFSNET_23 CK=ZCTSNET_1 RN=HFSNET_13 Q=frame_bits_q[8]
-Xframe_bits_q_reg[7] SDFFRHQXL $PINS D=n289 SI=frame_bits_q[6] SE=HFSNET_23 CK=ZCTSNET_1 RN=HFSNET_13 Q=frame_bits_q[7]
-Xframe_bits_q_reg[6] SDFFRHQXL $PINS D=n287 SI=frame_bits_q[5] SE=HFSNET_22 CK=ZCTSNET_1 RN=HFSNET_13 Q=frame_bits_q[6]
-Xframe_bits_q_reg[5] SDFFRHQXL $PINS D=n285 SI=frame_bits_q[4] SE=HFSNET_22 CK=ZCTSNET_1 RN=HFSNET_15 Q=frame_bits_q[5]
-Xframe_bits_q_reg[4] SDFFRHQXL $PINS D=n283 SI=frame_bits_q[3] SE=HFSNET_22 CK=ZCTSNET_1 RN=HFSNET_15 Q=frame_bits_q[4]
-Xframe_bits_q_reg[3] SDFFRHQXL $PINS D=n281 SI=frame_bits_q[2] SE=HFSNET_22 CK=ZCTSNET_1 RN=HFSNET_15 Q=frame_bits_q[3]
-Xframe_bits_q_reg[2] SDFFRHQXL $PINS D=n279 SI=frame_bits_q[1] SE=HFSNET_22 CK=ZCTSNET_1 RN=HFSNET_15 Q=frame_bits_q[2]
-Xframe_bits_q_reg[1] SDFFRHQXL $PINS D=n277 SI=frame_bits_q[0] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_15 Q=frame_bits_q[1]
-Xframe_bits_q_reg[0] SDFFRHQXL $PINS D=n275 SI=frame_ala_q SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_16 Q=frame_bits_q[0]
-Xframe_fault_q_reg SDFFRHQXL $PINS D=n230 SI=frame_bits_q[19] SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=frame_fault_q
-Xtx_words_q_reg[0] SDFFRHQXL $PINS D=n555 SI=tx_remaining_q[1] SE=scan_en CK=ZCTSNET_4 RN=HFSNET_14 Q=tx_words_q[0]
-Xtx_words_q_reg[1] SDFFRHQXL $PINS D=n556 SI=tx_words_q[0] SE=HFSNET_18 CK=ZCTSNET_6 RN=HFSNET_14 Q=tx_words_q[1]
-Xtx_words_q_reg[2] SDFFRHQXL $PINS D=n557 SI=tx_words_q[1] SE=HFSNET_18 CK=ZCTSNET_6 RN=HFSNET_14 Q=tx_words_q[2]
-Xtx_words_q_reg[3] SDFFRHQXL $PINS D=n558 SI=tx_words_q[2] SE=HFSNET_18 CK=ZCTSNET_6 RN=HFSNET_14 Q=tx_words_q[3]
-Xtx_words_q_reg[4] SDFFRHQXL $PINS D=n560 SI=tx_words_q[3] SE=scan_en CK=ZCTSNET_4 RN=HFSNET_14 Q=tx_words_q[4]
-Xtx_words_q_reg[5] SDFFRHQXL $PINS D=n561 SI=tx_words_q[4] SE=scan_en CK=ZCTSNET_4 RN=HFSNET_14 Q=tx_words_q[5]
-Xtx_words_q_reg[6] SDFFRHQXL $PINS D=n562 SI=tx_words_q[5] SE=scan_en CK=ZCTSNET_7 RN=HFSNET_14 Q=tx_words_q[6]
-Xtx_words_q_reg[7] SDFFRHQXL $PINS D=n563 SI=tx_words_q[6] SE=HFSNET_18 CK=ZCTSNET_6 RN=HFSNET_15 Q=tx_words_q[7]
-Xtx_words_q_reg[8] SDFFRHQXL $PINS D=n559 SI=tx_words_q[7] SE=HFSNET_18 CK=ZCTSNET_6 RN=HFSNET_15 Q=tx_words_q[8]
-Xtx_words_q_reg[9] SDFFRHQXL $PINS D=n551 SI=tx_words_q[8] SE=HFSNET_21 CK=ZCTSNET_6 RN=HFSNET_15 Q=tx_words_q[9]
-Xtx_words_q_reg[10] SDFFRHQXL $PINS D=n552 SI=tx_words_q[9] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_15 Q=tx_words_q[10]
-Xtx_words_q_reg[11] SDFFRHQXL $PINS D=n553 SI=tx_words_q[10] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_15 Q=tx_words_q[11]
-Xtx_words_q_reg[12] SDFFRHQXL $PINS D=n554 SI=tx_words_q[11] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_15 Q=tx_words_q[12]
-Xtx_words_q_reg[13] SDFFRHQXL $PINS D=n550 SI=tx_words_q[12] SE=HFSNET_21 CK=ZCTSNET_6 RN=HFSNET_15 Q=tx_words_q[13]
-Xtx_words_q_reg[17] SDFFRHQXL $PINS D=n270 SI=tx_words_q[16] SE=HFSNET_22 CK=ZCTSNET_6 RN=HFSNET_15 Q=tx_words_q[17]
-Xtx_words_q_reg[18] SDFFRHQXL $PINS D=n267 SI=tx_words_q[17] SE=HFSNET_18 CK=ZCTSNET_7 RN=HFSNET_15 Q=tx_words_q[18]
-Xtx_words_q_reg[20] SDFFRHQXL $PINS D=n261 SI=tx_words_q[19] SE=scan_en CK=ZCTSNET_7 RN=HFSNET_14 Q=tx_words_q[20]
-Xtx_words_q_reg[21] SDFFRHQXL $PINS D=n258 SI=tx_words_q[20] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_15 Q=tx_words_q[21]
-Xtx_words_q_reg[22] SDFFRHQXL $PINS D=n255 SI=tx_words_q[21] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_15 Q=tx_words_q[22]
-Xtx_words_q_reg[23] SDFFRHQXL $PINS D=n252 SI=tx_words_q[22] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_15 Q=tx_words_q[23]
-Xtx_words_q_reg[24] SDFFRHQXL $PINS D=n249 SI=tx_words_q[23] SE=HFSNET_22 CK=ZCTSNET_1 RN=HFSNET_15 Q=tx_words_q[24]
-Xtx_words_q_reg[25] SDFFRHQXL $PINS D=n246 SI=tx_words_q[24] SE=HFSNET_22 CK=ZCTSNET_1 RN=HFSNET_15 Q=tx_words_q[25]
-Xtx_words_q_reg[26] SDFFRHQXL $PINS D=n243 SI=tx_words_q[25] SE=HFSNET_22 CK=ZCTSNET_1 RN=HFSNET_15 Q=tx_words_q[26]
-Xtx_words_q_reg[27] SDFFRHQXL $PINS D=n240 SI=tx_words_q[26] SE=HFSNET_22 CK=ZCTSNET_1 RN=HFSNET_15 Q=tx_words_q[27]
-Xtx_words_q_reg[28] SDFFRHQXL $PINS D=n237 SI=tx_words_q[27] SE=HFSNET_22 CK=ZCTSNET_1 RN=HFSNET_15 Q=tx_words_q[28]
-Xtx_words_q_reg[16] SDFFRHQXL $PINS D=n273 SI=tx_words_q[13] SE=HFSNET_22 CK=ZCTSNET_6 RN=HFSNET_15 Q=tx_words_q[16]
-Xtx_words_q_reg[19] SDFFRHQXL $PINS D=n264 SI=tx_words_q[18] SE=scan_en CK=ZCTSNET_7 RN=HFSNET_14 Q=tx_words_q[19]
-Xtx_words_q_reg[29] SDFFRHQXL $PINS D=n235 SI=tx_words_q[28] SE=HFSNET_22 CK=ZCTSNET_1 RN=HFSNET_15 Q=tx_words_q[29]
-Xreply_cmd_q_reg[6] SDFFRHQXL $PINS D=n348 SI=reply_cmd_q[5] SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=reply_cmd_q[6]
-Xreply_cmd_q_reg[7] SDFFRHQXL $PINS D=n347 SI=reply_cmd_q[6] SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=reply_cmd_q[7]
-Xreply_error_q_reg[0] SDFFRHQXL $PINS D=n345 SI=reply_cmd_q[7] SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=reply_error_q[0]
-Xreply_error_q_reg[2] SDFFRHQXL $PINS D=n593 SI=reply_error_q[1] SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=reply_error_q[2]
-Xreply_error_q_reg[1] SDFFRHQXL $PINS D=n234 SI=reply_error_q[0] SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=reply_error_q[1]
-Xcdc_sync_q_reg[3] SDFFRHQXL $PINS D=cdc_meta_q[3] SI=cdc_sync_q[2] SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=cdc_sync_q[3]
-Xcdc_sync_q_reg[2] SDFFRHQXL $PINS D=cdc_meta_q[2] SI=n548 SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=cdc_sync_q[2]
-Xreply_cmd_q_reg[4] SDFFRHQXL $PINS D=n587 SI=reply_cmd_q[3] SE=HFSNET_24 CK=ZCTSNET_2 RN=HFSNET_16 Q=reply_cmd_q[4]
-Xreply_cmd_q_reg[3] SDFFRHQXL $PINS D=n588 SI=reply_cmd_q[2] SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=reply_cmd_q[3]
-Xtx_words_q_reg[32] SDFFRHQXL $PINS D=n272 SI=tx_words_q[31] SE=scan_en CK=ZCTSNET_4 RN=HFSNET_14 Q=adc_dout_o[0]
-Xframe_overrun_o_reg SDFFRHQXL $PINS D=n601 SI=frame_fault_q SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=frame_overrun_o
-Xtx_words_q_reg[47] SDFFRHQXL $PINS D=n610 SI=adc_dout_o[14] SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=adc_dout_o[15]
-Xtx_words_q_reg[33] SDFFRHQXL $PINS D=n609 SI=adc_dout_o[0] SE=scan_en CK=ZCTSNET_4 RN=HFSNET_14 Q=adc_dout_o[1]
-Xtx_words_q_reg[34] SDFFRHQXL $PINS D=n608 SI=adc_dout_o[1] SE=scan_en CK=ZCTSNET_4 RN=HFSNET_14 Q=adc_dout_o[2]
-Xtx_words_q_reg[35] SDFFRHQXL $PINS D=n263 SI=adc_dout_o[2] SE=scan_en CK=ZCTSNET_4 RN=HFSNET_14 Q=adc_dout_o[3]
-Xtx_words_q_reg[36] SDFFRHQXL $PINS D=n595 SI=adc_dout_o[3] SE=scan_en CK=ZCTSNET_4 RN=HFSNET_14 Q=adc_dout_o[4]
-Xtx_words_q_reg[37] SDFFRHQXL $PINS D=n596 SI=adc_dout_o[4] SE=HFSNET_25 CK=ZCTSNET_4 RN=HFSNET_14 Q=adc_dout_o[5]
-Xtx_words_q_reg[38] SDFFRHQXL $PINS D=n597 SI=adc_dout_o[5] SE=HFSNET_25 CK=ZCTSNET_4 RN=HFSNET_14 Q=adc_dout_o[6]
-Xtx_words_q_reg[39] SDFFRHQXL $PINS D=n598 SI=adc_dout_o[6] SE=HFSNET_25 CK=ZCTSNET_4 RN=HFSNET_14 Q=adc_dout_o[7]
-Xtx_words_q_reg[40] SDFFRHQXL $PINS D=n599 SI=adc_dout_o[7] SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=adc_dout_o[8]
-Xtx_words_q_reg[41] SDFFRHQXL $PINS D=n245 SI=adc_dout_o[8] SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=adc_dout_o[9]
-Xtx_words_q_reg[42] SDFFRHQXL $PINS D=n242 SI=adc_dout_o[9] SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=adc_dout_o[10]
-Xtx_words_q_reg[43] SDFFRHQXL $PINS D=n600 SI=adc_dout_o[10] SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=adc_dout_o[11]
-Xtx_words_q_reg[44] SDFFRHQXL $PINS D=n233 SI=adc_dout_o[11] SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=adc_dout_o[12]
-Xtx_words_q_reg[46] SDFFRHQXL $PINS D=n607 SI=adc_dout_o[13] SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=adc_dout_o[14]
-Xtx_words_q_reg[45] SDFFRHQXL $PINS D=n229 SI=adc_dout_o[12] SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=adc_dout_o[13]
-Xmode_wait_q_reg[7] SDFFRHQXL $PINS D=n325 SI=mode_wait_q[6] SE=HFSNET_23 CK=ZCTSNET_7 RN=HFSNET_13 Q=mode_wait_q[7]
-Xmode_wait_q_reg[11] SDFFRHQXL $PINS D=n321 SI=mode_wait_q[10] SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=mode_wait_q[11]
-Xcdc_sync_q_reg[1] SDFFSXL $PINS D=cdc_meta_q[1] SI=ZBUF_508_0 SE=HFSNET_24 CK=ZCTSNET_7 SN=rst_ni Q=n548 QN=n360
-Xmode_wait_q_reg[9] SDFFRHQXL $PINS D=n323 SI=mode_wait_q[8] SE=HFSNET_23 CK=ZCTSNET_7 RN=HFSNET_13 Q=mode_wait_q[9]
-Xmode_wait_q_reg[10] SDFFRHQXL $PINS D=n322 SI=mode_wait_q[9] SE=HFSNET_23 CK=ZCTSNET_7 RN=HFSNET_13 Q=mode_wait_q[10]
-Xmode_wait_q_reg[8] SDFFRHQXL $PINS D=n324 SI=mode_wait_q[7] SE=HFSNET_23 CK=ZCTSNET_7 RN=HFSNET_13 Q=mode_wait_q[8]
-Xtx_first_q_reg SDFFRHQXL $PINS D=n334 SI=sar_seen_q SE=scan_en CK=ZCTSNET_4 RN=HFSNET_14 Q=tx_first_q
-Xcmd_sync_q_reg SDFFRHQXL $PINS D=cmd_meta_q SI=cmd_state_q[2] SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=cmd_sync_q
-Xcmd_seen_q_reg SDFFRHQXL $PINS D=n594 SI=cmd_meta_q SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=cmd_seen_q
-Xreply_cmd_q_reg[2] SDFFRHQXL $PINS D=n589 SI=reply_cmd_q[1] SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=reply_cmd_q[2]
-Xcal_req_trial_o_reg SDFFSXL $PINS D=n333 SI=ala_pending_q SE=HFSNET_24 CK=ZCTSNET_7 SN=rst_ni Q=cal_req_trial_o QN=n226
-Xmode_wait_q_reg[6] SDFFRHQXL $PINS D=n326 SI=mode_wait_q[5] SE=HFSNET_23 CK=ZCTSNET_7 RN=HFSNET_13 Q=mode_wait_q[6]
-Xreply_cmd_q_reg[1] SDFFRHQXL $PINS D=n590 SI=reply_cmd_q[0] SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=reply_cmd_q[1]
-Xreply_cmd_q_reg[0] SDFFRHQXL $PINS D=n591 SI=raw_toggle_q SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=reply_cmd_q[0]
-Xcali_en_o_reg SDFFNSXL $PINS D=cali_en_meta_q SI=n617 SE=HFSNET_24 CKN=n628 SN=rst_ni Q=cali_en_o QN=n225
-*.CALIBRE v2lvs warning: in source_pg.v line 2913, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit SDFFNSXL.
-*.CALIBRE v2lvs warning: in source_pg.v line 2913, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit SDFFNSXL.
-Xmeas_start_q_reg SDFFRHQXL $PINS D=N130 SI=frame_valid_q SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=meas_start_q
-Xmode_wait_q_reg[5] SDFFRHQXL $PINS D=n327 SI=mode_wait_q[4] SE=HFSNET_23 CK=ZCTSNET_7 RN=HFSNET_13 Q=mode_wait_q[5]
-Xala_enable_q_reg SDFFRHQXL $PINS D=n346 SI=n225 SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=ala_enable_q
-Xmode_wait_q_reg[4] SDFFRHQXL $PINS D=n328 SI=mode_wait_q[3] SE=HFSNET_22 CK=ZCTSNET_7 RN=HFSNET_13 Q=mode_wait_q[4]
-Xcdc_sync_q_reg[0] SDFFRHQXL $PINS D=cdc_meta_q[0] SI=cdc_meta_q[5] SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=cdc_sync_q[0]
-Xmode_wait_q_reg[3] SDFFRHQXL $PINS D=n329 SI=mode_wait_q[2] SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=mode_wait_q[3]
-Xcdc_sync_q_reg[4] SDFFRHQXL $PINS D=cdc_meta_q[4] SI=cdc_sync_q[3] SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=cdc_sync_q[4]
-Xmode_wait_q_reg[2] SDFFRHQXL $PINS D=n330 SI=mode_wait_q[1] SE=HFSNET_24 CK=ZCTSNET_7 RN=HFSNET_13 Q=mode_wait_q[2]
-Xrun_q_reg SDFFRHQXL $PINS D=n344 SI=reply_error_q[2] SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=run_q
-Xmode_wait_q_reg[0] SDFFRHQXL $PINS D=n332 SI=meas_start_q SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=mode_wait_q[0]
-Xala_pending_q_reg SDFFRHQXL $PINS D=n549 SI=ala_enable_q SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_16 Q=ala_pending_q
-Xframe_valid_q_reg SDFFRHQXL $PINS D=n343 SI=frame_overrun_o SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_16 Q=frame_valid_q
-Xmode_wait_q_reg[1] SDFFRHQXL $PINS D=n331 SI=mode_wait_q[0] SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=mode_wait_q[1]
-Xcdc_sync_q_reg[5] SDFFRHQXL $PINS D=cdc_meta_q[5] SI=cdc_sync_q[4] SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=cdc_sync_q[5]
-Xraw_seen_q_reg SDFFRHQXL $PINS D=cdc_sync_q[5] SI=raw_bits_q[19] SE=HFSNET_25 CK=ZCTSNET_2 RN=HFSNET_16 Q=raw_seen_q
-Xcmd_state_q_reg[1] SDFFRHQXL $PINS D=n336 SI=cmd_state_q[0] SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=cmd_state_q[1]
-Xcmd_state_q_reg[0] SDFFRHQXL $PINS D=n338 SI=cmd_seen_q SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=cmd_state_q[0]
-Xcmd_state_q_reg[2] SDFFRHQXL $PINS D=n564 SI=cmd_state_q[1] SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=cmd_state_q[2]
-Xtx_remaining_q_reg[0] SDFFRHQXL $PINS D=n340 SI=tx_first_q SE=scan_en CK=ZCTSNET_4 RN=HFSNET_14 Q=tx_remaining_q[0]
-Xtx_remaining_q_reg[1] SDFFRHQXL $PINS D=n611 SI=tx_remaining_q[0] SE=scan_en CK=ZCTSNET_4 RN=HFSNET_14 Q=tx_remaining_q[1]
-Xcali_en_meta_q_reg SDFFNSXL $PINS D=cali_en_req_q SI=scan_in SE=HFSNET_24 CKN=n628 SN=rst_ni Q=cali_en_meta_q QN=n617
-Xcdc_meta_q_reg[4] SDFFRHQXL $PINS D=epoch_q SI=cdc_meta_q[3] SE=HFSNET_22 CK=ZCTSNET_7 RN=rst_ni Q=cdc_meta_q[4]
-Xcdc_meta_q_reg[3] SDFFRHQXL $PINS D=trial_fail_i SI=cdc_meta_q[2] SE=HFSNET_22 CK=ZCTSNET_7 RN=rst_ni Q=cdc_meta_q[3]
-Xcdc_meta_q_reg[2] SDFFRHQXL $PINS D=trial_done_i SI=n616 SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=cdc_meta_q[2]
-Xcdc_meta_q_reg[0] SDFFRHQXL $PINS D=cmp_done_i SI=cali_en_req_q SE=HFSNET_22 CK=ZCTSNET_7 RN=rst_ni Q=cdc_meta_q[0]
-Xcmd_meta_q_reg SDFFRHQXL $PINS D=cmd_toggle_i SI=cdc_sync_q[5] SE=HFSNET_24 CK=ZCTSNET_7 RN=rst_ni Q=cmd_meta_q
-Xcdc_meta_q_reg[5] SDFFRHQXL $PINS D=raw_toggle_q SI=cdc_meta_q[4] SE=HFSNET_24 CK=ZCTSNET_2 RN=rst_ni Q=cdc_meta_q[5]
-Xcdc_meta_q_reg[1] SDFFSXL $PINS D=cali_en_o SI=cdc_meta_q[0] SE=HFSNET_24 CK=ZCTSNET_7 SN=rst_ni Q=cdc_meta_q[1] QN=n616
-XZCTSINV_12_301 INVX4 $PINS A=clk_in_i Y=ZCTSNET_10
+Xcali_en_req_q_reg SDFFSXL $PINS D=n337 SI=n226 SE=HFSNET_21 CK=ZCTSNET_1 SN=rst_ni Q=cali_en_req_q QN=n227
+*.CALIBRE v2lvs warning: in source_pg.v line 2626, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit SDFFSXL.
+*.CALIBRE v2lvs warning: in source_pg.v line 2626, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit SDFFSXL.
+Xframe_bits_q_reg[15] SDFFRHQXL $PINS D=n603 SI=frame_bits_q[14] SE=scan_en CK=ZCTSNET_3 RN=HFSNET_13 Q=frame_bits_q[15]
+Xframe_bits_q_reg[14] SDFFRHQXL $PINS D=n602 SI=frame_bits_q[13] SE=HFSNET_20 CK=ZCTSNET_3 RN=HFSNET_14 Q=frame_bits_q[14]
+Xtx_words_q_reg[31] SDFFRHQXL $PINS D=n307 SI=tx_words_q[30] SE=HFSNET_24 CK=ZCTSNET_3 RN=HFSNET_14 Q=tx_words_q[31]
+Xtx_words_q_reg[30] SDFFRHQXL $PINS D=n303 SI=tx_words_q[29] SE=HFSNET_20 CK=ZCTSNET_3 RN=HFSNET_14 Q=tx_words_q[30]
+Xframe_bits_q_reg[18] SDFFRHQXL $PINS D=n606 SI=frame_bits_q[17] SE=scan_en CK=ZCTSNET_3 RN=HFSNET_13 Q=frame_bits_q[18]
+Xframe_bits_q_reg[17] SDFFRHQXL $PINS D=n605 SI=frame_bits_q[16] SE=scan_en CK=ZCTSNET_3 RN=HFSNET_13 Q=frame_bits_q[17]
+Xframe_ala_q_reg SDFFRHQXL $PINS D=n341 SI=epoch_q SE=scan_en CK=ZCTSNET_3 RN=HFSNET_13 Q=frame_ala_q
+Xreply_cmd_q_reg[5] SDFFRHQXL $PINS D=HOLD_ECO_NET_32 SI=reply_cmd_q[4] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_15 Q=reply_cmd_q[5]
+Xframe_bits_q_reg[19] SDFFRHQXL $PINS D=n316 SI=frame_bits_q[18] SE=scan_en CK=ZCTSNET_3 RN=HFSNET_13 Q=frame_bits_q[19]
+Xframe_bits_q_reg[16] SDFFRHQXL $PINS D=n604 SI=frame_bits_q[15] SE=scan_en CK=ZCTSNET_3 RN=HFSNET_13 Q=frame_bits_q[16]
+Xframe_bits_q_reg[13] SDFFRHQXL $PINS D=n301 SI=frame_bits_q[12] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_12 Q=frame_bits_q[13]
+Xframe_bits_q_reg[12] SDFFRHQXL $PINS D=n299 SI=frame_bits_q[11] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_12 Q=frame_bits_q[12]
+Xframe_bits_q_reg[11] SDFFRHQXL $PINS D=n297 SI=frame_bits_q[10] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_12 Q=frame_bits_q[11]
+Xframe_bits_q_reg[10] SDFFRHQXL $PINS D=n295 SI=frame_bits_q[9] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_12 Q=frame_bits_q[10]
+Xframe_bits_q_reg[9] SDFFRHQXL $PINS D=n293 SI=frame_bits_q[8] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_12 Q=frame_bits_q[9]
+Xframe_bits_q_reg[8] SDFFRHQXL $PINS D=n291 SI=frame_bits_q[7] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_12 Q=frame_bits_q[8]
+Xframe_bits_q_reg[7] SDFFRHQXL $PINS D=n289 SI=frame_bits_q[6] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_12 Q=frame_bits_q[7]
+Xframe_bits_q_reg[6] SDFFRHQXL $PINS D=n287 SI=frame_bits_q[5] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_12 Q=frame_bits_q[6]
+Xframe_bits_q_reg[5] SDFFRHQXL $PINS D=n285 SI=frame_bits_q[4] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_12 Q=frame_bits_q[5]
+Xframe_bits_q_reg[4] SDFFRHQXL $PINS D=n283 SI=frame_bits_q[3] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_12 Q=frame_bits_q[4]
+Xframe_bits_q_reg[3] SDFFRHQXL $PINS D=n281 SI=frame_bits_q[2] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_12 Q=frame_bits_q[3]
+Xframe_bits_q_reg[2] SDFFRHQXL $PINS D=n279 SI=frame_bits_q[1] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_14 Q=frame_bits_q[2]
+Xframe_bits_q_reg[1] SDFFRHQXL $PINS D=n277 SI=frame_bits_q[0] SE=HFSNET_20 CK=ZCTSNET_2 RN=HFSNET_14 Q=frame_bits_q[1]
+Xframe_bits_q_reg[0] SDFFRHQXL $PINS D=n275 SI=frame_ala_q SE=HFSNET_20 CK=ZCTSNET_1 RN=HFSNET_15 Q=frame_bits_q[0]
+Xframe_fault_q_reg SDFFRHQXL $PINS D=n230 SI=frame_bits_q[19] SE=scan_en CK=ZCTSNET_3 RN=HFSNET_13 Q=frame_fault_q
+Xtx_words_q_reg[0] SDFFRHQXL $PINS D=n555 SI=tx_remaining_q[1] SE=HFSNET_19 CK=ZCTSNET_3 RN=HFSNET_13 Q=tx_words_q[0]
+Xtx_words_q_reg[1] SDFFRHQXL $PINS D=n556 SI=tx_words_q[0] SE=HFSNET_19 CK=ZCTSNET_3 RN=HFSNET_14 Q=tx_words_q[1]
+Xtx_words_q_reg[2] SDFFRHQXL $PINS D=n557 SI=tx_words_q[1] SE=HFSNET_19 CK=ZCTSNET_4 RN=HFSNET_14 Q=tx_words_q[2]
+Xtx_words_q_reg[3] SDFFRHQXL $PINS D=n558 SI=tx_words_q[2] SE=HFSNET_19 CK=ZCTSNET_4 RN=HFSNET_14 Q=tx_words_q[3]
+Xtx_words_q_reg[4] SDFFRHQXL $PINS D=n560 SI=tx_words_q[3] SE=HFSNET_19 CK=ZCTSNET_4 RN=HFSNET_14 Q=tx_words_q[4]
+Xtx_words_q_reg[5] SDFFRHQXL $PINS D=n561 SI=tx_words_q[4] SE=HFSNET_20 CK=ZCTSNET_3 RN=HFSNET_14 Q=tx_words_q[5]
+Xtx_words_q_reg[6] SDFFRHQXL $PINS D=n562 SI=tx_words_q[5] SE=HFSNET_20 CK=ZCTSNET_3 RN=HFSNET_14 Q=tx_words_q[6]
+Xtx_words_q_reg[7] SDFFRHQXL $PINS D=n563 SI=tx_words_q[6] SE=HFSNET_20 CK=ZCTSNET_4 RN=HFSNET_14 Q=tx_words_q[7]
+Xtx_words_q_reg[8] SDFFRHQXL $PINS D=n559 SI=tx_words_q[7] SE=HFSNET_22 CK=ZCTSNET_4 RN=HFSNET_14 Q=tx_words_q[8]
+Xtx_words_q_reg[9] SDFFRHQXL $PINS D=n551 SI=tx_words_q[8] SE=HFSNET_22 CK=ZCTSNET_4 RN=HFSNET_14 Q=tx_words_q[9]
+Xtx_words_q_reg[10] SDFFRHQXL $PINS D=n552 SI=tx_words_q[9] SE=HFSNET_22 CK=ZCTSNET_4 RN=HFSNET_14 Q=tx_words_q[10]
+Xtx_words_q_reg[11] SDFFRHQXL $PINS D=n553 SI=tx_words_q[10] SE=HFSNET_17 CK=ZCTSNET_4 RN=HFSNET_14 Q=tx_words_q[11]
+Xtx_words_q_reg[12] SDFFRHQXL $PINS D=n554 SI=tx_words_q[11] SE=HFSNET_19 CK=ZCTSNET_4 RN=HFSNET_14 Q=tx_words_q[12]
+Xtx_words_q_reg[13] SDFFRHQXL $PINS D=n550 SI=tx_words_q[12] SE=HFSNET_19 CK=ZCTSNET_4 RN=HFSNET_14 Q=tx_words_q[13]
+Xtx_words_q_reg[17] SDFFRHQXL $PINS D=n270 SI=tx_words_q[16] SE=scan_en CK=ZCTSNET_3 RN=HFSNET_13 Q=tx_words_q[17]
+Xtx_words_q_reg[18] SDFFRHQXL $PINS D=n267 SI=tx_words_q[17] SE=HFSNET_20 CK=ZCTSNET_3 RN=HFSNET_14 Q=tx_words_q[18]
+Xtx_words_q_reg[20] SDFFRHQXL $PINS D=n261 SI=tx_words_q[19] SE=HFSNET_20 CK=ZCTSNET_3 RN=HFSNET_14 Q=tx_words_q[20]
+Xtx_words_q_reg[21] SDFFRHQXL $PINS D=n258 SI=tx_words_q[20] SE=HFSNET_20 CK=ZCTSNET_3 RN=HFSNET_14 Q=tx_words_q[21]
+Xtx_words_q_reg[22] SDFFRHQXL $PINS D=n255 SI=tx_words_q[21] SE=HFSNET_20 CK=ZCTSNET_3 RN=HFSNET_14 Q=tx_words_q[22]
+Xtx_words_q_reg[23] SDFFRHQXL $PINS D=n252 SI=tx_words_q[22] SE=HFSNET_20 CK=ZCTSNET_2 RN=HFSNET_14 Q=tx_words_q[23]
+Xtx_words_q_reg[24] SDFFRHQXL $PINS D=n249 SI=tx_words_q[23] SE=HFSNET_20 CK=ZCTSNET_2 RN=HFSNET_14 Q=tx_words_q[24]
+Xtx_words_q_reg[25] SDFFRHQXL $PINS D=n246 SI=tx_words_q[24] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_14 Q=tx_words_q[25]
+Xtx_words_q_reg[26] SDFFRHQXL $PINS D=n243 SI=tx_words_q[25] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_14 Q=tx_words_q[26]
+Xtx_words_q_reg[27] SDFFRHQXL $PINS D=n240 SI=tx_words_q[26] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_14 Q=tx_words_q[27]
+Xtx_words_q_reg[28] SDFFRHQXL $PINS D=n237 SI=tx_words_q[27] SE=HFSNET_22 CK=ZCTSNET_2 RN=HFSNET_14 Q=tx_words_q[28]
+Xtx_words_q_reg[16] SDFFRHQXL $PINS D=n273 SI=tx_words_q[13] SE=HFSNET_20 CK=ZCTSNET_3 RN=HFSNET_14 Q=tx_words_q[16]
+Xtx_words_q_reg[19] SDFFRHQXL $PINS D=n264 SI=tx_words_q[18] SE=HFSNET_20 CK=ZCTSNET_3 RN=HFSNET_14 Q=tx_words_q[19]
+Xtx_words_q_reg[29] SDFFRHQXL $PINS D=n235 SI=tx_words_q[28] SE=HFSNET_20 CK=ZCTSNET_3 RN=HFSNET_14 Q=tx_words_q[29]
+Xreply_cmd_q_reg[6] SDFFRHQXL $PINS D=HOLD_ECO_NET_33 SI=reply_cmd_q[5] SE=HFSNET_24 CK=ZCTSNET_1 RN=HFSNET_15 Q=reply_cmd_q[6]
+Xreply_cmd_q_reg[7] SDFFRHQXL $PINS D=HOLD_ECO_NET_34 SI=reply_cmd_q[6] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_15 Q=reply_cmd_q[7]
+Xreply_error_q_reg[0] SDFFRHQXL $PINS D=n345 SI=reply_cmd_q[7] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_15 Q=reply_error_q[0]
+Xreply_error_q_reg[2] SDFFRHQXL $PINS D=n593 SI=reply_error_q[1] SE=HFSNET_21 CK=ZCTSNET_1 RN=rst_ni Q=reply_error_q[2]
+Xreply_error_q_reg[1] SDFFRHQXL $PINS D=n234 SI=reply_error_q[0] SE=HFSNET_21 CK=ZCTSNET_1 RN=rst_ni Q=reply_error_q[1]
+Xcdc_sync_q_reg[3] SDFFRHQXL $PINS D=cdc_meta_q[3] SI=cdc_sync_q[2] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_15 Q=cdc_sync_q[3]
+Xcdc_sync_q_reg[2] SDFFRHQXL $PINS D=cdc_meta_q[2] SI=n548 SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_12 Q=cdc_sync_q[2]
+Xreply_cmd_q_reg[4] SDFFRHQXL $PINS D=HOLD_ECO_NET_31 SI=reply_cmd_q[3] SE=HFSNET_20 CK=ZCTSNET_1 RN=HFSNET_15 Q=reply_cmd_q[4]
+Xreply_cmd_q_reg[3] SDFFRHQXL $PINS D=HOLD_ECO_NET_30 SI=reply_cmd_q[2] SE=HFSNET_24 CK=ZCTSNET_1 RN=HFSNET_15 Q=reply_cmd_q[3]
+Xtx_words_q_reg[32] SDFFRHQXL $PINS D=n272 SI=tx_words_q[31] SE=HFSNET_24 CK=ZCTSNET_3 RN=HFSNET_13 Q=adc_dout_o[0]
+Xframe_overrun_o_reg SDFFRHQXL $PINS D=n601 SI=frame_fault_q SE=scan_en CK=ZCTSNET_3 RN=HFSNET_13 Q=frame_overrun_o
+Xtx_words_q_reg[47] SDFFRHQXL $PINS D=n610 SI=adc_dout_o[14] SE=HFSNET_20 CK=ZCTSNET_3 RN=HFSNET_15 Q=adc_dout_o[15]
+Xtx_words_q_reg[33] SDFFRHQXL $PINS D=n609 SI=adc_dout_o[0] SE=scan_en CK=ZCTSNET_3 RN=HFSNET_13 Q=adc_dout_o[1]
+Xtx_words_q_reg[34] SDFFRHQXL $PINS D=n608 SI=adc_dout_o[1] SE=scan_en CK=ZCTSNET_3 RN=HFSNET_13 Q=adc_dout_o[2]
+Xtx_words_q_reg[35] SDFFRHQXL $PINS D=n263 SI=adc_dout_o[2] SE=HFSNET_24 CK=ZCTSNET_3 RN=HFSNET_13 Q=adc_dout_o[3]
+Xtx_words_q_reg[36] SDFFRHQXL $PINS D=n595 SI=adc_dout_o[3] SE=HFSNET_24 CK=ZCTSNET_3 RN=HFSNET_13 Q=adc_dout_o[4]
+Xtx_words_q_reg[37] SDFFRHQXL $PINS D=n596 SI=adc_dout_o[4] SE=HFSNET_24 CK=ZCTSNET_3 RN=HFSNET_13 Q=adc_dout_o[5]
+Xtx_words_q_reg[38] SDFFRHQXL $PINS D=n597 SI=adc_dout_o[5] SE=HFSNET_24 CK=ZCTSNET_3 RN=HFSNET_13 Q=adc_dout_o[6]
+Xtx_words_q_reg[39] SDFFRHQXL $PINS D=n598 SI=adc_dout_o[6] SE=HFSNET_24 CK=ZCTSNET_3 RN=HFSNET_13 Q=adc_dout_o[7]
+Xtx_words_q_reg[40] SDFFRHQXL $PINS D=n599 SI=adc_dout_o[7] SE=HFSNET_24 CK=ZCTSNET_3 RN=HFSNET_13 Q=adc_dout_o[8]
+Xtx_words_q_reg[41] SDFFRHQXL $PINS D=n245 SI=adc_dout_o[8] SE=HFSNET_24 CK=ZCTSNET_3 RN=HFSNET_15 Q=adc_dout_o[9]
+Xtx_words_q_reg[42] SDFFRHQXL $PINS D=n242 SI=adc_dout_o[9] SE=HFSNET_24 CK=ZCTSNET_3 RN=HFSNET_15 Q=adc_dout_o[10]
+Xtx_words_q_reg[43] SDFFRHQXL $PINS D=n600 SI=adc_dout_o[10] SE=HFSNET_24 CK=ZCTSNET_1 RN=HFSNET_15 Q=adc_dout_o[11]
+Xtx_words_q_reg[44] SDFFRHQXL $PINS D=n233 SI=adc_dout_o[11] SE=HFSNET_24 CK=ZCTSNET_1 RN=HFSNET_15 Q=adc_dout_o[12]
+Xtx_words_q_reg[46] SDFFRHQXL $PINS D=n607 SI=adc_dout_o[13] SE=HFSNET_20 CK=ZCTSNET_3 RN=HFSNET_15 Q=adc_dout_o[14]
+Xtx_words_q_reg[45] SDFFRHQXL $PINS D=n229 SI=adc_dout_o[12] SE=HFSNET_24 CK=ZCTSNET_1 RN=HFSNET_15 Q=adc_dout_o[13]
+Xmode_wait_q_reg[7] SDFFRHQXL $PINS D=n325 SI=mode_wait_q[6] SE=HFSNET_21 CK=ZCTSNET_1 RN=rst_ni Q=mode_wait_q[7]
+Xmode_wait_q_reg[11] SDFFRHQXL $PINS D=n321 SI=mode_wait_q[10] SE=HFSNET_21 CK=ZCTSNET_1 RN=rst_ni Q=mode_wait_q[11]
+Xcdc_sync_q_reg[1] SDFFSXL $PINS D=cdc_meta_q[1] SI=ZBUF_429_0 SE=HFSNET_21 CK=ZCTSNET_1 SN=HFSNET_12 Q=n548 QN=n360
+Xmode_wait_q_reg[9] SDFFRHQXL $PINS D=n323 SI=mode_wait_q[8] SE=HFSNET_21 CK=ZCTSNET_1 RN=rst_ni Q=mode_wait_q[9]
+Xmode_wait_q_reg[10] SDFFRHQXL $PINS D=n322 SI=mode_wait_q[9] SE=HFSNET_21 CK=ZCTSNET_1 RN=rst_ni Q=mode_wait_q[10]
+Xmode_wait_q_reg[8] SDFFRHQXL $PINS D=n324 SI=mode_wait_q[7] SE=HFSNET_21 CK=ZCTSNET_1 RN=rst_ni Q=mode_wait_q[8]
+Xtx_first_q_reg SDFFRHQXL $PINS D=n334 SI=sar_seen_q SE=scan_en CK=ZCTSNET_3 RN=HFSNET_13 Q=tx_first_q
+Xcmd_sync_q_reg SDFFRHQXL $PINS D=cmd_meta_q SI=cmd_state_q[2] SE=HFSNET_21 CK=ZCTSNET_1 RN=rst_ni Q=cmd_sync_q
+Xcmd_seen_q_reg SDFFRHQXL $PINS D=n594 SI=cmd_meta_q SE=HFSNET_21 CK=ZCTSNET_1 RN=rst_ni Q=cmd_seen_q
+Xreply_cmd_q_reg[2] SDFFRHQXL $PINS D=HOLD_ECO_NET_29 SI=reply_cmd_q[1] SE=HFSNET_24 CK=ZCTSNET_1 RN=HFSNET_15 Q=reply_cmd_q[2]
+Xcal_req_trial_o_reg SDFFSXL $PINS D=n333 SI=ala_pending_q SE=HFSNET_21 CK=ZCTSNET_1 SN=HFSNET_15 Q=cal_req_trial_o QN=n226
+Xmode_wait_q_reg[6] SDFFRHQXL $PINS D=n326 SI=mode_wait_q[5] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_12 Q=mode_wait_q[6]
+Xreply_cmd_q_reg[1] SDFFRHQXL $PINS D=HOLD_ECO_NET_28 SI=reply_cmd_q[0] SE=HFSNET_24 CK=ZCTSNET_1 RN=HFSNET_15 Q=reply_cmd_q[1]
+Xreply_cmd_q_reg[0] SDFFRHQXL $PINS D=HOLD_ECO_NET_27 SI=raw_toggle_q SE=HFSNET_24 CK=ZCTSNET_1 RN=HFSNET_15 Q=reply_cmd_q[0]
+Xcali_en_o_reg SDFFNSXL $PINS D=cali_en_meta_q SI=n617 SE=HFSNET_21 CKN=n628 SN=rst_ni Q=cali_en_o QN=n225
+*.CALIBRE v2lvs warning: in source_pg.v line 2908, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit SDFFNSXL.
+*.CALIBRE v2lvs warning: in source_pg.v line 2908, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit SDFFNSXL.
+Xmeas_start_q_reg SDFFRHQXL $PINS D=HOLD_ECO_NET_6 SI=frame_valid_q SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_15 Q=meas_start_q
+Xmode_wait_q_reg[5] SDFFRHQXL $PINS D=n327 SI=mode_wait_q[4] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_12 Q=mode_wait_q[5]
+Xala_enable_q_reg SDFFRHQXL $PINS D=HOLD_ECO_NET_1 SI=n225 SE=HFSNET_24 CK=ZCTSNET_3 RN=HFSNET_13 Q=ala_enable_q
+Xmode_wait_q_reg[4] SDFFRHQXL $PINS D=n328 SI=mode_wait_q[3] SE=HFSNET_23 CK=ZCTSNET_1 RN=HFSNET_12 Q=mode_wait_q[4]
+Xcdc_sync_q_reg[0] SDFFRHQXL $PINS D=cdc_meta_q[0] SI=cdc_meta_q[5] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_12 Q=cdc_sync_q[0]
+Xmode_wait_q_reg[3] SDFFRHQXL $PINS D=n329 SI=mode_wait_q[2] SE=HFSNET_23 CK=ZCTSNET_2 RN=HFSNET_12 Q=mode_wait_q[3]
+Xcdc_sync_q_reg[4] SDFFRHQXL $PINS D=cdc_meta_q[4] SI=cdc_sync_q[3] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_15 Q=cdc_sync_q[4]
+Xmode_wait_q_reg[2] SDFFRHQXL $PINS D=n330 SI=mode_wait_q[1] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_12 Q=mode_wait_q[2]
+Xrun_q_reg SDFFRHQXL $PINS D=n344 SI=reply_error_q[2] SE=HFSNET_24 CK=ZCTSNET_1 RN=HFSNET_15 Q=run_q
+Xmode_wait_q_reg[0] SDFFRHQXL $PINS D=n332 SI=meas_start_q SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_12 Q=mode_wait_q[0]
+Xala_pending_q_reg SDFFRHQXL $PINS D=n549 SI=ala_enable_q SE=HFSNET_24 CK=ZCTSNET_3 RN=HFSNET_13 Q=ala_pending_q
+Xframe_valid_q_reg SDFFRHQXL $PINS D=n343 SI=frame_overrun_o SE=HFSNET_24 CK=ZCTSNET_3 RN=HFSNET_13 Q=frame_valid_q
+Xmode_wait_q_reg[1] SDFFRHQXL $PINS D=n331 SI=mode_wait_q[0] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_12 Q=mode_wait_q[1]
+Xcdc_sync_q_reg[5] SDFFRHQXL $PINS D=cdc_meta_q[5] SI=cdc_sync_q[4] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_15 Q=cdc_sync_q[5]
+Xraw_seen_q_reg SDFFRHQXL $PINS D=cdc_sync_q[5] SI=raw_bits_q[19] SE=HFSNET_20 CK=ZCTSNET_1 RN=HFSNET_15 Q=raw_seen_q
+Xcmd_state_q_reg[1] SDFFRHQXL $PINS D=HOLD_ECO_NET_36 SI=cmd_state_q[0] SE=HFSNET_21 CK=ZCTSNET_1 RN=rst_ni Q=cmd_state_q[1]
+Xcmd_state_q_reg[0] SDFFRHQXL $PINS D=n338 SI=cmd_seen_q SE=HFSNET_21 CK=ZCTSNET_1 RN=rst_ni Q=cmd_state_q[0]
+Xcmd_state_q_reg[2] SDFFRHQXL $PINS D=n564 SI=cmd_state_q[1] SE=HFSNET_21 CK=ZCTSNET_1 RN=rst_ni Q=cmd_state_q[2]
+Xtx_remaining_q_reg[0] SDFFRHQXL $PINS D=n340 SI=tx_first_q SE=scan_en CK=ZCTSNET_3 RN=HFSNET_13 Q=tx_remaining_q[0]
+Xtx_remaining_q_reg[1] SDFFRHQXL $PINS D=n611 SI=tx_remaining_q[0] SE=HFSNET_19 CK=ZCTSNET_3 RN=HFSNET_13 Q=tx_remaining_q[1]
+Xcali_en_meta_q_reg SDFFNSXL $PINS D=cali_en_req_q SI=scan_in SE=HFSNET_21 CKN=n628 SN=rst_ni Q=cali_en_meta_q QN=n617
+Xcdc_meta_q_reg[4] SDFFRHQXL $PINS D=epoch_q SI=cdc_meta_q[3] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_15 Q=cdc_meta_q[4]
+Xcdc_meta_q_reg[3] SDFFRHQXL $PINS D=HOLD_ECO_NET_4 SI=cdc_meta_q[2] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_12 Q=cdc_meta_q[3]
+Xcdc_meta_q_reg[2] SDFFRHQXL $PINS D=HOLD_ECO_NET_3 SI=n616 SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_12 Q=cdc_meta_q[2]
+Xcdc_meta_q_reg[0] SDFFRHQXL $PINS D=HOLD_ECO_NET_2 SI=cali_en_req_q SE=HFSNET_20 CK=ZCTSNET_1 RN=HFSNET_15 Q=cdc_meta_q[0]
+Xcmd_meta_q_reg SDFFRHQXL $PINS D=HOLD_ECO_NET_5 SI=cdc_sync_q[5] SE=HFSNET_21 CK=ZCTSNET_1 RN=rst_ni Q=cmd_meta_q
+Xcdc_meta_q_reg[5] SDFFRHQXL $PINS D=raw_toggle_q SI=cdc_meta_q[4] SE=HFSNET_21 CK=ZCTSNET_1 RN=HFSNET_15 Q=cdc_meta_q[5]
+Xcdc_meta_q_reg[1] SDFFSXL $PINS D=cali_en_o SI=cdc_meta_q[0] SE=HFSNET_21 CK=ZCTSNET_1 SN=HFSNET_12 Q=cdc_meta_q[1] QN=n616
+XZCTSINV_12_300 INVX4 $PINS A=clk_in_i Y=ZCTSNET_9
+*.CALIBRE v2lvs warning: in source_pg.v line 2994, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit INVX4.
+*.CALIBRE v2lvs warning: in source_pg.v line 2994, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit INVX4.
 XU682 INVXL $PINS A=test_clk_i Y=n618
-XU683 MXI2X2 $PINS A=ZCTSNET_10 B=n618 S0=test_mode_i Y=n628
-*.CALIBRE v2lvs warning: in source_pg.v line 3002, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit MXI2X2.
-*.CALIBRE v2lvs warning: in source_pg.v line 3002, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit MXI2X2.
-XZCTSINV_12_300 INVX4 $PINS A=clk_dig_i Y=ZCTSNET_9
+*.CALIBRE v2lvs warning: in source_pg.v line 2995, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit INVXL.
+*.CALIBRE v2lvs warning: in source_pg.v line 2995, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit INVXL.
+XU683 MXI2X1 $PINS A=ZCTSNET_9 B=n618 S0=test_mode_i Y=n628
+XZCTSINV_12_299 INVX4 $PINS A=clk_dig_i Y=ZCTSNET_8
 XU685 INVXL $PINS A=test_clk_i Y=n620
-XU686 MXI2X4 $PINS A=ZCTSNET_9 B=n620 S0=test_mode_i Y=n630
-*.CALIBRE v2lvs warning: in source_pg.v line 3007, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit MXI2X4.
-*.CALIBRE v2lvs warning: in source_pg.v line 3007, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit MXI2X4.
-XZCTSINV_10_299 INVX4 $PINS A=n633 Y=ZCTSNET_8
+XU686 MXI2X4 $PINS A=ZCTSNET_8 B=n620 S0=test_mode_i Y=n630
+*.CALIBRE v2lvs warning: in source_pg.v line 3002, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit MXI2X4.
+*.CALIBRE v2lvs warning: in source_pg.v line 3002, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit MXI2X4.
+XZCTSINV_10_298 INVX4 $PINS A=n633 Y=ZCTSNET_7
 XU688 INVXL $PINS A=test_clk_i Y=n622
-XU689 MXI2X4 $PINS A=ZCTSNET_8 B=n622 S0=test_mode_i Y=n632
+XU689 MXI2X4 $PINS A=ZCTSNET_7 B=n622 S0=test_mode_i Y=n632
 XU690 INVXL $PINS A=cts1 Y=n625
-XU691 INVXL $PINS A=HFSNET_14 Y=n624
+XU691 INVXL $PINS A=HFSNET_13 Y=n624
 XU692 MXI2XL $PINS A=n625 B=n624 S0=test_mode_i Y=n634
-*.CALIBRE v2lvs warning: in source_pg.v line 3016, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit MXI2XL.
-*.CALIBRE v2lvs warning: in source_pg.v line 3016, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit MXI2XL.
-XZCTSINV_12_302 INVX4 $PINS A=srm_reset_i Y=ZCTSNET_11
+*.CALIBRE v2lvs warning: in source_pg.v line 3011, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit MXI2XL.
+*.CALIBRE v2lvs warning: in source_pg.v line 3011, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit MXI2XL.
+XZCTSINV_12_301 INVX4 $PINS A=srm_reset_i Y=ZCTSNET_10
 XU694 INVXL $PINS A=test_clk_i Y=n626
-XU695 MXI2X4 $PINS A=ZCTSNET_11 B=n626 S0=test_mode_i Y=n637
+XU695 MXI2X2 $PINS A=ZCTSNET_10 B=n626 S0=test_mode_i Y=n637
+*.CALIBRE v2lvs warning: in source_pg.v line 3016, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit MXI2X2.
+*.CALIBRE v2lvs warning: in source_pg.v line 3016, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit MXI2X2.
+XHOLD_ECO_1 DLY3X1 $PINS A=n346 Y=HOLD_ECO_NET_1
+XHOLD_ECO_2 DLY3X1 $PINS A=cmp_done_i Y=HOLD_ECO_NET_2
+XHOLD_ECO_3 DLY3X1 $PINS A=trial_done_i Y=HOLD_ECO_NET_3
+XHOLD_ECO_4 DLY3X1 $PINS A=trial_fail_i Y=HOLD_ECO_NET_4
+XHOLD_ECO_5 DLY3X1 $PINS A=cmd_toggle_i Y=HOLD_ECO_NET_5
+XHOLD_ECO_6 DLY1X1 $PINS A=N130 Y=HOLD_ECO_NET_6
+*.CALIBRE v2lvs warning: in source_pg.v line 3028, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit DLY1X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 3028, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit DLY1X1.
+XHOLD_ECO_7 DLY2X1 $PINS A=n566 Y=HOLD_ECO_NET_7
+*.CALIBRE v2lvs warning: in source_pg.v line 3030, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit DLY2X1.
+*.CALIBRE v2lvs warning: in source_pg.v line 3030, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit DLY2X1.
+XHOLD_ECO_8 DLY2X1 $PINS A=n576 Y=HOLD_ECO_NET_8
+XHOLD_ECO_9 DLY2X1 $PINS A=n577 Y=HOLD_ECO_NET_9
+XHOLD_ECO_10 DLY2X1 $PINS A=n578 Y=HOLD_ECO_NET_10
+XHOLD_ECO_11 DLY2X1 $PINS A=n579 Y=HOLD_ECO_NET_11
+XHOLD_ECO_12 DLY2X1 $PINS A=n580 Y=HOLD_ECO_NET_12
+XHOLD_ECO_13 DLY2X1 $PINS A=n581 Y=HOLD_ECO_NET_13
+XHOLD_ECO_14 DLY2X1 $PINS A=n582 Y=HOLD_ECO_NET_14
+XHOLD_ECO_15 DLY2X1 $PINS A=n583 Y=HOLD_ECO_NET_15
+XHOLD_ECO_16 DLY2X1 $PINS A=n584 Y=HOLD_ECO_NET_16
+XHOLD_ECO_17 DLY2X1 $PINS A=n585 Y=HOLD_ECO_NET_17
+XHOLD_ECO_18 DLY2X1 $PINS A=n567 Y=HOLD_ECO_NET_18
+XHOLD_ECO_19 DLY2X1 $PINS A=n568 Y=HOLD_ECO_NET_19
+XHOLD_ECO_20 DLY2X1 $PINS A=n569 Y=HOLD_ECO_NET_20
+XHOLD_ECO_21 DLY2X1 $PINS A=n570 Y=HOLD_ECO_NET_21
+XHOLD_ECO_22 DLY2X1 $PINS A=n571 Y=HOLD_ECO_NET_22
+XHOLD_ECO_23 DLY2X1 $PINS A=n572 Y=HOLD_ECO_NET_23
+XHOLD_ECO_24 DLY2X1 $PINS A=n573 Y=HOLD_ECO_NET_24
+XHOLD_ECO_25 DLY2X1 $PINS A=n574 Y=HOLD_ECO_NET_25
+XHOLD_ECO_26 DLY2X1 $PINS A=n575 Y=HOLD_ECO_NET_26
+XHOLD_ECO_27 DLY3X1 $PINS A=n591 Y=HOLD_ECO_NET_27
+XHOLD_ECO_28 DLY3X1 $PINS A=n590 Y=HOLD_ECO_NET_28
+XHOLD_ECO_29 DLY3X1 $PINS A=n589 Y=HOLD_ECO_NET_29
+XHOLD_ECO_30 DLY2X1 $PINS A=n588 Y=HOLD_ECO_NET_30
+XHOLD_ECO_31 DLY3X1 $PINS A=n587 Y=HOLD_ECO_NET_31
+XHOLD_ECO_32 DLY3X1 $PINS A=n586 Y=HOLD_ECO_NET_32
+XHOLD_ECO_33 DLY3X1 $PINS A=n348 Y=HOLD_ECO_NET_33
+XHOLD_ECO_34 DLY3X1 $PINS A=n347 Y=HOLD_ECO_NET_34
+XHOLD_ECO_36 DLY2X1 $PINS A=n336 Y=HOLD_ECO_NET_36
 XU345_Y_bdp0 CLKBUFX2 $PINS A=n141 Y=cts0
-*.CALIBRE v2lvs warning: in source_pg.v line 3023, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit CLKBUFX2.
-*.CALIBRE v2lvs warning: in source_pg.v line 3023, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit CLKBUFX2.
-XU409_Y_bdp1 CLKBUFX2 $PINS A=ZCTSNET_12 Y=cts1
+*.CALIBRE v2lvs warning: in source_pg.v line 3088, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit CLKBUFX2.
+*.CALIBRE v2lvs warning: in source_pg.v line 3088, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit CLKBUFX2.
+XU409_Y_bdp1 CLKBUFX2 $PINS A=ZCTSNET_11 Y=cts1
 Xwith_ala.u_ala_owner_o_bdp2 CLKBUFX2 $PINS A=cts2 Y=ala_owner_o
 Xsar_set19_i_bip3 CLKBUFX2 $PINS A=sar_set19_i Y=cts3
 Xsrm_reset_i_bip4 CLKBUFX2 $PINS A=srm_reset_i Y=cts4
-XZCTSBUF_202_290 CLKBUFX8 $PINS A=n632 Y=ZCTSNET_0
-*.CALIBRE v2lvs warning: in source_pg.v line 3033, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit CLKBUFX8.
-*.CALIBRE v2lvs warning: in source_pg.v line 3033, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit CLKBUFX8.
-XZCTSBUF_6999_291 BUFX16 $PINS A=ZCTSNET_7 Y=ZCTSNET_1
-XZCTSBUF_4510_293 BUFX12 $PINS A=ZCTSNET_7 Y=ZCTSNET_2
-*.CALIBRE v2lvs warning: in source_pg.v line 3037, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit BUFX12.
-*.CALIBRE v2lvs warning: in source_pg.v line 3037, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit BUFX12.
-XHFSINV_975_1061 INVX4 $PINS A=HFSNET_17 Y=HFSNET_13
-XZCTSBUF_14153_295 BUFX8 $PINS A=ZCTSNET_7 Y=ZCTSNET_4
-*.CALIBRE v2lvs warning: in source_pg.v line 3041, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit BUFX8.
-*.CALIBRE v2lvs warning: in source_pg.v line 3041, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit BUFX8.
-XZCTSBUF_11033_296 BUFX16 $PINS A=ZCTSNET_7 Y=ZCTSNET_5
-XZCTSBUF_12888_297 BUFX16 $PINS A=ZCTSNET_7 Y=ZCTSNET_6
-XZCTSBUF_15115_298 BUFX12 $PINS A=n630 Y=ZCTSNET_7
-XHFSINV_486_1062 INVX4 $PINS A=HFSNET_17 Y=HFSNET_14
-XHFSINV_314_1063 INVX4 $PINS A=HFSNET_17 Y=HFSNET_15
-XHFSINV_679_1064 CLKINVX4 $PINS A=HFSNET_17 Y=HFSNET_16
-*.CALIBRE v2lvs warning: in source_pg.v line 3053, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit CLKINVX4.
-*.CALIBRE v2lvs warning: in source_pg.v line 3053, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit CLKINVX4.
-XHFSINV_1213_1065 INVX2 $PINS A=rst_ni Y=HFSNET_17
-*.CALIBRE v2lvs warning: in source_pg.v line 3055, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit INVX2.
-*.CALIBRE v2lvs warning: in source_pg.v line 3055, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit INVX2.
-XHFSINV_2673_1067 INVXL $PINS A=HFSNET_19 Y=HFSNET_18
-XHFSINV_2694_1068 INVXL $PINS A=scan_en Y=HFSNET_19
-XHFSINV_558_1069 INVX1 $PINS A=HFSNET_26 Y=HFSNET_20
-XHFSINV_331_1071 CLKINVX1 $PINS A=HFSNET_26 Y=HFSNET_21
-*.CALIBRE v2lvs warning: in source_pg.v line 3063, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit CLKINVX1.
-*.CALIBRE v2lvs warning: in source_pg.v line 3063, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit CLKINVX1.
-XHFSINV_1531_1072 CLKINVX1 $PINS A=HFSNET_26 Y=HFSNET_22
-XHFSINV_1080_1073 CLKINVX1 $PINS A=HFSNET_26 Y=HFSNET_23
-XHFSINV_905_1075 CLKINVX1 $PINS A=HFSNET_26 Y=HFSNET_24
-XHFSINV_1798_1076 INVX1 $PINS A=HFSNET_26 Y=HFSNET_25
-XHFSINV_2473_1077 INVXL $PINS A=scan_en Y=HFSNET_26
-XZBUF_508_inst_1081 BUFX2 $PINS A=cdc_sync_q[0] Y=ZBUF_508_0
-*.CALIBRE v2lvs warning: in source_pg.v line 3075, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit BUFX2.
-*.CALIBRE v2lvs warning: in source_pg.v line 3075, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit BUFX2.
-XZBUF_607_inst_1082 CLKBUFX2 $PINS A=n361 Y=ZBUF_607_0
+XZCTSBUF_206_290 CLKBUFX8 $PINS A=n632 Y=ZCTSNET_0
+*.CALIBRE v2lvs warning: in source_pg.v line 3098, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit CLKBUFX8.
+*.CALIBRE v2lvs warning: in source_pg.v line 3098, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit CLKBUFX8.
+XZCTSBUF_4833_291 BUFX16 $PINS A=ZCTSNET_6 Y=ZCTSNET_1
+*.CALIBRE v2lvs warning: in source_pg.v line 3100, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit BUFX16.
+*.CALIBRE v2lvs warning: in source_pg.v line 3100, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit BUFX16.
+XZCTSBUF_2589_292 BUFX8 $PINS A=ZCTSNET_6 Y=ZCTSNET_2
+*.CALIBRE v2lvs warning: in source_pg.v line 3102, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit BUFX8.
+*.CALIBRE v2lvs warning: in source_pg.v line 3102, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit BUFX8.
+XZCTSBUF_12931_294 BUFX16 $PINS A=ZCTSNET_6 Y=ZCTSNET_3
+XZCTSBUF_10412_295 BUFX12 $PINS A=ZCTSNET_6 Y=ZCTSNET_4
+*.CALIBRE v2lvs warning: in source_pg.v line 3106, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit BUFX12.
+*.CALIBRE v2lvs warning: in source_pg.v line 3106, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit BUFX12.
+XZCTSBUF_8311_296 BUFX12 $PINS A=ZCTSNET_6 Y=ZCTSNET_5
+XZCTSBUF_14772_297 BUFX12 $PINS A=n630 Y=ZCTSNET_6
+XHFSINV_1062_1060 INVX4 $PINS A=HFSNET_16 Y=HFSNET_12
+XHFSINV_473_1061 INVX4 $PINS A=HFSNET_16 Y=HFSNET_13
+XHFSINV_637_1062 INVX4 $PINS A=HFSNET_16 Y=HFSNET_14
+XHFSINV_270_1063 INVX4 $PINS A=HFSNET_16 Y=HFSNET_15
+XHFSINV_1270_1064 INVX2 $PINS A=rst_ni Y=HFSNET_16
+*.CALIBRE v2lvs warning: in source_pg.v line 3120, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit INVX2.
+*.CALIBRE v2lvs warning: in source_pg.v line 3120, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit INVX2.
+XHFSBUF_467_1065 BUFX1 $PINS A=HFSNET_19 Y=HFSNET_17
+XHFSBUF_325_1066 BUFX1 $PINS A=HFSNET_19 Y=HFSNET_18
+XHFSINV_646_1067 CLKINVX1 $PINS A=HFSNET_25 Y=HFSNET_19
+*.CALIBRE v2lvs warning: in source_pg.v line 3126, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit CLKINVX1.
+*.CALIBRE v2lvs warning: in source_pg.v line 3126, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit CLKINVX1.
+XHFSINV_977_1068 INVX1 $PINS A=HFSNET_25 Y=HFSNET_20
+XHFSINV_1776_1069 CLKINVX2 $PINS A=HFSNET_25 Y=HFSNET_21
+XHFSINV_1120_1070 CLKINVX1 $PINS A=HFSNET_25 Y=HFSNET_22
+XHFSINV_1394_1072 INVX1 $PINS A=HFSNET_25 Y=HFSNET_23
+XHFSINV_835_1073 INVX1 $PINS A=HFSNET_25 Y=HFSNET_24
+XHFSINV_3005_1074 INVXL $PINS A=scan_en Y=HFSNET_25
+XZBUF_429_inst_1079 BUFX2 $PINS A=cdc_sync_q[0] Y=ZBUF_429_0
+*.CALIBRE v2lvs warning: in source_pg.v line 3140, Verilog assignment .VDD(VDD) is missing the port VDD in the subcircuit BUFX2.
+*.CALIBRE v2lvs warning: in source_pg.v line 3140, Verilog assignment .VSS(VSS) is missing the port VSS in the subcircuit BUFX2.
+XZBUF_674_inst_1080 CLKBUFX2 $PINS A=n361 Y=ZBUF_674_0
 .ENDS
 .GLOBAL VDD
 .GLOBAL VSS

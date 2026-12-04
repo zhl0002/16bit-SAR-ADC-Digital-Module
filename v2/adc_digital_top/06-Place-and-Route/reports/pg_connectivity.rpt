@@ -7,7 +7,7 @@
   **************(main network)***********
     Number of wires: 49
     Number of vias: 825
-    Number of std cells: 3505
+    Number of std cells: 3625
     Number of hard macros: 0
     Number of I/O pads: 0
     Number of terminals: 1
@@ -67,9 +67,9 @@
   Number of disjoint networks: 1
 
   **************(main network)***********
-    Number of wires: 45
-    Number of vias: 700
-    Number of std cells: 3505
+    Number of wires: 48
+    Number of vias: 823
+    Number of std cells: 3625
     Number of hard macros: 0
     Number of I/O pads: 0
     Number of terminals: 1

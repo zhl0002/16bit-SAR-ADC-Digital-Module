@@ -2,15 +2,15 @@
 Report : report_utilization
 Design : adc_digital_top
 Version: V-2023.12-SP5
-Date   : Fri Dec  4 00:03:21 2026
+Date   : Fri Dec  4 00:47:45 2026
 ****************************************
-Utilization Ratio:			0.6131
+Utilization Ratio:			0.6068
 Utilization options:
  - Area calculation based on:		site_row of block adc_digital_top
  - Categories of objects excluded:	hard_macros macro_keepouts soft_macros io_cells hard_blockages 
-Total Area:				64199.5200
-Total Capacity Area:			64199.5200
-Total Area of cells:			39357.9648
+Total Area:				65992.4496
+Total Capacity Area:			65992.4496
+Total Area of cells:			40046.5296
 Area of excluded objects:
  - hard_macros         :		0.0000
  - macro_keepouts      :		0.0000
@@ -21,6 +21,6 @@ Total Area of excluded objects:		0.0000
 Ratio of excluded objects:		0.0000
 
 Utilization of site-rows with:
- - Site 'unit':				0.6131
+ - Site 'unit':				0.6068
 
-0.6131
+0.6068

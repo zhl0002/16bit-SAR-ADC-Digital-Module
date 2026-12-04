@@ -6,7 +6,7 @@ Report : timing
         -report_by design
 Design : adc_digital_top
 Version: V-2023.12-SP5
-Date   : Fri Dec  4 00:03:21 2026
+Date   : Fri Dec  4 00:47:46 2026
 ****************************************
 
   Startpoint: tx_remaining_q_reg[0] (rising edge-triggered flip-flop clocked by dig_clk)
@@ -20,80 +20,36 @@ Date   : Fri Dec  4 00:03:21 2026
   Point                                             Incr        Path  
   ----------------------------------------------------------------------------
   clock dig_clk (rise edge)                        0.0000      0.0000
-  clock network delay (propagated)                 0.4747      0.4747
+  clock network delay (propagated)                 0.4573      0.4573
 
-  tx_remaining_q_reg[0]/CK (SDFFRHQXL)             0.0000      0.4747 r
-  tx_remaining_q_reg[0]/Q (SDFFRHQXL)              0.3862      0.8609 f
-  U664/Y (NOR2X1)                                  0.1659      1.0268 r
-  U363/Y (CLKINVX2)                                0.6236      1.6504 f
-  U663/Y (OR2X1)                                   0.4140      2.0644 f
-  U659/Y (NOR2BX1)                                 1.3545      3.4189 r
-  U368/Y (INVX1)                                  -0.0243      3.3946 f
-  U365/Y (INVX1)                                   0.6273      4.0219 r
-  U658/Y (NOR2X2)                                  0.5023      4.5242 f
-  U362/Y (INVX1)                                   0.1269      4.6511 r
-  U361/Y (INVX1)                                   0.4723      5.1234 f
-  U569/Y (AOI22X1)                                 0.2341      5.3575 r
-  U568/Y (INVX1)                                   0.0462      5.4038 f
-  U567/Y (AOI221X1)                                0.1365      5.5403 r
-  U566/Y (INVX1)                                   0.0434      5.5837 f
-  tx_words_q_reg[19]/D (SDFFRHQXL)                 0.0001      5.5838 f
-  data arrival time                                            5.5838
-
-  clock dig_clk (rise edge)                       10.0000     10.0000
-  clock network delay (propagated)                 0.3341     10.3341
-  tx_words_q_reg[19]/CK (SDFFRHQXL)                0.0000     10.3341 r
-  library setup time                              -0.2580     10.0761
-  data required time                                          10.0761
-  ----------------------------------------------------------------------------
-  data required time                                          10.0761
-  data arrival time                                           -5.5838
-  ----------------------------------------------------------------------------
-  slack (MET)                                                  4.4923
-
-
-
-  Startpoint: tx_remaining_q_reg[0] (rising edge-triggered flip-flop clocked by dig_clk)
-  Endpoint: tx_words_q_reg[35] (rising edge-triggered flip-flop clocked by dig_clk)
-  Mode: func_trial
-  Corner: typ_trial
-  Scenario: func_typ_trial
-  Path Group: dig_clk
-  Path Type: max
-
-  Point                                             Incr        Path  
-  ----------------------------------------------------------------------------
-  clock dig_clk (rise edge)                        0.0000      0.0000
-  clock network delay (propagated)                 0.4747      0.4747
-
-  tx_remaining_q_reg[0]/CK (SDFFRHQXL)             0.0000      0.4747 r
-  tx_remaining_q_reg[0]/Q (SDFFRHQXL)              0.3862      0.8609 f
-  U664/Y (NOR2X1)                                  0.1659      1.0268 r
-  U363/Y (CLKINVX2)                                0.6236      1.6504 f
-  U663/Y (OR2X1)                                   0.4140      2.0644 f
-  U659/Y (NOR2BX1)                                 1.3545      3.4189 r
-  U368/Y (INVX1)                                  -0.0243      3.3946 f
-  U365/Y (INVX1)                                   0.6273      4.0219 r
-  U658/Y (NOR2X2)                                  0.5023      4.5242 f
-  U362/Y (INVX1)                                   0.1269      4.6511 r
-  U361/Y (INVX1)                                   0.4723      5.1234 f
-  U573/Y (AOI22X1)                                 0.2753      5.3987 r
-  U572/Y (INVX1)                                   0.0430      5.4417 f
-  U571/Y (AOI221X1)                                0.1579      5.5996 r
-  U570/Y (INVX1)                                   0.0585      5.6581 f
-  tx_words_q_reg[35]/D (SDFFRHQXL)                 0.0002      5.6584 f
-  data arrival time                                            5.6584
+  tx_remaining_q_reg[0]/CK (SDFFRHQXL)             0.0000      0.4573 r
+  tx_remaining_q_reg[0]/Q (SDFFRHQXL)              0.4019      0.8592 f
+  U664/Y (NOR2X1)                                  0.1698      1.0290 r
+  U363/Y (CLKINVX2)                                0.6513      1.6803 f
+  U663/Y (OR2X1)                                   0.4050      2.0853 f
+  U659/Y (NOR2BX1)                                 1.3862      3.4715 r
+  U368/Y (INVX1)                                  -0.0116      3.4599 f
+  U365/Y (INVX1)                                   0.6172      4.0770 r
+  U658/Y (NOR2X1)                                  0.7778      4.8548 f
+  U362/Y (INVX1)                                   0.1725      5.0273 r
+  U361/Y (INVX1)                                   0.4687      5.4960 f
+  U569/Y (AOI22X1)                                 0.2496      5.7455 r
+  U568/Y (INVX1)                                   0.0535      5.7990 f
+  U567/Y (AOI221X1)                                0.1560      5.9551 r
+  U566/Y (INVX1)                                   0.0495      6.0046 f
+  tx_words_q_reg[19]/D (SDFFRHQXL)                 0.0001      6.0047 f
+  data arrival time                                            6.0047
 
   clock dig_clk (rise edge)                       10.0000     10.0000
-  clock network delay (propagated)                 0.4749     10.4749
-  tx_words_q_reg[35]/CK (SDFFRHQXL)                0.0000     10.4749 r
-  library setup time                              -0.2626     10.2123
-  data required time                                          10.2123
+  clock network delay (propagated)                 0.4567     10.4567
+  tx_words_q_reg[19]/CK (SDFFRHQXL)                0.0000     10.4567 r
+  library setup time                              -0.2608     10.1959
+  data required time                                          10.1959
   ----------------------------------------------------------------------------
-  data required time                                          10.2123
-  data arrival time                                           -5.6584
+  data required time                                          10.1959
+  data arrival time                                           -6.0047
   ----------------------------------------------------------------------------
-  slack (MET)                                                  4.5540
+  slack (MET)                                                  4.1912
 
 
 
@@ -108,41 +64,41 @@ Date   : Fri Dec  4 00:03:21 2026
   Point                                             Incr        Path  
   ----------------------------------------------------------------------------
   clock dig_clk (rise edge)                        0.0000      0.0000
-  clock network delay (propagated)                 0.4747      0.4747
+  clock network delay (propagated)                 0.4573      0.4573
 
-  tx_remaining_q_reg[0]/CK (SDFFRHQXL)             0.0000      0.4747 r
-  tx_remaining_q_reg[0]/Q (SDFFRHQXL)              0.3862      0.8609 f
-  U664/Y (NOR2X1)                                  0.1659      1.0268 r
-  U363/Y (CLKINVX2)                                0.6236      1.6504 f
-  U663/Y (OR2X1)                                   0.4140      2.0644 f
-  U659/Y (NOR2BX1)                                 1.3545      3.4189 r
-  U368/Y (INVX1)                                  -0.0243      3.3946 f
-  U365/Y (INVX1)                                   0.6273      4.0219 r
-  U658/Y (NOR2X2)                                  0.5023      4.5242 f
-  U362/Y (INVX1)                                   0.1269      4.6511 r
-  U361/Y (INVX1)                                   0.4723      5.1234 f
-  U657/Y (AOI22X1)                                 0.2583      5.3818 r
-  U656/Y (INVX1)                                   0.0477      5.4295 f
-  U655/Y (AOI221X1)                                0.1315      5.5610 r
-  U654/Y (INVX1)                                   0.0641      5.6251 f
-  tx_words_q_reg[45]/D (SDFFRHQXL)                 0.0003      5.6253 f
-  data arrival time                                            5.6253
+  tx_remaining_q_reg[0]/CK (SDFFRHQXL)             0.0000      0.4573 r
+  tx_remaining_q_reg[0]/Q (SDFFRHQXL)              0.4019      0.8592 f
+  U664/Y (NOR2X1)                                  0.1698      1.0290 r
+  U363/Y (CLKINVX2)                                0.6513      1.6803 f
+  U663/Y (OR2X1)                                   0.4050      2.0853 f
+  U659/Y (NOR2BX1)                                 1.3862      3.4715 r
+  U368/Y (INVX1)                                  -0.0116      3.4599 f
+  U365/Y (INVX1)                                   0.6172      4.0770 r
+  U658/Y (NOR2X1)                                  0.7778      4.8548 f
+  U362/Y (INVX1)                                   0.1725      5.0273 r
+  U361/Y (INVX1)                                   0.4687      5.4960 f
+  U657/Y (AOI22X1)                                 0.2473      5.7433 r
+  U656/Y (INVX1)                                   0.0444      5.7877 f
+  U655/Y (AOI221X1)                                0.1482      5.9359 r
+  U654/Y (INVX1)                                   0.0571      5.9929 f
+  tx_words_q_reg[45]/D (SDFFRHQXL)                 0.0001      5.9931 f
+  data arrival time                                            5.9931
 
   clock dig_clk (rise edge)                       10.0000     10.0000
-  clock network delay (propagated)                 0.4734     10.4734
-  tx_words_q_reg[45]/CK (SDFFRHQXL)                0.0000     10.4734 r
-  library setup time                              -0.2628     10.2107
-  data required time                                          10.2107
+  clock network delay (propagated)                 0.4512     10.4512
+  tx_words_q_reg[45]/CK (SDFFRHQXL)                0.0000     10.4512 r
+  library setup time                              -0.2620     10.1892
+  data required time                                          10.1892
   ----------------------------------------------------------------------------
-  data required time                                          10.2107
-  data arrival time                                           -5.6253
+  data required time                                          10.1892
+  data arrival time                                           -5.9931
   ----------------------------------------------------------------------------
-  slack (MET)                                                  4.5853
+  slack (MET)                                                  4.1961
 
 
 
   Startpoint: tx_remaining_q_reg[0] (rising edge-triggered flip-flop clocked by dig_clk)
-  Endpoint: tx_words_q_reg[24] (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: tx_words_q_reg[35] (rising edge-triggered flip-flop clocked by dig_clk)
   Mode: func_trial
   Corner: typ_trial
   Scenario: func_typ_trial
@@ -152,36 +108,36 @@ Date   : Fri Dec  4 00:03:21 2026
   Point                                             Incr        Path  
   ----------------------------------------------------------------------------
   clock dig_clk (rise edge)                        0.0000      0.0000
-  clock network delay (propagated)                 0.4747      0.4747
+  clock network delay (propagated)                 0.4573      0.4573
 
-  tx_remaining_q_reg[0]/CK (SDFFRHQXL)             0.0000      0.4747 r
-  tx_remaining_q_reg[0]/Q (SDFFRHQXL)              0.3862      0.8609 f
-  U664/Y (NOR2X1)                                  0.1659      1.0268 r
-  U363/Y (CLKINVX2)                                0.6236      1.6504 f
-  U663/Y (OR2X1)                                   0.4140      2.0644 f
-  U659/Y (NOR2BX1)                                 1.3545      3.4189 r
-  U368/Y (INVX1)                                  -0.0243      3.3946 f
-  U365/Y (INVX1)                                   0.6273      4.0219 r
-  U658/Y (NOR2X2)                                  0.5023      4.5242 f
-  U362/Y (INVX1)                                   0.1269      4.6511 r
-  U361/Y (INVX1)                                   0.4723      5.1234 f
-  U593/Y (AOI22X1)                                 0.2333      5.3567 r
-  U592/Y (INVX1)                                   0.0492      5.4059 f
-  U591/Y (AOI221X1)                                0.1560      5.5619 r
-  U590/Y (INVX1)                                   0.0377      5.5996 f
-  tx_words_q_reg[24]/D (SDFFRHQXL)                 0.0001      5.5996 f
-  data arrival time                                            5.5996
+  tx_remaining_q_reg[0]/CK (SDFFRHQXL)             0.0000      0.4573 r
+  tx_remaining_q_reg[0]/Q (SDFFRHQXL)              0.4019      0.8592 f
+  U664/Y (NOR2X1)                                  0.1698      1.0290 r
+  U363/Y (CLKINVX2)                                0.6513      1.6803 f
+  U663/Y (OR2X1)                                   0.4050      2.0853 f
+  U659/Y (NOR2BX1)                                 1.3862      3.4715 r
+  U368/Y (INVX1)                                  -0.0116      3.4599 f
+  U365/Y (INVX1)                                   0.6172      4.0770 r
+  U658/Y (NOR2X1)                                  0.7778      4.8548 f
+  U362/Y (INVX1)                                   0.1725      5.0273 r
+  U361/Y (INVX1)                                   0.4687      5.4960 f
+  U573/Y (AOI22X1)                                 0.2562      5.7522 r
+  U572/Y (INVX1)                                   0.0592      5.8114 f
+  U571/Y (AOI221X1)                                0.1312      5.9425 r
+  U570/Y (INVX1)                                   0.0430      5.9856 f
+  tx_words_q_reg[35]/D (SDFFRHQXL)                 0.0002      5.9858 f
+  data arrival time                                            5.9858
 
   clock dig_clk (rise edge)                       10.0000     10.0000
-  clock network delay (propagated)                 0.4651     10.4651
-  tx_words_q_reg[24]/CK (SDFFRHQXL)                0.0000     10.4651 r
-  library setup time                              -0.2595     10.2057
-  data required time                                          10.2057
+  clock network delay (propagated)                 0.4571     10.4571
+  tx_words_q_reg[35]/CK (SDFFRHQXL)                0.0000     10.4571 r
+  library setup time                              -0.2591     10.1980
+  data required time                                          10.1980
   ----------------------------------------------------------------------------
-  data required time                                          10.2057
-  data arrival time                                           -5.5996
+  data required time                                          10.1980
+  data arrival time                                           -5.9858
   ----------------------------------------------------------------------------
-  slack (MET)                                                  4.6060
+  slack (MET)                                                  4.2122
 
 
 
@@ -196,36 +152,80 @@ Date   : Fri Dec  4 00:03:21 2026
   Point                                             Incr        Path  
   ----------------------------------------------------------------------------
   clock dig_clk (rise edge)                        0.0000      0.0000
-  clock network delay (propagated)                 0.4747      0.4747
+  clock network delay (propagated)                 0.4573      0.4573
 
-  tx_remaining_q_reg[0]/CK (SDFFRHQXL)             0.0000      0.4747 r
-  tx_remaining_q_reg[0]/Q (SDFFRHQXL)              0.3862      0.8609 f
-  U664/Y (NOR2X1)                                  0.1659      1.0268 r
-  U363/Y (CLKINVX2)                                0.6236      1.6504 f
-  U663/Y (OR2X1)                                   0.4140      2.0644 f
-  U659/Y (NOR2BX1)                                 1.3545      3.4189 r
-  U368/Y (INVX1)                                  -0.0243      3.3946 f
-  U365/Y (INVX1)                                   0.6273      4.0219 r
-  U658/Y (NOR2X2)                                  0.5023      4.5242 f
-  U362/Y (INVX1)                                   0.1269      4.6511 r
-  U361/Y (INVX1)                                   0.4723      5.1234 f
-  U581/Y (AOI22X1)                                 0.2275      5.3509 r
-  U580/Y (INVX1)                                   0.0477      5.3986 f
-  U579/Y (AOI221X1)                                0.1630      5.5616 r
-  U578/Y (INVX1)                                   0.0354      5.5970 f
-  tx_words_q_reg[21]/D (SDFFRHQXL)                 0.0000      5.5970 f
-  data arrival time                                            5.5970
+  tx_remaining_q_reg[0]/CK (SDFFRHQXL)             0.0000      0.4573 r
+  tx_remaining_q_reg[0]/Q (SDFFRHQXL)              0.4019      0.8592 f
+  U664/Y (NOR2X1)                                  0.1698      1.0290 r
+  U363/Y (CLKINVX2)                                0.6513      1.6803 f
+  U663/Y (OR2X1)                                   0.4050      2.0853 f
+  U659/Y (NOR2BX1)                                 1.3862      3.4715 r
+  U368/Y (INVX1)                                  -0.0116      3.4599 f
+  U365/Y (INVX1)                                   0.6172      4.0770 r
+  U658/Y (NOR2X1)                                  0.7778      4.8548 f
+  U362/Y (INVX1)                                   0.1725      5.0273 r
+  U361/Y (INVX1)                                   0.4687      5.4960 f
+  U581/Y (AOI22X1)                                 0.2488      5.7448 r
+  U580/Y (INVX1)                                   0.0466      5.7914 f
+  U579/Y (AOI221X1)                                0.1366      5.9281 r
+  U578/Y (INVX1)                                   0.0488      5.9768 f
+  tx_words_q_reg[21]/D (SDFFRHQXL)                 0.0001      5.9770 f
+  data arrival time                                            5.9770
 
   clock dig_clk (rise edge)                       10.0000     10.0000
-  clock network delay (propagated)                 0.4724     10.4724
-  tx_words_q_reg[21]/CK (SDFFRHQXL)                0.0000     10.4724 r
-  library setup time                              -0.2593     10.2131
-  data required time                                          10.2131
+  clock network delay (propagated)                 0.4571     10.4571
+  tx_words_q_reg[21]/CK (SDFFRHQXL)                0.0000     10.4571 r
+  library setup time                              -0.2602     10.1969
+  data required time                                          10.1969
   ----------------------------------------------------------------------------
-  data required time                                          10.2131
-  data arrival time                                           -5.5970
+  data required time                                          10.1969
+  data arrival time                                           -5.9770
   ----------------------------------------------------------------------------
-  slack (MET)                                                  4.6161
+  slack (MET)                                                  4.2199
+
+
+
+  Startpoint: tx_remaining_q_reg[0] (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: tx_words_q_reg[24] (rising edge-triggered flip-flop clocked by dig_clk)
+  Mode: func_trial
+  Corner: typ_trial
+  Scenario: func_typ_trial
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                             Incr        Path  
+  ----------------------------------------------------------------------------
+  clock dig_clk (rise edge)                        0.0000      0.0000
+  clock network delay (propagated)                 0.4573      0.4573
+
+  tx_remaining_q_reg[0]/CK (SDFFRHQXL)             0.0000      0.4573 r
+  tx_remaining_q_reg[0]/Q (SDFFRHQXL)              0.4019      0.8592 f
+  U664/Y (NOR2X1)                                  0.1698      1.0290 r
+  U363/Y (CLKINVX2)                                0.6513      1.6803 f
+  U663/Y (OR2X1)                                   0.4050      2.0853 f
+  U659/Y (NOR2BX1)                                 1.3862      3.4715 r
+  U368/Y (INVX1)                                  -0.0116      3.4599 f
+  U365/Y (INVX1)                                   0.6172      4.0770 r
+  U658/Y (NOR2X1)                                  0.7778      4.8548 f
+  U362/Y (INVX1)                                   0.1725      5.0273 r
+  U361/Y (INVX1)                                   0.4687      5.4960 f
+  U593/Y (AOI22X1)                                 0.2358      5.7318 r
+  U592/Y (INVX1)                                   0.0448      5.7766 f
+  U591/Y (AOI221X1)                                0.1309      5.9074 r
+  U590/Y (INVX1)                                   0.0404      5.9478 f
+  tx_words_q_reg[24]/D (SDFFRHQXL)                 0.0001      5.9479 f
+  data arrival time                                            5.9479
+
+  clock dig_clk (rise edge)                       10.0000     10.0000
+  clock network delay (propagated)                 0.4623     10.4623
+  tx_words_q_reg[24]/CK (SDFFRHQXL)                0.0000     10.4623 r
+  library setup time                              -0.2587     10.2036
+  data required time                                          10.2036
+  ----------------------------------------------------------------------------
+  data required time                                          10.2036
+  data arrival time                                           -5.9479
+  ----------------------------------------------------------------------------
+  slack (MET)                                                  4.2557
 
 
 1

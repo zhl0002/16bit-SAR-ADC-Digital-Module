@@ -1,11 +1,10 @@
-# ADC 数字顶层版图交接
+# 最终版图交接
 
 | 文件 | 用途 |
 | --- | --- |
-| [DEF](layout/adc_digital_top_routed.def) | 版图边界、实例、端口和布线，同本地工艺库配套。 |
-| [1 nm 顶层 GDS](layout/adc_digital_top_routed_1nm_top_only.gds) | 保留项目顶层结构及外部引用。按 [GDS 结构清单](gds_scope.txt)补齐本地标准单元版图后，可进行完整验证。 |
-| [布线后网表](netlist/adc_digital_top_routed.v) | 门级比对与 STA。 |
-| [带电源网表](netlist/adc_digital_top_routed_pg.v) | 生成 LVS 的 CDL 与核对供电。 |
-| [SHA-256](SHA256SUMS) | 在本目录核对交付物内容。 |
+| [DEF](layout/adc_digital_top_routed.def) | 276.74 × 277.04 µm 模块、端口、实例和互连，使用本地工艺库读取。 |
+| [1 nm 顶层 GDS](layout/adc_digital_top_routed_1nm_top_only.gds) | 定义一个项目顶层结构，保留 92 种外部引用。完整物理验证前需补齐本地标准单元版图。 |
+| [逻辑网表](netlist/adc_digital_top_routed.v) · [带电源网表](netlist/adc_digital_top_routed_pg.v) | 供 STA、形式等价和生成 LVS 参考。 |
+| [库引用范围](gds_scope.txt) · [SHA-256](SHA256SUMS) | 检查结构范围及交付物内容。 |
 
-GDS 中定义了一个 `adc_digital_top` 结构，外部单元引用类型共 88 种。GDS 结构检查由[导出脚本](../scripts/export_top_only_gds.py)执行。
+该版本包含 [36 个数据延时单元](../reports/hold_eco_cells.tsv)。下游 [LVS](../../07-DRC-and-LVS/)、[PEX](../../08-Parasitic-Extraction/) 和 [STA](../../09-Static-Timing-Analysis/) 均采用此版布局。
