@@ -9,8 +9,11 @@ proc synthesize {} {
     define_design_lib WORK -path work
     if {![analyze -format verilog "$project/RTL/${top}.v"]} {error "Analyze failed"}
     if {![elaborate $top -library WORK] || ![link]} {error "Elaborate or link failed"}
-    read_sdc "$project/DC/engineering_10ns.sdc"
+    source "$project/DC/engineering_10ns.sdc"
     if {[sizeof_collection [get_clocks -quiet dig_clk]] != 1} {error "dig_clk missing"}
+    if {[sizeof_collection $data_inputs] != [expr {[sizeof_collection [all_inputs]] - 2}]} {
+        error "Trial input constraints do not cover all functional data inputs"
+    }
     if {![compile -exact_map]} {error "Standard cell mapping failed"}
     set_svf -off
     redirect -file check_design.rpt {check_design}

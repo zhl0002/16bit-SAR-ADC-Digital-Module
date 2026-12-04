@@ -6,15 +6,14 @@ Report : timing
         -max_paths 5
 Design : cali_logic
 Version: W-2024.09-SP3
-Date   : Thu Dec  3 19:14:57 2026
+Date   : Thu Dec  3 19:21:23 2026
 ****************************************
 
 Operating Conditions: typical   Library: typical
 Wire Load Model Mode: top
 
-  Startpoint: state_q_reg[0]
-              (rising edge-triggered flip-flop clocked by dig_clk)
-  Endpoint: wait_q_reg[6]
+  Startpoint: cmp_done_i (input port clocked by dig_clk)
+  Endpoint: on_q_reg[19]
             (rising edge-triggered flip-flop clocked by dig_clk)
   Path Group: dig_clk
   Path Type: max
@@ -23,35 +22,69 @@ Wire Load Model Mode: top
   -----------------------------------------------------------
   clock dig_clk (rise edge)              0.0000     0.0000
   clock network delay (ideal)            0.0000     0.0000
-  state_q_reg[0]/CK (DFFRHQX1)           0.0000     0.0000 r
-  state_q_reg[0]/Q (DFFRHQX1)            0.3741     0.3741 r
-  U632/Y (INVX1)                         0.1119     0.4860 f
-  U631/Y (NOR3X1)                        0.1986     0.6846 r
-  U439/Y (INVX1)                         0.1114     0.7960 f
-  U634/Y (NOR2X1)                        0.2242     1.0202 r
-  U444/Y (INVX1)                         0.1337     1.1539 f
-  U422/Y (OAI21XL)                       0.2160     1.3699 r
-  U458/Y (NOR2X1)                        0.0541     1.4240 f
-  U457/Y (NOR4BX1)                       0.1642     1.5882 f
-  U459/Y (AOI2BB1X1)                     0.1416     1.7298 r
-  U655/Y (OAI2BB1X1)                     0.1157     1.8456 r
-  wait_q_reg[6]/D (DFFRHQX1)             0.0000     1.8456 r
-  data arrival time                                 1.8456
+  input external delay                   1.0000     1.0000 f
+  cmp_done_i (in)                        0.0000     1.0000 f
+  U631/Y (INVX1)                         0.1346     1.1346 r
+  U435/Y (NOR2X1)                        0.0976     1.2321 f
+  U439/Y (AOI211X1)                      0.1842     1.4163 r
+  U419/Y (OAI211X1)                      0.0660     1.4824 f
+  U418/Y (BUFX3)                         0.1648     1.6471 f
+  U417/Y (INVX1)                         0.1878     1.8350 r
+  U438/Y (OAI211X1)                      0.0941     1.9291 f
+  U437/Y (INVX1)                         0.0592     1.9883 r
+  U436/Y (OAI22X1)                       0.0634     2.0516 f
+  on_q_reg[19]/D (DFFRHQX1)              0.0000     2.0516 f
+  data arrival time                                 2.0516
 
   clock dig_clk (rise edge)             10.0000    10.0000
   clock network delay (ideal)            0.0000    10.0000
-  wait_q_reg[6]/CK (DFFRHQX1)            0.0000    10.0000 r
-  library setup time                    -0.1261     9.8739
-  data required time                                9.8739
+  on_q_reg[19]/CK (DFFRHQX1)             0.0000    10.0000 r
+  library setup time                    -0.2183     9.7817
+  data required time                                9.7817
   -----------------------------------------------------------
-  data required time                                9.8739
-  data arrival time                                -1.8456
+  data required time                                9.7817
+  data arrival time                                -2.0516
   -----------------------------------------------------------
-  slack (MET)                                       8.0283
+  slack (MET)                                       7.7301
 
 
-  Startpoint: state_q_reg[0]
-              (rising edge-triggered flip-flop clocked by dig_clk)
+  Startpoint: cmp_done_i (input port clocked by dig_clk)
+  Endpoint: on_q_reg[17]
+            (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (ideal)            0.0000     0.0000
+  input external delay                   1.0000     1.0000 f
+  cmp_done_i (in)                        0.0000     1.0000 f
+  U631/Y (INVX1)                         0.1346     1.1346 r
+  U435/Y (NOR2X1)                        0.0976     1.2321 f
+  U439/Y (AOI211X1)                      0.1842     1.4163 r
+  U419/Y (OAI211X1)                      0.0660     1.4824 f
+  U418/Y (BUFX3)                         0.1648     1.6471 f
+  U417/Y (INVX1)                         0.1878     1.8350 r
+  U442/Y (OAI211X1)                      0.0970     1.9320 f
+  U441/Y (INVX1)                         0.0613     1.9933 r
+  U440/Y (OAI22X1)                       0.0556     2.0489 f
+  on_q_reg[17]/D (DFFRHQX1)              0.0000     2.0489 f
+  data arrival time                                 2.0489
+
+  clock dig_clk (rise edge)             10.0000    10.0000
+  clock network delay (ideal)            0.0000    10.0000
+  on_q_reg[17]/CK (DFFRHQX1)             0.0000    10.0000 r
+  library setup time                    -0.2185     9.7815
+  data required time                                9.7815
+  -----------------------------------------------------------
+  data required time                                9.7815
+  data arrival time                                -2.0489
+  -----------------------------------------------------------
+  slack (MET)                                       7.7326
+
+
+  Startpoint: cmp_done_i (input port clocked by dig_clk)
   Endpoint: wait_q_reg[5]
             (rising edge-triggered flip-flop clocked by dig_clk)
   Path Group: dig_clk
@@ -61,35 +94,34 @@ Wire Load Model Mode: top
   -----------------------------------------------------------
   clock dig_clk (rise edge)              0.0000     0.0000
   clock network delay (ideal)            0.0000     0.0000
-  state_q_reg[0]/CK (DFFRHQX1)           0.0000     0.0000 r
-  state_q_reg[0]/Q (DFFRHQX1)            0.3741     0.3741 r
-  U632/Y (INVX1)                         0.1119     0.4860 f
-  U631/Y (NOR3X1)                        0.1986     0.6846 r
-  U439/Y (INVX1)                         0.1114     0.7960 f
-  U634/Y (NOR2X1)                        0.2242     1.0202 r
-  U444/Y (INVX1)                         0.1337     1.1539 f
-  U422/Y (OAI21XL)                       0.2160     1.3699 r
-  U458/Y (NOR2X1)                        0.0541     1.4240 f
-  U457/Y (NOR4BX1)                       0.1642     1.5882 f
-  U459/Y (AOI2BB1X1)                     0.1416     1.7298 r
-  U656/Y (OAI2BB1X1)                     0.1157     1.8456 r
-  wait_q_reg[5]/D (DFFRHQX1)             0.0000     1.8456 r
-  data arrival time                                 1.8456
+  input external delay                   1.0000     1.0000 f
+  cmp_done_i (in)                        0.0000     1.0000 f
+  U631/Y (INVX1)                         0.1346     1.1346 r
+  U435/Y (NOR2X1)                        0.0976     1.2321 f
+  U422/Y (INVX1)                         0.0831     1.3152 r
+  U650/Y (AOI21X1)                       0.0568     1.3720 f
+  U649/Y (AOI31X1)                       0.1119     1.4838 r
+  U648/Y (INVX1)                         0.0344     1.5183 f
+  U647/Y (AOI21X1)                       0.1094     1.6277 r
+  U646/Y (OAI211X1)                      0.0742     1.7019 f
+  U453/Y (AOI2BB1X1)                     0.1993     1.9011 f
+  U655/Y (OAI2BB1X1)                     0.1305     2.0316 f
+  wait_q_reg[5]/D (DFFRHQX1)             0.0000     2.0316 f
+  data arrival time                                 2.0316
 
   clock dig_clk (rise edge)             10.0000    10.0000
   clock network delay (ideal)            0.0000    10.0000
   wait_q_reg[5]/CK (DFFRHQX1)            0.0000    10.0000 r
-  library setup time                    -0.1261     9.8739
-  data required time                                9.8739
+  library setup time                    -0.2207     9.7793
+  data required time                                9.7793
   -----------------------------------------------------------
-  data required time                                9.8739
-  data arrival time                                -1.8456
+  data required time                                9.7793
+  data arrival time                                -2.0316
   -----------------------------------------------------------
-  slack (MET)                                       8.0283
+  slack (MET)                                       7.7477
 
 
-  Startpoint: state_q_reg[0]
-              (rising edge-triggered flip-flop clocked by dig_clk)
+  Startpoint: cmp_done_i (input port clocked by dig_clk)
   Endpoint: wait_q_reg[2]
             (rising edge-triggered flip-flop clocked by dig_clk)
   Path Group: dig_clk
@@ -99,73 +131,34 @@ Wire Load Model Mode: top
   -----------------------------------------------------------
   clock dig_clk (rise edge)              0.0000     0.0000
   clock network delay (ideal)            0.0000     0.0000
-  state_q_reg[0]/CK (DFFRHQX1)           0.0000     0.0000 r
-  state_q_reg[0]/Q (DFFRHQX1)            0.3741     0.3741 r
-  U632/Y (INVX1)                         0.1119     0.4860 f
-  U631/Y (NOR3X1)                        0.1986     0.6846 r
-  U439/Y (INVX1)                         0.1114     0.7960 f
-  U634/Y (NOR2X1)                        0.2242     1.0202 r
-  U444/Y (INVX1)                         0.1337     1.1539 f
-  U422/Y (OAI21XL)                       0.2160     1.3699 r
-  U458/Y (NOR2X1)                        0.0541     1.4240 f
-  U457/Y (NOR4BX1)                       0.1642     1.5882 f
-  U459/Y (AOI2BB1X1)                     0.1416     1.7298 r
-  U658/Y (OAI2BB1X1)                     0.1157     1.8456 r
-  wait_q_reg[2]/D (DFFRHQX1)             0.0000     1.8456 r
-  data arrival time                                 1.8456
+  input external delay                   1.0000     1.0000 f
+  cmp_done_i (in)                        0.0000     1.0000 f
+  U631/Y (INVX1)                         0.1346     1.1346 r
+  U435/Y (NOR2X1)                        0.0976     1.2321 f
+  U422/Y (INVX1)                         0.0831     1.3152 r
+  U650/Y (AOI21X1)                       0.0568     1.3720 f
+  U649/Y (AOI31X1)                       0.1119     1.4838 r
+  U648/Y (INVX1)                         0.0344     1.5183 f
+  U647/Y (AOI21X1)                       0.1094     1.6277 r
+  U646/Y (OAI211X1)                      0.0742     1.7019 f
+  U453/Y (AOI2BB1X1)                     0.1993     1.9011 f
+  U657/Y (OAI2BB1X1)                     0.1305     2.0316 f
+  wait_q_reg[2]/D (DFFRHQX1)             0.0000     2.0316 f
+  data arrival time                                 2.0316
 
   clock dig_clk (rise edge)             10.0000    10.0000
   clock network delay (ideal)            0.0000    10.0000
   wait_q_reg[2]/CK (DFFRHQX1)            0.0000    10.0000 r
-  library setup time                    -0.1261     9.8739
-  data required time                                9.8739
+  library setup time                    -0.2207     9.7793
+  data required time                                9.7793
   -----------------------------------------------------------
-  data required time                                9.8739
-  data arrival time                                -1.8456
+  data required time                                9.7793
+  data arrival time                                -2.0316
   -----------------------------------------------------------
-  slack (MET)                                       8.0283
+  slack (MET)                                       7.7477
 
 
-  Startpoint: state_q_reg[0]
-              (rising edge-triggered flip-flop clocked by dig_clk)
-  Endpoint: wait_q_reg[7]
-            (rising edge-triggered flip-flop clocked by dig_clk)
-  Path Group: dig_clk
-  Path Type: max
-
-  Point                                    Incr       Path
-  -----------------------------------------------------------
-  clock dig_clk (rise edge)              0.0000     0.0000
-  clock network delay (ideal)            0.0000     0.0000
-  state_q_reg[0]/CK (DFFRHQX1)           0.0000     0.0000 r
-  state_q_reg[0]/Q (DFFRHQX1)            0.3741     0.3741 r
-  U632/Y (INVX1)                         0.1119     0.4860 f
-  U631/Y (NOR3X1)                        0.1986     0.6846 r
-  U439/Y (INVX1)                         0.1114     0.7960 f
-  U634/Y (NOR2X1)                        0.2242     1.0202 r
-  U444/Y (INVX1)                         0.1337     1.1539 f
-  U422/Y (OAI21XL)                       0.2160     1.3699 r
-  U458/Y (NOR2X1)                        0.0541     1.4240 f
-  U457/Y (NOR4BX1)                       0.1642     1.5882 f
-  U459/Y (AOI2BB1X1)                     0.1416     1.7298 r
-  U654/Y (OAI2BB1X1)                     0.1157     1.8456 r
-  wait_q_reg[7]/D (DFFRHQX1)             0.0000     1.8456 r
-  data arrival time                                 1.8456
-
-  clock dig_clk (rise edge)             10.0000    10.0000
-  clock network delay (ideal)            0.0000    10.0000
-  wait_q_reg[7]/CK (DFFRHQX1)            0.0000    10.0000 r
-  library setup time                    -0.1261     9.8739
-  data required time                                9.8739
-  -----------------------------------------------------------
-  data required time                                9.8739
-  data arrival time                                -1.8456
-  -----------------------------------------------------------
-  slack (MET)                                       8.0283
-
-
-  Startpoint: state_q_reg[0]
-              (rising edge-triggered flip-flop clocked by dig_clk)
+  Startpoint: cmp_done_i (input port clocked by dig_clk)
   Endpoint: wait_q_reg[4]
             (rising edge-triggered flip-flop clocked by dig_clk)
   Path Group: dig_clk
@@ -175,31 +168,31 @@ Wire Load Model Mode: top
   -----------------------------------------------------------
   clock dig_clk (rise edge)              0.0000     0.0000
   clock network delay (ideal)            0.0000     0.0000
-  state_q_reg[0]/CK (DFFRHQX1)           0.0000     0.0000 r
-  state_q_reg[0]/Q (DFFRHQX1)            0.3741     0.3741 r
-  U632/Y (INVX1)                         0.1119     0.4860 f
-  U631/Y (NOR3X1)                        0.1986     0.6846 r
-  U439/Y (INVX1)                         0.1114     0.7960 f
-  U634/Y (NOR2X1)                        0.2242     1.0202 r
-  U444/Y (INVX1)                         0.1337     1.1539 f
-  U422/Y (OAI21XL)                       0.2160     1.3699 r
-  U458/Y (NOR2X1)                        0.0541     1.4240 f
-  U457/Y (NOR4BX1)                       0.1642     1.5882 f
-  U459/Y (AOI2BB1X1)                     0.1416     1.7298 r
-  U657/Y (OAI2BB1X1)                     0.1157     1.8456 r
-  wait_q_reg[4]/D (DFFRHQX1)             0.0000     1.8456 r
-  data arrival time                                 1.8456
+  input external delay                   1.0000     1.0000 f
+  cmp_done_i (in)                        0.0000     1.0000 f
+  U631/Y (INVX1)                         0.1346     1.1346 r
+  U435/Y (NOR2X1)                        0.0976     1.2321 f
+  U422/Y (INVX1)                         0.0831     1.3152 r
+  U650/Y (AOI21X1)                       0.0568     1.3720 f
+  U649/Y (AOI31X1)                       0.1119     1.4838 r
+  U648/Y (INVX1)                         0.0344     1.5183 f
+  U647/Y (AOI21X1)                       0.1094     1.6277 r
+  U646/Y (OAI211X1)                      0.0742     1.7019 f
+  U453/Y (AOI2BB1X1)                     0.1993     1.9011 f
+  U656/Y (OAI2BB1X1)                     0.1305     2.0316 f
+  wait_q_reg[4]/D (DFFRHQX1)             0.0000     2.0316 f
+  data arrival time                                 2.0316
 
   clock dig_clk (rise edge)             10.0000    10.0000
   clock network delay (ideal)            0.0000    10.0000
   wait_q_reg[4]/CK (DFFRHQX1)            0.0000    10.0000 r
-  library setup time                    -0.1261     9.8739
-  data required time                                9.8739
+  library setup time                    -0.2207     9.7793
+  data required time                                9.7793
   -----------------------------------------------------------
-  data required time                                9.8739
-  data arrival time                                -1.8456
+  data required time                                9.7793
+  data arrival time                                -2.0316
   -----------------------------------------------------------
-  slack (MET)                                       8.0283
+  slack (MET)                                       7.7477
 
 
 1
