@@ -1,0 +1,26 @@
+**************************************************
+Report         : status
+
+Reference      : r:/WORK/adc_digital_top
+Implementation : i:/WORK/adc_digital_top
+Version        : W-2024.09-SP3
+Date           : Thu Dec  3 23:55:07 2026
+**************************************************
+
+
+********************************* Verification Results *********************************
+Verification SUCCEEDED
+   ATTENTION: RTL interpretation messages were produced during link
+              of reference design.
+              Verification results may disagree with a logic simulator.
+-----------------------------------------------------------------------
+ Reference design: r:/WORK/adc_digital_top
+ Implementation design: i:/WORK/adc_digital_top
+ 386 Passing compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)           0       0       0       0     106     280       0     386
+Failing (not equivalent)       0       0       0       0       0       0       0       0
+****************************************************************************************
+1

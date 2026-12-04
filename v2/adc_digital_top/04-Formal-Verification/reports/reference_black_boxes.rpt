@@ -1,0 +1,56 @@
+**************************************************
+Report         : black_boxes
+                 -r 
+
+Reference      : r:/WORK/adc_digital_top
+Implementation : i:/WORK/adc_digital_top
+Version        : W-2024.09-SP3
+Date           : Thu Dec  3 23:55:05 2026
+**************************************************
+
+ ___________________________________________________
+|                                                   |
+|  Legend:                                          |
+|           Black Box Attributes                    |
+|              s = Set with set_black_box command   |
+|              i = Module read with -interface_only |
+|              u = Unresolved design module         |
+|              e = Empty design module              |
+|              * = Unlinked design module           |
+|             ut = Unread tech cells pins           |
+|              L = Linked to non-black box design   |
+|             cp = Cutpoint blackbox                |
+|             ir = Internal rounded blackbox        |
+|              f = Formality Power Model            |
+|              m = Technology Macro cell (.db)      |
+|___________________________________________________|
+
+
+##################################################################
+####    DESIGN LIBRARY - r:/WORK
+##################################################################
+Type  Design Name
+----  ----------
+e *    ala_logic
+
+       Instances : 0
+
+e *    cali_logic
+
+       Instances : 0
+
+
+
+##################################################################
+####    TECH LIBRARY - r:/TYPICAL
+##################################################################
+Type  Design Name
+----  ----------
+e      SNPS_BUSHOLD
+
+       Instances : 1 of 1
+       ------------------------
+       r:/TYPICAL/HOLDX1/C0
+
+
+1
