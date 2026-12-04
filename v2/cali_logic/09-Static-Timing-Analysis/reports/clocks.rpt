@@ -1,0 +1,17 @@
+****************************************
+Report : clock
+Design : cali_logic
+Version: W-2024.09-SP3
+Date   : Thu Dec  3 22:47:48 2026
+****************************************
+
+Attributes:
+    p - Propagated clock
+    G - Generated  clock
+    I - Inactive   clock
+
+Clock             Period          Waveform            Attrs     Sources
+-----------------------------------------------------------------------
+dig_clk            10.00          {0 5}               p         {clk_i}
+
+1

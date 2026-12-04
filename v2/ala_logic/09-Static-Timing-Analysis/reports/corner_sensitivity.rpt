@@ -1,0 +1,37 @@
+Cell corner sensitivity with the same Calibre xRC 25 C engineering signal SPEF
+
+typical.db
+  nom_process     : 1;
+  nom_temperature : 25;
+  nom_voltage     : 1.8;
+STA_COMPLETE ala_logic
+setup: slack (MET)                                       6.7908
+hold: slack (MET)                                       0.0984
+No setup violations found.
+No hold violations found.
+--------------------+---------+---------+---------+---------+---------+
+                    |     300 |       0 |       0 |     300 |       0 |
+
+fast.db
+  nom_process     : 1;
+  nom_temperature : 0;
+  nom_voltage     : 1.98;
+STA_COMPLETE ala_logic
+setup: slack (MET)                                       7.1442
+hold: slack (MET)                                       0.0768
+No setup violations found.
+No hold violations found.
+--------------------+---------+---------+---------+---------+---------+
+                    |     300 |       0 |       0 |     300 |       0 |
+
+slow.db
+  nom_process     : 1;
+  nom_temperature : 125;
+  nom_voltage     : 1.62;
+STA_COMPLETE ala_logic
+setup: slack (MET)                                                      5.2482
+hold: slack (MET)                                       0.1593
+No setup violations found.
+No hold violations found.
+--------------------+---------+---------+---------+---------+---------+
+                    |     300 |       0 |       0 |     300 |       0 |

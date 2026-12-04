@@ -1,0 +1,345 @@
+****************************************
+Report : timing
+	-path_type full_clock_expanded
+	-delay_type max
+	-slack_lesser_than 1000000.0000
+	-max_paths 10
+	-sort_by slack
+Design : ala_logic
+Version: W-2024.09-SP3
+Date   : Thu Dec  3 22:47:45 2026
+****************************************
+
+
+  Startpoint: slot_live_i
+               (input port clocked by dig_clk)
+  Endpoint: step_down_o[7]
+               (output port clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (propagated)       0.0000     0.0000
+  input external delay                   1.0000     1.0000 f
+  slot_live_i (in)                       0.0000 &   1.0000 f
+  U337/Y (INVX1)                         0.0798 &   1.0798 r
+  U249/Y (NOR2X1)                        0.0465 &   1.1263 f
+  U232/Y (INVXL)                         0.5016 &   1.6279 r
+  U228/Y (BUFXL)                         0.4661 &   2.0940 r
+  U267/Y (NOR2X1)                        0.1150 &   2.2090 f
+  step_down_o[7] (out)                   0.0003 &   2.2092 f
+  data arrival time                                 2.2092
+
+  clock dig_clk (rise edge)             10.0000    10.0000
+  clock network delay (propagated)       0.0000    10.0000
+  clock reconvergence pessimism          0.0000    10.0000
+  output external delay                 -1.0000     9.0000
+  data required time                                9.0000
+  ---------------------------------------------------------------
+  data required time                                9.0000
+  data arrival time                                -2.2092
+  ---------------------------------------------------------------
+  slack (MET)                                       6.7908
+
+
+  Startpoint: slot_live_i
+               (input port clocked by dig_clk)
+  Endpoint: step_down_o[9]
+               (output port clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (propagated)       0.0000     0.0000
+  input external delay                   1.0000     1.0000 f
+  slot_live_i (in)                       0.0000 &   1.0000 f
+  U337/Y (INVX1)                         0.0798 &   1.0798 r
+  U249/Y (NOR2X1)                        0.0465 &   1.1263 f
+  U232/Y (INVXL)                         0.5016 &   1.6279 r
+  U228/Y (BUFXL)                         0.4661 &   2.0940 r
+  U269/Y (NOR2X1)                        0.0709 &   2.1649 f
+  step_down_o[9] (out)                   0.0001 &   2.1650 f
+  data arrival time                                 2.1650
+
+  clock dig_clk (rise edge)             10.0000    10.0000
+  clock network delay (propagated)       0.0000    10.0000
+  clock reconvergence pessimism          0.0000    10.0000
+  output external delay                 -1.0000     9.0000
+  data required time                                9.0000
+  ---------------------------------------------------------------
+  data required time                                9.0000
+  data arrival time                                -2.1650
+  ---------------------------------------------------------------
+  slack (MET)                                       6.8350
+
+
+  Startpoint: slot_live_i
+               (input port clocked by dig_clk)
+  Endpoint: step_down_o[8]
+               (output port clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (propagated)       0.0000     0.0000
+  input external delay                   1.0000     1.0000 f
+  slot_live_i (in)                       0.0000 &   1.0000 f
+  U337/Y (INVX1)                         0.0798 &   1.0798 r
+  U249/Y (NOR2X1)                        0.0465 &   1.1263 f
+  U232/Y (INVXL)                         0.5016 &   1.6279 r
+  U228/Y (BUFXL)                         0.4661 &   2.0940 r
+  U268/Y (NOR2X1)                        0.0505 &   2.1445 f
+  step_down_o[8] (out)                   0.0001 &   2.1446 f
+  data arrival time                                 2.1446
+
+  clock dig_clk (rise edge)             10.0000    10.0000
+  clock network delay (propagated)       0.0000    10.0000
+  clock reconvergence pessimism          0.0000    10.0000
+  output external delay                 -1.0000     9.0000
+  data required time                                9.0000
+  ---------------------------------------------------------------
+  data required time                                9.0000
+  data arrival time                                -2.1446
+  ---------------------------------------------------------------
+  slack (MET)                                       6.8554
+
+
+  Startpoint: slot_live_i
+               (input port clocked by dig_clk)
+  Endpoint: step_down_o[6]
+               (output port clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (propagated)       0.0000     0.0000
+  input external delay                   1.0000     1.0000 f
+  slot_live_i (in)                       0.0000 &   1.0000 f
+  U337/Y (INVX1)                         0.0798 &   1.0798 r
+  U249/Y (NOR2X1)                        0.0465 &   1.1263 f
+  U232/Y (INVXL)                         0.5016 &   1.6279 r
+  U228/Y (BUFXL)                         0.4661 &   2.0940 r
+  U266/Y (NOR2X1)                        0.0475 &   2.1415 f
+  step_down_o[6] (out)                   0.0000 &   2.1415 f
+  data arrival time                                 2.1415
+
+  clock dig_clk (rise edge)             10.0000    10.0000
+  clock network delay (propagated)       0.0000    10.0000
+  clock reconvergence pessimism          0.0000    10.0000
+  output external delay                 -1.0000     9.0000
+  data required time                                9.0000
+  ---------------------------------------------------------------
+  data required time                                9.0000
+  data arrival time                                -2.1415
+  ---------------------------------------------------------------
+  slack (MET)                                       6.8585
+
+
+  Startpoint: slot_live_i
+               (input port clocked by dig_clk)
+  Endpoint: step_down_o[5]
+               (output port clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (propagated)       0.0000     0.0000
+  input external delay                   1.0000     1.0000 f
+  slot_live_i (in)                       0.0000 &   1.0000 f
+  U337/Y (INVX1)                         0.0798 &   1.0798 r
+  U249/Y (NOR2X1)                        0.0465 &   1.1263 f
+  U232/Y (INVXL)                         0.5016 &   1.6279 r
+  U228/Y (BUFXL)                         0.4661 &   2.0940 r
+  U265/Y (NOR2X1)                        0.0368 &   2.1307 f
+  step_down_o[5] (out)                   0.0000 &   2.1308 f
+  data arrival time                                 2.1308
+
+  clock dig_clk (rise edge)             10.0000    10.0000
+  clock network delay (propagated)       0.0000    10.0000
+  clock reconvergence pessimism          0.0000    10.0000
+  output external delay                 -1.0000     9.0000
+  data required time                                9.0000
+  ---------------------------------------------------------------
+  data required time                                9.0000
+  data arrival time                                -2.1308
+  ---------------------------------------------------------------
+  slack (MET)                                       6.8692
+
+
+  Startpoint: slot_live_i
+               (input port clocked by dig_clk)
+  Endpoint: step_down_o[0]
+               (output port clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (propagated)       0.0000     0.0000
+  input external delay                   1.0000     1.0000 f
+  slot_live_i (in)                       0.0000 &   1.0000 f
+  U337/Y (INVX1)                         0.0798 &   1.0798 r
+  U249/Y (NOR2X1)                        0.0465 &   1.1263 f
+  U232/Y (INVXL)                         0.5016 &   1.6279 r
+  U228/Y (BUFXL)                         0.4661 &   2.0940 r
+  U262/Y (NOR2X1)                        0.0296 &   2.1236 f
+  step_down_o[0] (out)                   0.0000 &   2.1236 f
+  data arrival time                                 2.1236
+
+  clock dig_clk (rise edge)             10.0000    10.0000
+  clock network delay (propagated)       0.0000    10.0000
+  clock reconvergence pessimism          0.0000    10.0000
+  output external delay                 -1.0000     9.0000
+  data required time                                9.0000
+  ---------------------------------------------------------------
+  data required time                                9.0000
+  data arrival time                                -2.1236
+  ---------------------------------------------------------------
+  slack (MET)                                       6.8764
+
+
+  Startpoint: slot_live_i
+               (input port clocked by dig_clk)
+  Endpoint: step_down_o[3]
+               (output port clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (propagated)       0.0000     0.0000
+  input external delay                   1.0000     1.0000 f
+  slot_live_i (in)                       0.0000 &   1.0000 f
+  U337/Y (INVX1)                         0.0798 &   1.0798 r
+  U249/Y (NOR2X1)                        0.0465 &   1.1263 f
+  U232/Y (INVXL)                         0.5016 &   1.6279 r
+  U228/Y (BUFXL)                         0.4661 &   2.0940 r
+  U251/Y (NOR2X1)                        0.0219 &   2.1159 f
+  step_down_o[3] (out)                   0.0000 &   2.1159 f
+  data arrival time                                 2.1159
+
+  clock dig_clk (rise edge)             10.0000    10.0000
+  clock network delay (propagated)       0.0000    10.0000
+  clock reconvergence pessimism          0.0000    10.0000
+  output external delay                 -1.0000     9.0000
+  data required time                                9.0000
+  ---------------------------------------------------------------
+  data required time                                9.0000
+  data arrival time                                -2.1159
+  ---------------------------------------------------------------
+  slack (MET)                                       6.8841
+
+
+  Startpoint: slot_live_i
+               (input port clocked by dig_clk)
+  Endpoint: step_down_o[4]
+               (output port clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (propagated)       0.0000     0.0000
+  input external delay                   1.0000     1.0000 f
+  slot_live_i (in)                       0.0000 &   1.0000 f
+  U337/Y (INVX1)                         0.0798 &   1.0798 r
+  U249/Y (NOR2X1)                        0.0465 &   1.1263 f
+  U232/Y (INVXL)                         0.5016 &   1.6279 r
+  U228/Y (BUFXL)                         0.4661 &   2.0940 r
+  U264/Y (NOR2X1)                        0.0197 &   2.1137 f
+  step_down_o[4] (out)                   0.0000 &   2.1137 f
+  data arrival time                                 2.1137
+
+  clock dig_clk (rise edge)             10.0000    10.0000
+  clock network delay (propagated)       0.0000    10.0000
+  clock reconvergence pessimism          0.0000    10.0000
+  output external delay                 -1.0000     9.0000
+  data required time                                9.0000
+  ---------------------------------------------------------------
+  data required time                                9.0000
+  data arrival time                                -2.1137
+  ---------------------------------------------------------------
+  slack (MET)                                       6.8863
+
+
+  Startpoint: slot_live_i
+               (input port clocked by dig_clk)
+  Endpoint: step_down_o[2]
+               (output port clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (propagated)       0.0000     0.0000
+  input external delay                   1.0000     1.0000 f
+  slot_live_i (in)                       0.0000 &   1.0000 f
+  U337/Y (INVX1)                         0.0798 &   1.0798 r
+  U249/Y (NOR2X1)                        0.0465 &   1.1263 f
+  U232/Y (INVXL)                         0.5016 &   1.6279 r
+  U228/Y (BUFXL)                         0.4661 &   2.0940 r
+  U250/Y (NOR2X1)                        0.0188 &   2.1127 f
+  step_down_o[2] (out)                   0.0000 &   2.1128 f
+  data arrival time                                 2.1128
+
+  clock dig_clk (rise edge)             10.0000    10.0000
+  clock network delay (propagated)       0.0000    10.0000
+  clock reconvergence pessimism          0.0000    10.0000
+  output external delay                 -1.0000     9.0000
+  data required time                                9.0000
+  ---------------------------------------------------------------
+  data required time                                9.0000
+  data arrival time                                -2.1128
+  ---------------------------------------------------------------
+  slack (MET)                                       6.8872
+
+
+  Startpoint: slot_live_i
+               (input port clocked by dig_clk)
+  Endpoint: step_down_o[1]
+               (output port clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (propagated)       0.0000     0.0000
+  input external delay                   1.0000     1.0000 f
+  slot_live_i (in)                       0.0000 &   1.0000 f
+  U337/Y (INVX1)                         0.0798 &   1.0798 r
+  U249/Y (NOR2X1)                        0.0465 &   1.1263 f
+  U232/Y (INVXL)                         0.5016 &   1.6279 r
+  U228/Y (BUFXL)                         0.4661 &   2.0940 r
+  U263/Y (NOR2X1)                        0.0162 &   2.1102 f
+  step_down_o[1] (out)                   0.0000 &   2.1102 f
+  data arrival time                                 2.1102
+
+  clock dig_clk (rise edge)             10.0000    10.0000
+  clock network delay (propagated)       0.0000    10.0000
+  clock reconvergence pessimism          0.0000    10.0000
+  output external delay                 -1.0000     9.0000
+  data required time                                9.0000
+  ---------------------------------------------------------------
+  data required time                                9.0000
+  data arrival time                                -2.1102
+  ---------------------------------------------------------------
+  slack (MET)                                       6.8898
+
+Warning: report_timing has satisfied the max_paths criteria. There are 77 further endpoints which have paths of interest with slack less than 1000000.0000 that were not considered when generating this report. (UITE-502)
+
+1

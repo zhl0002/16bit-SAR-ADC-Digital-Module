@@ -12,5 +12,5 @@
 | 06 | [布局布线（P&R）](06-Place-and-Route/) | 工程版已归档 |
 | 07 | [物理验证（DRC 与 LVS）](07-DRC-and-LVS/) | LVS 通过，DRC 待关闭 |
 | 08 | [寄生参数提取（PEX）](08-Parasitic-Extraction/) | 工程提取与回注通过 |
-| 09 | [静态时序分析（STA）](09-Static-Timing-Analysis/) | 待归档 |
-| 10 | [还未完成的部分](10-Remaining-Work/) | 待归档 |
+| 09 | [静态时序分析（STA）](09-Static-Timing-Analysis/) | 10 ns 工程 STA 通过 |
+| 10 | [还未完成的部分](10-Remaining-Work/) | 待集成与签核 |

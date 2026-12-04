@@ -1,0 +1,34 @@
+Cell corner sensitivity with the same ICC2 25 C engineering SPEF
+
+typical.db
+  nom_process     : 1;
+  nom_temperature : 25;
+  nom_voltage     : 1.8;
+setup: slack (MET)                                                      6.3070
+hold: slack (MET)                                                      0.0288
+No setup violations found.
+No hold violations found.
+--------------------+---------+---------+---------+---------+---------+
+                    |     563 |       0 |       0 |     563 |       0 |
+
+fast.db
+  nom_process     : 1;
+  nom_temperature : 0;
+  nom_voltage     : 1.98;
+setup: slack (MET)                                                      7.4080
+hold: slack (MET)                                                      0.0132
+No setup violations found.
+No hold violations found.
+--------------------+---------+---------+---------+---------+---------+
+                    |     563 |       0 |       0 |     563 |       0 |
+
+slow.db
+  nom_process     : 1;
+  nom_temperature : 125;
+  nom_voltage     : 1.62;
+setup: slack (MET)                                                      3.9899
+hold: slack (MET)                                                      0.0893
+No setup violations found.
+No hold violations found.
+--------------------+---------+---------+---------+---------+---------+
+                    |     563 |       0 |       0 |     563 |       0 |

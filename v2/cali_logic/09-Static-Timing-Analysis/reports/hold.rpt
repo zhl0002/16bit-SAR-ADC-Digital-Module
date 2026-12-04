@@ -1,0 +1,342 @@
+****************************************
+Report : timing
+	-path_type full_clock_expanded
+	-delay_type min
+	-slack_lesser_than 1000000.0000
+	-max_paths 10
+	-sort_by slack
+Design : cali_logic
+Version: W-2024.09-SP3
+Date   : Thu Dec  3 22:47:48 2026
+****************************************
+
+
+  Startpoint: target_i[4]
+               (input port clocked by dig_clk)
+  Endpoint: target_q_reg[4]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock network delay (propagated)                      0.0000     0.0000
+  input external delay                                  0.0000     0.0000 r
+  target_i[4] (in)                                      0.0000 &   0.0000 r
+  U734/Y (AOI22X1)                                      0.0552 &   0.0552 f
+  U733/Y (INVX1)                                        0.0510 &   0.1062 r
+  target_q_reg[4]/D (SDFFRHQXL)                         0.0000 &   0.1063 r
+  data arrival time                                                0.1063
+
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_i (in)                                            0.0000 &   0.0000 r
+  ctosc_gls_inst_161/Y (BUFX8)                          0.1346 &   0.1346 r
+  target_q_reg[4]/CK (SDFFRHQXL)                        0.0027 &   0.1373 r
+  clock reconvergence pessimism                         0.0000     0.1373
+  library hold time                                    -0.0775     0.0597
+  data required time                                               0.0597
+  ------------------------------------------------------------------------------
+  data required time                                               0.0597
+  data arrival time                                               -0.1063
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0465
+
+
+  Startpoint: target_i[3]
+               (input port clocked by dig_clk)
+  Endpoint: target_q_reg[3]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock network delay (propagated)                      0.0000     0.0000
+  input external delay                                  0.0000     0.0000 r
+  target_i[3] (in)                                      0.0000 &   0.0000 r
+  U746/Y (OAI2BB2X1)                                    0.1112 &   0.1112 r
+  target_q_reg[3]/D (SDFFRHQXL)                         0.0000 &   0.1113 r
+  data arrival time                                                0.1113
+
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_i (in)                                            0.0000 &   0.0000 r
+  ctosc_gls_inst_161/Y (BUFX8)                          0.1346 &   0.1346 r
+  target_q_reg[3]/CK (SDFFRHQXL)                        0.0026 &   0.1372 r
+  clock reconvergence pessimism                         0.0000     0.1372
+  library hold time                                    -0.0784     0.0589
+  data required time                                               0.0589
+  ------------------------------------------------------------------------------
+  data required time                                               0.0589
+  data arrival time                                               -0.1113
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0524
+
+
+  Startpoint: target_i[1]
+               (input port clocked by dig_clk)
+  Endpoint: target_q_reg[1]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock network delay (propagated)                      0.0000     0.0000
+  input external delay                                  0.0000     0.0000 r
+  target_i[1] (in)                                      0.0000 &   0.0000 r
+  U744/Y (OAI2BB2X1)                                    0.1127 &   0.1127 r
+  target_q_reg[1]/D (SDFFRHQXL)                         0.0000 &   0.1127 r
+  data arrival time                                                0.1127
+
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_i (in)                                            0.0000 &   0.0000 r
+  ctosc_gls_inst_161/Y (BUFX8)                          0.1346 &   0.1346 r
+  target_q_reg[1]/CK (SDFFRHQXL)                        0.0026 &   0.1372 r
+  clock reconvergence pessimism                         0.0000     0.1372
+  library hold time                                    -0.0784     0.0589
+  data required time                                               0.0589
+  ------------------------------------------------------------------------------
+  data required time                                               0.0589
+  data arrival time                                               -0.1127
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0539
+
+
+  Startpoint: reverse_i (input port clocked by dig_clk)
+  Endpoint: reverse_q_reg
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (propagated)       0.0000     0.0000
+  input external delay                   0.0000     0.0000 r
+  reverse_i (in)                         0.0000 &   0.0000 r
+  U732/Y (AOI22X1)                       0.0600 &   0.0600 f
+  U731/Y (INVX1)                         0.0541 &   0.1141 r
+  reverse_q_reg/D (SDFFRHQXL)            0.0000 &   0.1141 r
+  data arrival time                                 0.1141
+
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock source latency                   0.0000     0.0000
+  clk_i (in)                             0.0000 &   0.0000 r
+  ctosc_gls_inst_161/Y (BUFX8)           0.1346 &   0.1346 r
+  reverse_q_reg/CK (SDFFRHQXL)           0.0028 &   0.1374 r
+  clock reconvergence pessimism          0.0000     0.1374
+  library hold time                     -0.0776     0.0598
+  data required time                                0.0598
+  ---------------------------------------------------------------
+  data required time                                0.0598
+  data arrival time                                -0.1141
+  ---------------------------------------------------------------
+  slack (MET)                                       0.0543
+
+
+  Startpoint: target_i[2]
+               (input port clocked by dig_clk)
+  Endpoint: target_q_reg[2]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock network delay (propagated)                      0.0000     0.0000
+  input external delay                                  0.0000     0.0000 r
+  target_i[2] (in)                                      0.0000 &   0.0000 r
+  U745/Y (OAI2BB2X1)                                    0.1158 &   0.1158 r
+  target_q_reg[2]/D (SDFFRHQXL)                         0.0001 &   0.1158 r
+  data arrival time                                                0.1158
+
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_i (in)                                            0.0000 &   0.0000 r
+  ctosc_gls_inst_161/Y (BUFX8)                          0.1346 &   0.1346 r
+  target_q_reg[2]/CK (SDFFRHQXL)                        0.0026 &   0.1372 r
+  clock reconvergence pessimism                         0.0000     0.1372
+  library hold time                                    -0.0785     0.0587
+  data required time                                               0.0587
+  ------------------------------------------------------------------------------
+  data required time                                               0.0587
+  data arrival time                                               -0.1158
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0572
+
+
+  Startpoint: target_i[0]
+               (input port clocked by dig_clk)
+  Endpoint: target_q_reg[0]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock network delay (propagated)                      0.0000     0.0000
+  input external delay                                  0.0000     0.0000 r
+  target_i[0] (in)                                      0.0000 &   0.0000 r
+  U747/Y (OAI2BB2X1)                                    0.1237 &   0.1237 r
+  target_q_reg[0]/D (SDFFRHQXL)                         0.0001 &   0.1238 r
+  data arrival time                                                0.1238
+
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_i (in)                                            0.0000 &   0.0000 r
+  ctosc_gls_inst_161/Y (BUFX8)                          0.1346 &   0.1346 r
+  target_q_reg[0]/CK (SDFFRHQXL)                        0.0024 &   0.1371 r
+  clock reconvergence pessimism                         0.0000     0.1371
+  library hold time                                    -0.0788     0.0582
+  data required time                                               0.0582
+  ------------------------------------------------------------------------------
+  data required time                                               0.0582
+  data arrival time                                               -0.1238
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0656
+
+
+  Startpoint: cmp_p_i (input port clocked by dig_clk)
+  Endpoint: decision_q_reg
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock network delay (propagated)                      0.0000     0.0000
+  input external delay                                  0.0000     0.0000 r
+  cmp_p_i (in)                                          0.0000 &   0.0000 r
+  U755/Y (OAI2BB2X1)                                    0.1555 &   0.1555 r
+  decision_q_reg/D (SDFFRHQXL)                          0.0003 &   0.1558 r
+  data arrival time                                                0.1558
+
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_i (in)                                            0.0000 &   0.0000 r
+  ZCTSBUF_2323_0/Y (BUFX8)                              0.1555 &   0.1555 r
+  decision_q_reg/CK (SDFFRHQXL)                         0.0044 &   0.1599 r
+  clock reconvergence pessimism                         0.0000     0.1599
+  library hold time                                    -0.0806     0.0793
+  data required time                                               0.0793
+  ------------------------------------------------------------------------------
+  data required time                                               0.0793
+  data arrival time                                               -0.1558
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      0.0765
+
+
+  Startpoint: target_i[0]
+               (input port clocked by dig_clk)
+  Endpoint: bit_q_reg[0]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (propagated)       0.0000     0.0000
+  input external delay                   0.0000     0.0000 f
+  target_i[0] (in)                       0.0000 &   0.0000 f
+  U674/Y (INVX1)                         0.0396 &   0.0396 r
+  U673/Y (AOI22X1)                       0.0659 &   0.1056 f
+  U672/Y (OAI21XL)                       0.1071 &   0.2127 r
+  bit_q_reg[0]/D (SDFFRHQXL)             0.0001 &   0.2128 r
+  data arrival time                                 0.2128
+
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock source latency                   0.0000     0.0000
+  clk_i (in)                             0.0000 &   0.0000 r
+  ctosc_gls_inst_161/Y (BUFX8)           0.1346 &   0.1346 r
+  bit_q_reg[0]/CK (SDFFRHQXL)            0.0028 &   0.1375 r
+  clock reconvergence pessimism          0.0000     0.1375
+  library hold time                     -0.0803     0.0571
+  data required time                                0.0571
+  ---------------------------------------------------------------
+  data required time                                0.0571
+  data arrival time                                -0.2128
+  ---------------------------------------------------------------
+  slack (MET)                                       0.1557
+
+
+  Startpoint: target_i[3]
+               (input port clocked by dig_clk)
+  Endpoint: bit_q_reg[3]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (propagated)       0.0000     0.0000
+  input external delay                   0.0000     0.0000 r
+  target_i[3] (in)                       0.0000 &   0.0000 r
+  U857/Y (XNOR2X1)                       0.0798 &   0.0798 r
+  U671/Y (AOI22X1)                       0.0722 &   0.1519 f
+  U670/Y (OAI21XL)                       0.0699 &   0.2218 r
+  bit_q_reg[3]/D (SDFFRHQXL)             0.0000 &   0.2219 r
+  data arrival time                                 0.2219
+
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock source latency                   0.0000     0.0000
+  clk_i (in)                             0.0000 &   0.0000 r
+  ctosc_gls_inst_161/Y (BUFX8)           0.1346 &   0.1346 r
+  bit_q_reg[3]/CK (SDFFRHQXL)            0.0027 &   0.1373 r
+  clock reconvergence pessimism          0.0000     0.1373
+  library hold time                     -0.0787     0.0586
+  data required time                                0.0586
+  ---------------------------------------------------------------
+  data required time                                0.0586
+  data arrival time                                -0.2219
+  ---------------------------------------------------------------
+  slack (MET)                                       0.1632
+
+
+  Startpoint: target_i[0]
+               (input port clocked by dig_clk)
+  Endpoint: bit_q_reg[1]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Path Group: dig_clk
+  Path Type: min
+
+  Point                                    Incr       Path
+  ---------------------------------------------------------------
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock network delay (propagated)       0.0000     0.0000
+  input external delay                   0.0000     0.0000 r
+  target_i[0] (in)                       0.0000 &   0.0000 r
+  U854/Y (AOI21X1)                       0.0403 &   0.0403 f
+  U518/Y (INVX1)                         0.0539 &   0.0942 r
+  U516/Y (AOI22X1)                       0.0749 &   0.1691 f
+  U515/Y (OAI21XL)                       0.0709 &   0.2401 r
+  bit_q_reg[1]/D (SDFFRHQXL)             0.0000 &   0.2401 r
+  data arrival time                                 0.2401
+
+  clock dig_clk (rise edge)              0.0000     0.0000
+  clock source latency                   0.0000     0.0000
+  clk_i (in)                             0.0000 &   0.0000 r
+  ctosc_gls_inst_161/Y (BUFX8)           0.1346 &   0.1346 r
+  bit_q_reg[1]/CK (SDFFRHQXL)            0.0029 &   0.1375 r
+  clock reconvergence pessimism          0.0000     0.1375
+  library hold time                     -0.0787     0.0588
+  data required time                                0.0588
+  ---------------------------------------------------------------
+  data required time                                0.0588
+  data arrival time                                -0.2401
+  ---------------------------------------------------------------
+  slack (MET)                                       0.1813
+
+Warning: report_timing has satisfied the max_paths criteria. There are 156 further endpoints which have paths of interest with slack less than 1000000.0000 that were not considered when generating this report. (UITE-502)
+
+1
