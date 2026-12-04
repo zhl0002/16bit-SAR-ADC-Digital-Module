@@ -1,0 +1,41 @@
+Warning: A non-unate path in clock network for clock 'srm_reset_event' from pin 'U529/Y' is detected. (TIM-052)
+  Information: Using test design rule information from previous dft_drc run.
+    Running Autofix
+  Architecting Test Points
+  Architecting Scan Chains
+Warning: Port 'rst_ni' cannot be used as a scan port. It has been previously inferred as an asynchronous signal. (TEST-337)
+
+****************************************
+Preview_dft report
+For    : 'Insert_dft' command
+Design : adc_digital_top
+Version: W-2024.09-SP3
+Date   : Fri Dec  4 00:01:00 2026
+****************************************
+
+Number of chains: 1
+Scan methodology: full_scan
+Scan style: multiplexed_flip_flop
+Clock domain: mix_edges
+Scan enable: scan_en (no hookup pin)
+
+
+Scan chain 'scan_chain_0' (scan_in --> scan_out) contains 280 cells
+
+
+
+************ Test Point Plan Report ************
+Total number of test points  : 5
+Number of Autofix test points: 5
+Number of Wrapper test points: 0
+Number of test modes         : 1
+Number of test point enables : 0
+Number of data sources       : 2
+Number of data sinks         : 0
+**************************************************
+
+Dft signals:
+ TestMode: test_mode_i (no hookup pin)
+ TestData: test_clk_i (no hookup pin)
+ TestData: rst_ni (no hookup pin)
+1

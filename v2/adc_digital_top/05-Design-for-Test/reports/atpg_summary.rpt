@@ -1,0 +1,14 @@
+ Chain scan_chain_0 successfully traced with 280 scan_cells.
+ There were 45 violations that occurred during DRC process.
+ *  NOTICE:  The following DRC violations were previously  *
+ *  encountered. The presence of these violations is an    *
+ *  indicator that it is possible that the ATPG patterns   *
+ #patterns     #faults     #ATPG faults  test      process
+ test coverage                            99.59%
+ #internal patterns                         108
+     #basic_scan patterns                   108
+ test coverage                            99.59%
+ #internal patterns                         108
+     #basic_scan patterns                   108
+TEST-T>  Patterns written reference 328 V statements, generating 30739 test cycles
+ End writing file 'adc_digital_top_stuck_serial.stil' with 108 patterns, File_size = 124975, CPU_time = 0.0 sec.

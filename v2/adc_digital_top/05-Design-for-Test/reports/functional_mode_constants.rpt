@@ -1,0 +1,16 @@
+**************************************************
+Report         : constants
+
+Reference      : r:/WORK/adc_digital_top
+Implementation : i:/WORK/adc_digital_top
+Version        : W-2024.09-SP3
+Date           : Fri Dec  4 00:01:57 2026
+**************************************************
+
+Constant    Object
+ Value       Type     Object Name
+--------    ------    -----------
+   0         port     i:/WORK/adc_digital_top/scan_en
+   0         port     i:/WORK/adc_digital_top/test_mode_i
+
+1

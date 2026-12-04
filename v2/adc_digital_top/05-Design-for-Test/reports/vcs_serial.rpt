@@ -1,0 +1,11 @@
+Command: /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/DFT/runs/v2_top_scan_03_autofix/replay_01/./simv -l replay.log
+Chronologic VCS simulator copyright 1991-2024
+Contains Synopsys proprietary information.
+Compiler version W-2024.09-SP1_Full64; Runtime version W-2024.09-SP1_Full64;  Dec  4 00:03 2026
+ATPG_SERIAL_PASS patterns=108 cycles=30739 output_bit_checks=41796
+$finish called from file "tb_scan_replay.sv", line 374.
+$finish at simulation time           3073900000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 3073900000 ps
+CPU Time:      1.290 seconds;       Data structure size:   0.1Mb
+Fri Dec  4 00:03:41 2026

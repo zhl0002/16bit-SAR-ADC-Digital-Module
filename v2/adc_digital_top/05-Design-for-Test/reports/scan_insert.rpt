@@ -1,0 +1,31 @@
+Warning: A non-unate path in clock network for clock 'srm_reset_event' from pin 'U529/Y' is detected. (TIM-052)
+  Information: Using test design rule information from previous dft_drc run.
+    Running Autofix
+  Architecting Test Points
+* "/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/DFT/runs/v2_top_scan_03_autofix/adc_digital_top_CONTROL_FORCE.v" file correctly generated *
+Loading verilog file '/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/DFT/runs/v2_top_scan_03_autofix/adc_digital_top_CONTROL_FORCE.v'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/DFT/runs/v2_top_scan_03_autofix/adc_digital_top_CONTROL_FORCE.v
+Presto compilation completed successfully.
+Removing netlist file '/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/adc_digital_top/DFT/runs/v2_top_scan_03_autofix/adc_digital_top_CONTROL_FORCE.v'...
+  Structuring 'adc_digital_top_CONTROL_FORCE'
+  Mapping 'adc_digital_top_CONTROL_FORCE'
+  Architecting Scan Chains
+Warning: Port 'rst_ni' cannot be used as a scan port. It has been previously inferred as an asynchronous signal. (TEST-337)
+  Inserting Scan Cells
+  Routing Scan Chains
+  Routing Global Signals
+  Mapping New Logic
+Resetting current test mode
+Warning: A non-unate path in clock network for clock 'srm_reset_event' from pin 'U529/Y' is detected. (TIM-052)
+  Beginning Mapping Optimizations
+  -------------------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+
+1

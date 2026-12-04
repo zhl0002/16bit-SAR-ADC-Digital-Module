@@ -1,0 +1,633 @@
+In mode: all_dft...
+  Pre-DFT DRC enabled
+Warning: A non-unate path in clock network for clock 'srm_reset_event' from pin 'U529/Y' is detected. (TIM-052)
+
+Information: Starting test design rule checking. (TEST-222)
+  Loading test protocol
+  ...basic checks...
+  ...basic sequential cell checks...
+  	...checking for scan equivalents...
+  ...checking vector rules...
+  ...checking pre-dft rules...
+
+-----------------------------------------------------------------
+Begin Pre-DFT violations...
+
+ Warning: Clock input CK of DFF epoch_q_reg was not controlled. (D1-1)
+ Warning: Clock input CK of DFF raw_bits_q_reg[19] was not controlled. (D1-2)
+ Warning: Clock input CK of DFF raw_bits_q_reg[18] was not controlled. (D1-3)
+ Warning: Clock input CK of DFF raw_bits_q_reg[17] was not controlled. (D1-4)
+ Warning: Clock input CK of DFF raw_bits_q_reg[16] was not controlled. (D1-5)
+ Warning: Clock input CK of DFF raw_bits_q_reg[15] was not controlled. (D1-6)
+ Warning: Clock input CK of DFF raw_bits_q_reg[14] was not controlled. (D1-7)
+ Warning: Clock input CK of DFF raw_bits_q_reg[13] was not controlled. (D1-8)
+ Warning: Clock input CK of DFF raw_bits_q_reg[12] was not controlled. (D1-9)
+ Warning: Clock input CK of DFF raw_bits_q_reg[11] was not controlled. (D1-10)
+ Warning: Clock input CK of DFF raw_bits_q_reg[10] was not controlled. (D1-11)
+ Warning: Clock input CK of DFF raw_bits_q_reg[9] was not controlled. (D1-12)
+ Warning: Clock input CK of DFF raw_bits_q_reg[8] was not controlled. (D1-13)
+ Warning: Clock input CK of DFF raw_bits_q_reg[7] was not controlled. (D1-14)
+ Warning: Clock input CK of DFF raw_bits_q_reg[6] was not controlled. (D1-15)
+ Warning: Clock input CK of DFF raw_bits_q_reg[5] was not controlled. (D1-16)
+ Warning: Clock input CK of DFF raw_bits_q_reg[4] was not controlled. (D1-17)
+ Warning: Clock input CK of DFF raw_bits_q_reg[3] was not controlled. (D1-18)
+ Warning: Clock input CK of DFF raw_bits_q_reg[2] was not controlled. (D1-19)
+ Warning: Clock input CK of DFF raw_bits_q_reg[1] was not controlled. (D1-20)
+ Warning: Clock input CK of DFF raw_bits_q_reg[0] was not controlled. (D1-21)
+ Warning: Clock input CK of DFF packet_epoch_q_reg was not controlled. (D1-22)
+ Warning: Clock input CK of DFF raw_toggle_q_reg was not controlled. (D1-23)
+ Warning: Clock input CK of DFF sar_seen_q_reg was not controlled. (D1-24)
+ Warning: Clock input CK of DFF cali_en_req_q_reg was not controlled. (D1-25)
+ Warning: Clock input CK of DFF frame_bits_q_reg[15] was not controlled. (D1-26)
+ Warning: Clock input CK of DFF frame_bits_q_reg[14] was not controlled. (D1-27)
+ Warning: Clock input CK of DFF tx_words_q_reg[31] was not controlled. (D1-28)
+ Warning: Clock input CK of DFF tx_words_q_reg[30] was not controlled. (D1-29)
+ Warning: Clock input CK of DFF frame_bits_q_reg[18] was not controlled. (D1-30)
+ Warning: Clock input CK of DFF frame_bits_q_reg[17] was not controlled. (D1-31)
+ Warning: Clock input CK of DFF frame_ala_q_reg was not controlled. (D1-32)
+ Warning: Clock input CK of DFF reply_cmd_q_reg[5] was not controlled. (D1-33)
+ Warning: Clock input CK of DFF frame_bits_q_reg[19] was not controlled. (D1-34)
+ Warning: Clock input CK of DFF frame_bits_q_reg[16] was not controlled. (D1-35)
+ Warning: Clock input CK of DFF frame_bits_q_reg[13] was not controlled. (D1-36)
+ Warning: Clock input CK of DFF frame_bits_q_reg[12] was not controlled. (D1-37)
+ Warning: Clock input CK of DFF frame_bits_q_reg[11] was not controlled. (D1-38)
+ Warning: Clock input CK of DFF frame_bits_q_reg[10] was not controlled. (D1-39)
+ Warning: Clock input CK of DFF frame_bits_q_reg[9] was not controlled. (D1-40)
+ Warning: Clock input CK of DFF frame_bits_q_reg[8] was not controlled. (D1-41)
+ Warning: Clock input CK of DFF frame_bits_q_reg[7] was not controlled. (D1-42)
+ Warning: Clock input CK of DFF frame_bits_q_reg[6] was not controlled. (D1-43)
+ Warning: Clock input CK of DFF frame_bits_q_reg[5] was not controlled. (D1-44)
+ Warning: Clock input CK of DFF frame_bits_q_reg[4] was not controlled. (D1-45)
+ Warning: Clock input CK of DFF frame_bits_q_reg[3] was not controlled. (D1-46)
+ Warning: Clock input CK of DFF frame_bits_q_reg[2] was not controlled. (D1-47)
+ Warning: Clock input CK of DFF frame_bits_q_reg[1] was not controlled. (D1-48)
+ Warning: Clock input CK of DFF frame_bits_q_reg[0] was not controlled. (D1-49)
+ Warning: Clock input CK of DFF frame_fault_q_reg was not controlled. (D1-50)
+ Warning: Clock input CK of DFF tx_words_q_reg[0] was not controlled. (D1-51)
+ Warning: Clock input CK of DFF tx_words_q_reg[1] was not controlled. (D1-52)
+ Warning: Clock input CK of DFF tx_words_q_reg[2] was not controlled. (D1-53)
+ Warning: Clock input CK of DFF tx_words_q_reg[3] was not controlled. (D1-54)
+ Warning: Clock input CK of DFF tx_words_q_reg[4] was not controlled. (D1-55)
+ Warning: Clock input CK of DFF tx_words_q_reg[5] was not controlled. (D1-56)
+ Warning: Clock input CK of DFF tx_words_q_reg[6] was not controlled. (D1-57)
+ Warning: Clock input CK of DFF tx_words_q_reg[7] was not controlled. (D1-58)
+ Warning: Clock input CK of DFF tx_words_q_reg[8] was not controlled. (D1-59)
+ Warning: Clock input CK of DFF tx_words_q_reg[9] was not controlled. (D1-60)
+ Warning: Clock input CK of DFF tx_words_q_reg[10] was not controlled. (D1-61)
+ Warning: Clock input CK of DFF tx_words_q_reg[11] was not controlled. (D1-62)
+ Warning: Clock input CK of DFF tx_words_q_reg[12] was not controlled. (D1-63)
+ Warning: Clock input CK of DFF tx_words_q_reg[13] was not controlled. (D1-64)
+ Warning: Clock input CK of DFF tx_words_q_reg[17] was not controlled. (D1-65)
+ Warning: Clock input CK of DFF tx_words_q_reg[18] was not controlled. (D1-66)
+ Warning: Clock input CK of DFF tx_words_q_reg[20] was not controlled. (D1-67)
+ Warning: Clock input CK of DFF tx_words_q_reg[21] was not controlled. (D1-68)
+ Warning: Clock input CK of DFF tx_words_q_reg[22] was not controlled. (D1-69)
+ Warning: Clock input CK of DFF tx_words_q_reg[23] was not controlled. (D1-70)
+ Warning: Clock input CK of DFF tx_words_q_reg[24] was not controlled. (D1-71)
+ Warning: Clock input CK of DFF tx_words_q_reg[25] was not controlled. (D1-72)
+ Warning: Clock input CK of DFF tx_words_q_reg[26] was not controlled. (D1-73)
+ Warning: Clock input CK of DFF tx_words_q_reg[27] was not controlled. (D1-74)
+ Warning: Clock input CK of DFF tx_words_q_reg[28] was not controlled. (D1-75)
+ Warning: Clock input CK of DFF tx_words_q_reg[16] was not controlled. (D1-76)
+ Warning: Clock input CK of DFF tx_words_q_reg[19] was not controlled. (D1-77)
+ Warning: Clock input CK of DFF tx_words_q_reg[29] was not controlled. (D1-78)
+ Warning: Clock input CK of DFF reply_cmd_q_reg[6] was not controlled. (D1-79)
+ Warning: Clock input CK of DFF reply_cmd_q_reg[7] was not controlled. (D1-80)
+ Warning: Clock input CK of DFF reply_error_q_reg[0] was not controlled. (D1-81)
+ Warning: Clock input CK of DFF reply_error_q_reg[2] was not controlled. (D1-82)
+ Warning: Clock input CK of DFF reply_error_q_reg[1] was not controlled. (D1-83)
+ Warning: Clock input CK of DFF cdc_sync_q_reg[3] was not controlled. (D1-84)
+ Warning: Clock input CK of DFF cdc_sync_q_reg[2] was not controlled. (D1-85)
+ Warning: Clock input CK of DFF reply_cmd_q_reg[4] was not controlled. (D1-86)
+ Warning: Clock input CK of DFF reply_cmd_q_reg[3] was not controlled. (D1-87)
+ Warning: Clock input CK of DFF tx_words_q_reg[32] was not controlled. (D1-88)
+ Warning: Clock input CK of DFF frame_overrun_o_reg was not controlled. (D1-89)
+ Warning: Clock input CK of DFF tx_words_q_reg[47] was not controlled. (D1-90)
+ Warning: Clock input CK of DFF tx_words_q_reg[33] was not controlled. (D1-91)
+ Warning: Clock input CK of DFF tx_words_q_reg[34] was not controlled. (D1-92)
+ Warning: Clock input CK of DFF tx_words_q_reg[35] was not controlled. (D1-93)
+ Warning: Clock input CK of DFF tx_words_q_reg[36] was not controlled. (D1-94)
+ Warning: Clock input CK of DFF tx_words_q_reg[37] was not controlled. (D1-95)
+ Warning: Clock input CK of DFF tx_words_q_reg[38] was not controlled. (D1-96)
+ Warning: Clock input CK of DFF tx_words_q_reg[39] was not controlled. (D1-97)
+ Warning: Clock input CK of DFF tx_words_q_reg[40] was not controlled. (D1-98)
+ Warning: Clock input CK of DFF tx_words_q_reg[41] was not controlled. (D1-99)
+ Warning: Clock input CK of DFF tx_words_q_reg[42] was not controlled. (D1-100)
+ Warning: Clock input CK of DFF tx_words_q_reg[43] was not controlled. (D1-101)
+ Warning: Clock input CK of DFF tx_words_q_reg[44] was not controlled. (D1-102)
+ Warning: Clock input CK of DFF tx_words_q_reg[46] was not controlled. (D1-103)
+ Warning: Clock input CK of DFF tx_words_q_reg[45] was not controlled. (D1-104)
+ Warning: Clock input CK of DFF mode_wait_q_reg[7] was not controlled. (D1-105)
+ Warning: Clock input CK of DFF mode_wait_q_reg[11] was not controlled. (D1-106)
+ Warning: Clock input CK of DFF cdc_sync_q_reg[1] was not controlled. (D1-107)
+ Warning: Clock input CK of DFF mode_wait_q_reg[9] was not controlled. (D1-108)
+ Warning: Clock input CK of DFF mode_wait_q_reg[10] was not controlled. (D1-109)
+ Warning: Clock input CK of DFF mode_wait_q_reg[8] was not controlled. (D1-110)
+ Warning: Clock input CK of DFF tx_first_q_reg was not controlled. (D1-111)
+ Warning: Clock input CK of DFF cmd_sync_q_reg was not controlled. (D1-112)
+ Warning: Clock input CK of DFF cmd_seen_q_reg was not controlled. (D1-113)
+ Warning: Clock input CK of DFF reply_cmd_q_reg[2] was not controlled. (D1-114)
+ Warning: Clock input CK of DFF cal_req_trial_o_reg was not controlled. (D1-115)
+ Warning: Clock input CK of DFF mode_wait_q_reg[6] was not controlled. (D1-116)
+ Warning: Clock input CK of DFF reply_cmd_q_reg[1] was not controlled. (D1-117)
+ Warning: Clock input CK of DFF reply_cmd_q_reg[0] was not controlled. (D1-118)
+ Warning: Clock input CKN of DFF cali_en_o_reg was not controlled. (D1-119)
+ Warning: Clock input CK of DFF meas_start_q_reg was not controlled. (D1-120)
+ Warning: Clock input CK of DFF mode_wait_q_reg[5] was not controlled. (D1-121)
+ Warning: Clock input CK of DFF ala_enable_q_reg was not controlled. (D1-122)
+ Warning: Clock input CK of DFF mode_wait_q_reg[4] was not controlled. (D1-123)
+ Warning: Clock input CK of DFF cdc_sync_q_reg[0] was not controlled. (D1-124)
+ Warning: Clock input CK of DFF mode_wait_q_reg[3] was not controlled. (D1-125)
+ Warning: Clock input CK of DFF cdc_sync_q_reg[4] was not controlled. (D1-126)
+ Warning: Clock input CK of DFF mode_wait_q_reg[2] was not controlled. (D1-127)
+ Warning: Clock input CK of DFF run_q_reg was not controlled. (D1-128)
+ Warning: Clock input CK of DFF mode_wait_q_reg[0] was not controlled. (D1-129)
+ Warning: Clock input CK of DFF ala_pending_q_reg was not controlled. (D1-130)
+ Warning: Clock input CK of DFF frame_valid_q_reg was not controlled. (D1-131)
+ Warning: Clock input CK of DFF mode_wait_q_reg[1] was not controlled. (D1-132)
+ Warning: Clock input CK of DFF cdc_sync_q_reg[5] was not controlled. (D1-133)
+ Warning: Clock input CK of DFF raw_seen_q_reg was not controlled. (D1-134)
+ Warning: Clock input CK of DFF cmd_state_q_reg[1] was not controlled. (D1-135)
+ Warning: Clock input CK of DFF cmd_state_q_reg[0] was not controlled. (D1-136)
+ Warning: Clock input CK of DFF cmd_state_q_reg[2] was not controlled. (D1-137)
+ Warning: Clock input CK of DFF tx_remaining_q_reg[0] was not controlled. (D1-138)
+ Warning: Clock input CK of DFF tx_remaining_q_reg[1] was not controlled. (D1-139)
+ Warning: Clock input CKN of DFF cali_en_meta_q_reg was not controlled. (D1-140)
+ Warning: Clock input CK of DFF cdc_meta_q_reg[4] was not controlled. (D1-141)
+ Warning: Clock input CK of DFF cdc_meta_q_reg[3] was not controlled. (D1-142)
+ Warning: Clock input CK of DFF cdc_meta_q_reg[2] was not controlled. (D1-143)
+ Warning: Clock input CK of DFF cdc_meta_q_reg[0] was not controlled. (D1-144)
+ Warning: Clock input CK of DFF cmd_meta_q_reg was not controlled. (D1-145)
+ Warning: Clock input CK of DFF cdc_meta_q_reg[5] was not controlled. (D1-146)
+ Warning: Clock input CK of DFF cdc_meta_q_reg[1] was not controlled. (D1-147)
+ Warning: Clock input CK of DFF u_cali/code_o_reg[14] was not controlled. (D1-148)
+ Warning: Clock input CK of DFF u_cali/code_o_reg[15] was not controlled. (D1-149)
+ Warning: Clock input CK of DFF u_cali/timeout_o_reg was not controlled. (D1-150)
+ Warning: Clock input CK of DFF u_cali/code_o_reg[1] was not controlled. (D1-151)
+ Warning: Clock input CK of DFF u_cali/code_o_reg[2] was not controlled. (D1-152)
+ Warning: Clock input CK of DFF u_cali/code_o_reg[3] was not controlled. (D1-153)
+ Warning: Clock input CK of DFF u_cali/code_o_reg[4] was not controlled. (D1-154)
+ Warning: Clock input CK of DFF u_cali/code_o_reg[5] was not controlled. (D1-155)
+ Warning: Clock input CK of DFF u_cali/code_o_reg[6] was not controlled. (D1-156)
+ Warning: Clock input CK of DFF u_cali/code_o_reg[7] was not controlled. (D1-157)
+ Warning: Clock input CK of DFF u_cali/code_o_reg[8] was not controlled. (D1-158)
+ Warning: Clock input CK of DFF u_cali/code_o_reg[9] was not controlled. (D1-159)
+ Warning: Clock input CK of DFF u_cali/code_o_reg[10] was not controlled. (D1-160)
+ Warning: Clock input CK of DFF u_cali/code_o_reg[11] was not controlled. (D1-161)
+ Warning: Clock input CK of DFF u_cali/code_o_reg[12] was not controlled. (D1-162)
+ Warning: Clock input CK of DFF u_cali/code_o_reg[13] was not controlled. (D1-163)
+ Warning: Clock input CK of DFF u_cali/code_o_reg[16] was not controlled. (D1-164)
+ Warning: Clock input CK of DFF u_cali/code_o_reg[0] was not controlled. (D1-165)
+ Warning: Clock input CK of DFF u_cali/reverse_q_reg was not controlled. (D1-166)
+ Warning: Clock input CK of DFF u_cali/decision_q_reg was not controlled. (D1-167)
+ Warning: Clock input CK of DFF u_cali/done_o_reg was not controlled. (D1-168)
+ Warning: Clock input CK of DFF u_cali/target_q_reg[0] was not controlled. (D1-169)
+ Warning: Clock input CK of DFF u_cali/target_q_reg[4] was not controlled. (D1-170)
+ Warning: Clock input CK of DFF u_cali/target_q_reg[2] was not controlled. (D1-171)
+ Warning: Clock input CK of DFF u_cali/target_q_reg[1] was not controlled. (D1-172)
+ Warning: Clock input CK of DFF u_cali/target_q_reg[3] was not controlled. (D1-173)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[19] was not controlled. (D1-174)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[18] was not controlled. (D1-175)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[17] was not controlled. (D1-176)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[16] was not controlled. (D1-177)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[15] was not controlled. (D1-178)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[14] was not controlled. (D1-179)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[13] was not controlled. (D1-180)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[12] was not controlled. (D1-181)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[11] was not controlled. (D1-182)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[10] was not controlled. (D1-183)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[9] was not controlled. (D1-184)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[8] was not controlled. (D1-185)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[7] was not controlled. (D1-186)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[6] was not controlled. (D1-187)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[5] was not controlled. (D1-188)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[4] was not controlled. (D1-189)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[3] was not controlled. (D1-190)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[2] was not controlled. (D1-191)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[1] was not controlled. (D1-192)
+ Warning: Clock input CK of DFF u_cali/on_q_reg[0] was not controlled. (D1-193)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[18] was not controlled. (D1-194)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[17] was not controlled. (D1-195)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[5] was not controlled. (D1-196)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[19] was not controlled. (D1-197)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[16] was not controlled. (D1-198)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[15] was not controlled. (D1-199)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[14] was not controlled. (D1-200)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[13] was not controlled. (D1-201)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[12] was not controlled. (D1-202)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[11] was not controlled. (D1-203)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[10] was not controlled. (D1-204)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[9] was not controlled. (D1-205)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[8] was not controlled. (D1-206)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[7] was not controlled. (D1-207)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[6] was not controlled. (D1-208)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[4] was not controlled. (D1-209)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[3] was not controlled. (D1-210)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[2] was not controlled. (D1-211)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[1] was not controlled. (D1-212)
+ Warning: Clock input CK of DFF u_cali/negative_q_reg[0] was not controlled. (D1-213)
+ Warning: Clock input CK of DFF u_cali/bit_q_reg[2] was not controlled. (D1-214)
+ Warning: Clock input CK of DFF u_cali/bit_q_reg[3] was not controlled. (D1-215)
+ Warning: Clock input CK of DFF u_cali/bit_q_reg[4] was not controlled. (D1-216)
+ Warning: Clock input CK of DFF u_cali/bit_q_reg[0] was not controlled. (D1-217)
+ Warning: Clock input CK of DFF u_cali/bit_q_reg[1] was not controlled. (D1-218)
+ Warning: Clock input CK of DFF u_cali/wait_q_reg[6] was not controlled. (D1-219)
+ Warning: Clock input CK of DFF u_cali/wait_q_reg[5] was not controlled. (D1-220)
+ Warning: Clock input CK of DFF u_cali/wait_q_reg[9] was not controlled. (D1-221)
+ Warning: Clock input CK of DFF u_cali/wait_q_reg[2] was not controlled. (D1-222)
+ Warning: Clock input CK of DFF u_cali/wait_q_reg[8] was not controlled. (D1-223)
+ Warning: Clock input CK of DFF u_cali/wait_q_reg[7] was not controlled. (D1-224)
+ Warning: Clock input CK of DFF u_cali/wait_q_reg[0] was not controlled. (D1-225)
+ Warning: Clock input CK of DFF u_cali/wait_q_reg[1] was not controlled. (D1-226)
+ Warning: Clock input CK of DFF u_cali/wait_q_reg[4] was not controlled. (D1-227)
+ Warning: Clock input CK of DFF u_cali/wait_q_reg[3] was not controlled. (D1-228)
+ Warning: Clock input CK of DFF u_cali/state_q_reg[1] was not controlled. (D1-229)
+ Warning: Clock input CK of DFF u_cali/state_q_reg[0] was not controlled. (D1-230)
+ Warning: Clock input CK of DFF u_cali/state_q_reg[2] was not controlled. (D1-231)
+ Warning: Clock input CK of DFF with_ala.u_ala/fault_o_reg was not controlled. (D1-232)
+ Warning: Clock input CK of DFF with_ala.u_ala/avg_count_o_reg[3] was not controlled. (D1-233)
+ Warning: Clock input CK of DFF with_ala.u_ala/done_o_reg was not controlled. (D1-234)
+ Warning: Clock input CK of DFF with_ala.u_ala/avg_count_o_reg[2] was not controlled. (D1-235)
+ Warning: Clock input CK of DFF with_ala.u_ala/avg_count_o_reg[1] was not controlled. (D1-236)
+ Warning: Clock input CK of DFF with_ala.u_ala/search_sum_o_reg[4] was not controlled. (D1-237)
+ Warning: Clock input CK of DFF with_ala.u_ala/avg_sum_o_reg[4] was not controlled. (D1-238)
+ Warning: Clock input CK of DFF with_ala.u_ala/avg_count_o_reg[0] was not controlled. (D1-239)
+ Warning: Clock input CK of DFF with_ala.u_ala/previous_q_reg was not controlled. (D1-240)
+ Warning: Clock input CK of DFF with_ala.u_ala/search_sum_o_reg[3] was not controlled. (D1-241)
+ Warning: Clock input CK of DFF with_ala.u_ala/avg_sum_o_reg[3] was not controlled. (D1-242)
+ Warning: Clock input CK of DFF with_ala.u_ala/search_sum_o_reg[2] was not controlled. (D1-243)
+ Warning: Clock input CK of DFF with_ala.u_ala/avg_sum_o_reg[2] was not controlled. (D1-244)
+ Warning: Clock input CK of DFF with_ala.u_ala/search_sum_o_reg[0] was not controlled. (D1-245)
+ Warning: Clock input CK of DFF with_ala.u_ala/avg_sum_o_reg[0] was not controlled. (D1-246)
+ Warning: Clock input CK of DFF with_ala.u_ala/averaging_q_reg was not controlled. (D1-247)
+ Warning: Clock input CK of DFF with_ala.u_ala/search_sum_o_reg[1] was not controlled. (D1-248)
+ Warning: Clock input CK of DFF with_ala.u_ala/avg_sum_o_reg[1] was not controlled. (D1-249)
+ Warning: Clock input CK of DFF with_ala.u_ala/up_q_reg[7] was not controlled. (D1-250)
+ Warning: Clock input CK of DFF with_ala.u_ala/up_q_reg[6] was not controlled. (D1-251)
+ Warning: Clock input CK of DFF with_ala.u_ala/up_q_reg[5] was not controlled. (D1-252)
+ Warning: Clock input CK of DFF with_ala.u_ala/up_q_reg[4] was not controlled. (D1-253)
+ Warning: Clock input CK of DFF with_ala.u_ala/up_q_reg[3] was not controlled. (D1-254)
+ Warning: Clock input CK of DFF with_ala.u_ala/up_q_reg[2] was not controlled. (D1-255)
+ Warning: Clock input CK of DFF with_ala.u_ala/up_q_reg[1] was not controlled. (D1-256)
+ Warning: Clock input CK of DFF with_ala.u_ala/up_q_reg[0] was not controlled. (D1-257)
+ Warning: Clock input CK of DFF with_ala.u_ala/up_q_reg[8] was not controlled. (D1-258)
+ Warning: Clock input CK of DFF with_ala.u_ala/up_q_reg[9] was not controlled. (D1-259)
+ Warning: Clock input CK of DFF with_ala.u_ala/down_q_reg[3] was not controlled. (D1-260)
+ Warning: Clock input CK of DFF with_ala.u_ala/down_q_reg[9] was not controlled. (D1-261)
+ Warning: Clock input CK of DFF with_ala.u_ala/down_q_reg[8] was not controlled. (D1-262)
+ Warning: Clock input CK of DFF with_ala.u_ala/down_q_reg[2] was not controlled. (D1-263)
+ Warning: Clock input CK of DFF with_ala.u_ala/down_q_reg[1] was not controlled. (D1-264)
+ Warning: Clock input CK of DFF with_ala.u_ala/down_q_reg[7] was not controlled. (D1-265)
+ Warning: Clock input CK of DFF with_ala.u_ala/down_q_reg[6] was not controlled. (D1-266)
+ Warning: Clock input CK of DFF with_ala.u_ala/down_q_reg[5] was not controlled. (D1-267)
+ Warning: Clock input CK of DFF with_ala.u_ala/down_q_reg[4] was not controlled. (D1-268)
+ Warning: Clock input CK of DFF with_ala.u_ala/down_q_reg[0] was not controlled. (D1-269)
+ Warning: Clock input CK of DFF with_ala.u_ala/wait_q_reg[3] was not controlled. (D1-270)
+ Warning: Clock input CK of DFF with_ala.u_ala/wait_q_reg[2] was not controlled. (D1-271)
+ Warning: Clock input CK of DFF with_ala.u_ala/index_q_reg[3] was not controlled. (D1-272)
+ Warning: Clock input CK of DFF with_ala.u_ala/wait_q_reg[1] was not controlled. (D1-273)
+ Warning: Clock input CK of DFF with_ala.u_ala/wait_q_reg[0] was not controlled. (D1-274)
+ Warning: Clock input CK of DFF with_ala.u_ala/index_q_reg[2] was not controlled. (D1-275)
+ Warning: Clock input CK of DFF with_ala.u_ala/index_q_reg[1] was not controlled. (D1-276)
+ Warning: Clock input CK of DFF with_ala.u_ala/state_q_reg[2] was not controlled. (D1-277)
+ Warning: Clock input CK of DFF with_ala.u_ala/state_q_reg[0] was not controlled. (D1-278)
+ Warning: Clock input CK of DFF with_ala.u_ala/index_q_reg[0] was not controlled. (D1-279)
+ Warning: Clock input CK of DFF with_ala.u_ala/state_q_reg[1] was not controlled. (D1-280)
+ Warning: Reset input RN of DFF sar_seen_q_reg was not controlled. (D3-1)
+ Warning: Clock test_clk_i cannot capture data with other clocks off. (D8-1)
+ Warning: Clock rst_ni cannot capture data with other clocks off. (D8-2)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[19]. (D10-1)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[18]. (D10-2)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[17]. (D10-3)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[16]. (D10-4)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[15]. (D10-5)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[14]. (D10-6)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[13]. (D10-7)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[12]. (D10-8)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[11]. (D10-9)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[10]. (D10-10)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[9]. (D10-11)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[8]. (D10-12)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[7]. (D10-13)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[6]. (D10-14)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[5]. (D10-15)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[4]. (D10-16)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[3]. (D10-17)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[2]. (D10-18)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[1]. (D10-19)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_bits_q_reg[0]. (D10-20)
+ Warning: Clock rst_ni connects to data input (D) of DFF packet_epoch_q_reg. (D10-21)
+ Warning: Clock rst_ni connects to data input (D) of DFF raw_toggle_q_reg. (D10-22)
+
+Pre-DFT violations completed...
+-----------------------------------------------------------------
+
+-----------------------------------------------------------------
+  DRC Report
+
+  Total violations: 305
+
+-----------------------------------------------------------------
+
+305 PRE-DFT VIOLATIONS
+   280 Uncontrollable clock input of flip-flop violations (D1)
+     1 DFF set/reset line not controlled violation (D3)
+     2 Clock not able to capture violations (D8)
+    22 Clock feeding data input violations (D10)
+
+
+Warning: Violations occurred during test design rule checking. (TEST-124)
+
+-----------------------------------------------------------------
+  Sequential Cell Report
+
+  280 out of 280 sequential cells have violations
+
+-----------------------------------------------------------------
+
+SEQUENTIAL CELLS WITH VIOLATIONS
+      * 280 cells have test design rule violations
+         epoch_q_reg
+         raw_bits_q_reg[19]
+         raw_bits_q_reg[18]
+         raw_bits_q_reg[17]
+         raw_bits_q_reg[16]
+         raw_bits_q_reg[15]
+         raw_bits_q_reg[14]
+         raw_bits_q_reg[13]
+         raw_bits_q_reg[12]
+         raw_bits_q_reg[11]
+         raw_bits_q_reg[10]
+         raw_bits_q_reg[9]
+         raw_bits_q_reg[8]
+         raw_bits_q_reg[7]
+         raw_bits_q_reg[6]
+         raw_bits_q_reg[5]
+         raw_bits_q_reg[4]
+         raw_bits_q_reg[3]
+         raw_bits_q_reg[2]
+         raw_bits_q_reg[1]
+         raw_bits_q_reg[0]
+         packet_epoch_q_reg
+         raw_toggle_q_reg
+         sar_seen_q_reg
+         cali_en_req_q_reg
+         frame_bits_q_reg[15]
+         frame_bits_q_reg[14]
+         tx_words_q_reg[31]
+         tx_words_q_reg[30]
+         frame_bits_q_reg[18]
+         frame_bits_q_reg[17]
+         frame_ala_q_reg
+         reply_cmd_q_reg[5]
+         frame_bits_q_reg[19]
+         frame_bits_q_reg[16]
+         frame_bits_q_reg[13]
+         frame_bits_q_reg[12]
+         frame_bits_q_reg[11]
+         frame_bits_q_reg[10]
+         frame_bits_q_reg[9]
+         frame_bits_q_reg[8]
+         frame_bits_q_reg[7]
+         frame_bits_q_reg[6]
+         frame_bits_q_reg[5]
+         frame_bits_q_reg[4]
+         frame_bits_q_reg[3]
+         frame_bits_q_reg[2]
+         frame_bits_q_reg[1]
+         frame_bits_q_reg[0]
+         frame_fault_q_reg
+         tx_words_q_reg[0]
+         tx_words_q_reg[1]
+         tx_words_q_reg[2]
+         tx_words_q_reg[3]
+         tx_words_q_reg[4]
+         tx_words_q_reg[5]
+         tx_words_q_reg[6]
+         tx_words_q_reg[7]
+         tx_words_q_reg[8]
+         tx_words_q_reg[9]
+         tx_words_q_reg[10]
+         tx_words_q_reg[11]
+         tx_words_q_reg[12]
+         tx_words_q_reg[13]
+         tx_words_q_reg[17]
+         tx_words_q_reg[18]
+         tx_words_q_reg[20]
+         tx_words_q_reg[21]
+         tx_words_q_reg[22]
+         tx_words_q_reg[23]
+         tx_words_q_reg[24]
+         tx_words_q_reg[25]
+         tx_words_q_reg[26]
+         tx_words_q_reg[27]
+         tx_words_q_reg[28]
+         tx_words_q_reg[16]
+         tx_words_q_reg[19]
+         tx_words_q_reg[29]
+         reply_cmd_q_reg[6]
+         reply_cmd_q_reg[7]
+         reply_error_q_reg[0]
+         reply_error_q_reg[2]
+         reply_error_q_reg[1]
+         cdc_sync_q_reg[3]
+         cdc_sync_q_reg[2]
+         reply_cmd_q_reg[4]
+         reply_cmd_q_reg[3]
+         tx_words_q_reg[32]
+         frame_overrun_o_reg
+         tx_words_q_reg[47]
+         tx_words_q_reg[33]
+         tx_words_q_reg[34]
+         tx_words_q_reg[35]
+         tx_words_q_reg[36]
+         tx_words_q_reg[37]
+         tx_words_q_reg[38]
+         tx_words_q_reg[39]
+         tx_words_q_reg[40]
+         tx_words_q_reg[41]
+         tx_words_q_reg[42]
+         tx_words_q_reg[43]
+         tx_words_q_reg[44]
+         tx_words_q_reg[46]
+         tx_words_q_reg[45]
+         mode_wait_q_reg[7]
+         mode_wait_q_reg[11]
+         cdc_sync_q_reg[1]
+         mode_wait_q_reg[9]
+         mode_wait_q_reg[10]
+         mode_wait_q_reg[8]
+         tx_first_q_reg
+         cmd_sync_q_reg
+         cmd_seen_q_reg
+         reply_cmd_q_reg[2]
+         cal_req_trial_o_reg
+         mode_wait_q_reg[6]
+         reply_cmd_q_reg[1]
+         reply_cmd_q_reg[0]
+         cali_en_o_reg
+         meas_start_q_reg
+         mode_wait_q_reg[5]
+         ala_enable_q_reg
+         mode_wait_q_reg[4]
+         cdc_sync_q_reg[0]
+         mode_wait_q_reg[3]
+         cdc_sync_q_reg[4]
+         mode_wait_q_reg[2]
+         run_q_reg
+         mode_wait_q_reg[0]
+         ala_pending_q_reg
+         frame_valid_q_reg
+         mode_wait_q_reg[1]
+         cdc_sync_q_reg[5]
+         raw_seen_q_reg
+         cmd_state_q_reg[1]
+         cmd_state_q_reg[0]
+         cmd_state_q_reg[2]
+         tx_remaining_q_reg[0]
+         tx_remaining_q_reg[1]
+         cali_en_meta_q_reg
+         cdc_meta_q_reg[4]
+         cdc_meta_q_reg[3]
+         cdc_meta_q_reg[2]
+         cdc_meta_q_reg[0]
+         cmd_meta_q_reg
+         cdc_meta_q_reg[5]
+         cdc_meta_q_reg[1]
+         u_cali/code_o_reg[14]
+         u_cali/code_o_reg[15]
+         u_cali/timeout_o_reg
+         u_cali/code_o_reg[1]
+         u_cali/code_o_reg[2]
+         u_cali/code_o_reg[3]
+         u_cali/code_o_reg[4]
+         u_cali/code_o_reg[5]
+         u_cali/code_o_reg[6]
+         u_cali/code_o_reg[7]
+         u_cali/code_o_reg[8]
+         u_cali/code_o_reg[9]
+         u_cali/code_o_reg[10]
+         u_cali/code_o_reg[11]
+         u_cali/code_o_reg[12]
+         u_cali/code_o_reg[13]
+         u_cali/code_o_reg[16]
+         u_cali/code_o_reg[0]
+         u_cali/reverse_q_reg
+         u_cali/decision_q_reg
+         u_cali/done_o_reg
+         u_cali/target_q_reg[0]
+         u_cali/target_q_reg[4]
+         u_cali/target_q_reg[2]
+         u_cali/target_q_reg[1]
+         u_cali/target_q_reg[3]
+         u_cali/on_q_reg[19]
+         u_cali/on_q_reg[18]
+         u_cali/on_q_reg[17]
+         u_cali/on_q_reg[16]
+         u_cali/on_q_reg[15]
+         u_cali/on_q_reg[14]
+         u_cali/on_q_reg[13]
+         u_cali/on_q_reg[12]
+         u_cali/on_q_reg[11]
+         u_cali/on_q_reg[10]
+         u_cali/on_q_reg[9]
+         u_cali/on_q_reg[8]
+         u_cali/on_q_reg[7]
+         u_cali/on_q_reg[6]
+         u_cali/on_q_reg[5]
+         u_cali/on_q_reg[4]
+         u_cali/on_q_reg[3]
+         u_cali/on_q_reg[2]
+         u_cali/on_q_reg[1]
+         u_cali/on_q_reg[0]
+         u_cali/negative_q_reg[18]
+         u_cali/negative_q_reg[17]
+         u_cali/negative_q_reg[5]
+         u_cali/negative_q_reg[19]
+         u_cali/negative_q_reg[16]
+         u_cali/negative_q_reg[15]
+         u_cali/negative_q_reg[14]
+         u_cali/negative_q_reg[13]
+         u_cali/negative_q_reg[12]
+         u_cali/negative_q_reg[11]
+         u_cali/negative_q_reg[10]
+         u_cali/negative_q_reg[9]
+         u_cali/negative_q_reg[8]
+         u_cali/negative_q_reg[7]
+         u_cali/negative_q_reg[6]
+         u_cali/negative_q_reg[4]
+         u_cali/negative_q_reg[3]
+         u_cali/negative_q_reg[2]
+         u_cali/negative_q_reg[1]
+         u_cali/negative_q_reg[0]
+         u_cali/bit_q_reg[2]
+         u_cali/bit_q_reg[3]
+         u_cali/bit_q_reg[4]
+         u_cali/bit_q_reg[0]
+         u_cali/bit_q_reg[1]
+         u_cali/wait_q_reg[6]
+         u_cali/wait_q_reg[5]
+         u_cali/wait_q_reg[9]
+         u_cali/wait_q_reg[2]
+         u_cali/wait_q_reg[8]
+         u_cali/wait_q_reg[7]
+         u_cali/wait_q_reg[0]
+         u_cali/wait_q_reg[1]
+         u_cali/wait_q_reg[4]
+         u_cali/wait_q_reg[3]
+         u_cali/state_q_reg[1]
+         u_cali/state_q_reg[0]
+         u_cali/state_q_reg[2]
+         with_ala.u_ala/fault_o_reg
+         with_ala.u_ala/avg_count_o_reg[3]
+         with_ala.u_ala/done_o_reg
+         with_ala.u_ala/avg_count_o_reg[2]
+         with_ala.u_ala/avg_count_o_reg[1]
+         with_ala.u_ala/search_sum_o_reg[4]
+         with_ala.u_ala/avg_sum_o_reg[4]
+         with_ala.u_ala/avg_count_o_reg[0]
+         with_ala.u_ala/previous_q_reg
+         with_ala.u_ala/search_sum_o_reg[3]
+         with_ala.u_ala/avg_sum_o_reg[3]
+         with_ala.u_ala/search_sum_o_reg[2]
+         with_ala.u_ala/avg_sum_o_reg[2]
+         with_ala.u_ala/search_sum_o_reg[0]
+         with_ala.u_ala/avg_sum_o_reg[0]
+         with_ala.u_ala/averaging_q_reg
+         with_ala.u_ala/search_sum_o_reg[1]
+         with_ala.u_ala/avg_sum_o_reg[1]
+         with_ala.u_ala/up_q_reg[7]
+         with_ala.u_ala/up_q_reg[6]
+         with_ala.u_ala/up_q_reg[5]
+         with_ala.u_ala/up_q_reg[4]
+         with_ala.u_ala/up_q_reg[3]
+         with_ala.u_ala/up_q_reg[2]
+         with_ala.u_ala/up_q_reg[1]
+         with_ala.u_ala/up_q_reg[0]
+         with_ala.u_ala/up_q_reg[8]
+         with_ala.u_ala/up_q_reg[9]
+         with_ala.u_ala/down_q_reg[3]
+         with_ala.u_ala/down_q_reg[9]
+         with_ala.u_ala/down_q_reg[8]
+         with_ala.u_ala/down_q_reg[2]
+         with_ala.u_ala/down_q_reg[1]
+         with_ala.u_ala/down_q_reg[7]
+         with_ala.u_ala/down_q_reg[6]
+         with_ala.u_ala/down_q_reg[5]
+         with_ala.u_ala/down_q_reg[4]
+         with_ala.u_ala/down_q_reg[0]
+         with_ala.u_ala/wait_q_reg[3]
+         with_ala.u_ala/wait_q_reg[2]
+         with_ala.u_ala/index_q_reg[3]
+         with_ala.u_ala/wait_q_reg[1]
+         with_ala.u_ala/wait_q_reg[0]
+         with_ala.u_ala/index_q_reg[2]
+         with_ala.u_ala/index_q_reg[1]
+         with_ala.u_ala/state_q_reg[2]
+         with_ala.u_ala/state_q_reg[0]
+         with_ala.u_ala/index_q_reg[0]
+         with_ala.u_ala/state_q_reg[1]
+
+....Inferring feed-through connections....
+Information: Test design rule checking completed. (TEST-123)
+1
