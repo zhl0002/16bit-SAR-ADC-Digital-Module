@@ -1,16 +1,9 @@
 # 16 位 SAR ADC 数字模块 v2
 
-本版归档重新编写的六份 Verilog 源码。后续工程文件按与 v1 相同的十个阶段归档。
+v2 按数字模块组织。每个项目都设有十个阶段目录，分别归档该模块的工程文件。
 
-| 顺序 | 子项目 | 状态 |
-| --- | --- | --- |
-| 01 | [Verilog 源码](01-Verilog/) | 已归档六份源码 |
-| 02 | [RTL 设计与验证](02-RTL-Design/) | 待归档工程结果 |
-| 03 | [逻辑综合](03-Logic-Synthesis/) | 待归档工程结果 |
-| 04 | [形式等价验证](04-Formal-Verification/) | 待归档工程结果 |
-| 05 | [可测性设计（DFT）](05-Design-for-Test/) | 待归档工程结果 |
-| 06 | [布局布线（P&R）](06-Place-and-Route/) | 待归档工程结果 |
-| 07 | [物理验证（DRC 与 LVS）](07-DRC-and-LVS/) | 待归档工程结果 |
-| 08 | [寄生参数提取（PEX）](08-Parasitic-Extraction/) | 待归档工程结果 |
-| 09 | [静态时序分析（STA）](09-Static-Timing-Analysis/) | 待归档工程结果 |
-| 10 | [还未完成的部分](10-Remaining-Work/) | 待整理 |
+| 项目 | 功能 |
+| --- | --- |
+| [`cali_logic`](cali_logic/) | 控制电容失配校准测量，驱动比较器及 CDAC 开关，并输出测量码。 |
+| [`ala_logic`](ala_logic/) | 控制 ALA 比较及开关步进，输出搜索与平均统计、样本数和完成状态。 |
+| [`adc_digital_top`](adc_digital_top/) | 连接校准和可选的 ALA 模块，包含时序接口、命令与状态控制、帧缓冲和 ASIC 端 FPGA 并口。 |

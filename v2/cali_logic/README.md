@@ -1,0 +1,16 @@
+# cali_logic
+
+控制电容失配校准测量，驱动比较器及 CDAC 开关，并输出测量码。
+
+| 顺序 | 阶段 | 状态 |
+| --- | --- | --- |
+| 01 | [Verilog 源码](01-Verilog/) | 已归档源码 |
+| 02 | [RTL 设计与验证](02-RTL-Design/) | 待归档 |
+| 03 | [逻辑综合](03-Logic-Synthesis/) | 待归档 |
+| 04 | [形式等价验证](04-Formal-Verification/) | 待归档 |
+| 05 | [可测性设计（DFT）](05-Design-for-Test/) | 待归档 |
+| 06 | [布局布线（P&R）](06-Place-and-Route/) | 待归档 |
+| 07 | [物理验证（DRC 与 LVS）](07-DRC-and-LVS/) | 待归档 |
+| 08 | [寄生参数提取（PEX）](08-Parasitic-Extraction/) | 待归档 |
+| 09 | [静态时序分析（STA）](09-Static-Timing-Analysis/) | 待归档 |
+| 10 | [还未完成的部分](10-Remaining-Work/) | 待归档 |
