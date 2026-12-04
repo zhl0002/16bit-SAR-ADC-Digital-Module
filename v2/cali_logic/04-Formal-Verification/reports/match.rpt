@@ -1,0 +1,50 @@
+Reference design is 'r:/WORK/cali_logic'
+Implementation design is 'i:/WORK/cali_logic'
+Status:  Checking designs...
+Status:  Building verification models...
+Status:  Checking Design vs SVF Consistency ....
+Status:  Processing Guide Commands...
+    SVF BEGIN: Timestamp: Cpu: 0.000h, Wall: 0.002h, Mem: 1.054G, Current time: Thu Dec  3 19:21:32 2026
+    SVF END: Timestamp: Cpu: 0.000h, Wall: 0.002h, Mem: 1.054G, Current time: Thu Dec  3 19:21:32 2026
+
+***************************** Guidance Summary *****************************
+                                         Status
+Command                 Accepted   Rejected    Pending Unprocessed     Total
+----------------------------------------------------------------------------
+environment         :          4          0          0          0          4
+file_info           :          1          0          0          0          1
+mark                :          2          0          0          0          2
+transformation
+   map              :          7          0          0          0          7
+uniquify            :          7          0          0          0          7
+----------------------------------------------------------------------------
+Total               :         21          0          0          0         21
+
+
+Note: No guide_hier_map commands were found in the SVF. It is
+      important to enable guide_hier_map generation in
+      Design Compiler to avoid SVF rejections that can cause
+      aborted/failing points or long run times during verification.
+      In Design Compiler the recommended methodology uses variable
+      hdlin_enable_hier_map and command set_verification_top.
+
+SVF files read:
+      /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/cali_logic/DC/runs/v2_reference_02/cali_logic.svf
+
+SVF files produced:
+  /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/cali_logic/LEC/runs/v2_reference_02/formality_svf/
+    svf.txt
+****************************************************************************
+
+Status:  Matching...
+    
+*********************************** Matching Results ***********************************    
+ 166 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 11 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+****************************************************************************************
+
+1

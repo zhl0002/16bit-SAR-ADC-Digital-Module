@@ -1,0 +1,23 @@
+**************************************************
+Report         : status
+
+Reference      : r:/WORK/cali_logic
+Implementation : i:/WORK/cali_logic
+Version        : W-2024.09-SP3
+Date           : Thu Dec  3 19:21:33 2026
+**************************************************
+
+
+********************************* Verification Results *********************************
+Verification SUCCEEDED
+----------------------
+ Reference design: r:/WORK/cali_logic
+ Implementation design: i:/WORK/cali_logic
+ 166 Passing compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)           0       0       0       0      82      84       0     166
+Failing (not equivalent)       0       0       0       0       0       0       0       0
+****************************************************************************************
+1
