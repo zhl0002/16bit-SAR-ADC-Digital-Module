@@ -1,0 +1,23 @@
+**************************************************
+Report         : status
+
+Reference      : r:/WORK/ala_logic
+Implementation : i:/WORK/ala_logic
+Version        : W-2024.09-SP3
+Date           : Thu Dec  3 19:32:32 2026
+**************************************************
+
+
+********************************* Verification Results *********************************
+Verification SUCCEEDED
+----------------------
+ Reference design: r:/WORK/ala_logic
+ Implementation design: i:/WORK/ala_logic
+ 88 Passing compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)           0       0       0       0      39      49       0      88
+Failing (not equivalent)       0       0       0       0       0       0       0       0
+****************************************************************************************
+1

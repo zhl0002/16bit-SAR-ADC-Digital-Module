@@ -1,0 +1,163 @@
+Cell Min-Routing-Layer = METAL2
+Cell Max-Routing-Layer = METAL6
+Turn off antenna since no rule is specified
+Information: Option route.detail.force_end_on_preferred_grid will be ignored since none of the layers have preferred grid. (ZRT-703)
+Info: number of net_type_blockage: 0 
+Information: Via ladder engine would be activated for pattern must join connection in certain commands. Please refer to man-page for the command list. (ZRT-619)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 10.05 outside the layer range. (ZRT-707)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 10.05 outside the layer range on clock nets. (ZRT-718)
+Information: When applicable layer based tapering will taper up to 0.00 in distance from the pin. (ZRT-706)
+Warning: Standard cell pin AOI221X1/A1 has no valid via regions. (ZRT-044)
+Warning: Standard cell pin AOI221X1/C0 has no valid via regions. (ZRT-044)
+Warning: Standard cell pin AOI221X1/Y has no valid via regions. (ZRT-044)
+Warning: Standard cell pin OAI32X1/B0 has no valid via regions. (ZRT-044)
+Warning: Standard cell pin AOI32X1/Y has no valid via regions. (ZRT-044)
+Warning: Standard cell pin XOR2XL/B has no valid via regions. (ZRT-044)
+Warning: Standard cell pin XOR2XL/Y has no valid via regions. (ZRT-044)
+Warning: Standard cell pin AOI211X1/B0 has no valid via regions. (ZRT-044)
+Warning: Standard cell pin XOR2X1/B has no valid via regions. (ZRT-044)
+Warning: Standard cell pin XOR2X1/Y has no valid via regions. (ZRT-044)
+Warning: Standard cell pin OAI22X1/Y has no valid via regions. (ZRT-044)
+Warning: Standard cell pin XNOR2X1/B has no valid via regions. (ZRT-044)
+Warning: Standard cell pin NOR4BX1/C has no valid via regions. (ZRT-044)
+Warning: Standard cell pin XNOR2X1/Y has no valid via regions. (ZRT-044)
+Warning: Standard cell pin NOR4BX1/D has no valid via regions. (ZRT-044)
+Warning: Standard cell pin NOR4X1/B has no valid via regions. (ZRT-044)
+Warning: Standard cell pin DLY3X1/Y has no valid via regions. (ZRT-044)
+Warning: Standard cell pin DLY4X1/Y has no valid via regions. (ZRT-044)
+Warning: Standard cell pin NAND4X1/A has no valid via regions. (ZRT-044)
+Warning: Standard cell pin AND4X2/C has no valid via regions. (ZRT-044)
+Warning: Standard cell pin OAI21XL/Y has no valid via regions. (ZRT-044)
+Warning: Standard cell pin BUFX2/Y has no valid via regions. (ZRT-044)
+Warning: Standard cell pin NOR3X1/A has no valid via regions. (ZRT-044)
+Warning: Standard cell pin NAND3X1/A has no valid via regions. (ZRT-044)
+Warning: Standard cell pin OAI2BB1X1/Y has no valid via regions. (ZRT-044)
+Warning: Standard cell pin AOI2BB1X1/Y has no valid via regions. (ZRT-044)
+Warning: Standard cell pin AOI21X1/A0 has no valid via regions. (ZRT-044)
+Warning: Standard cell pin AOI21X1/B0 has no valid via regions. (ZRT-044)
+Warning: Standard cell pin XNOR2XL/B has no valid via regions. (ZRT-044)
+Warning: Standard cell pin XNOR2XL/Y has no valid via regions. (ZRT-044)
+Warning: Standard cell pin INVX12/A has no valid via regions. (ZRT-044)
+Warning: Standard cell pin CLKBUFXL/Y has no valid via regions. (ZRT-044)
+Warning: Standard cell pin DLY2X1/Y has no valid via regions. (ZRT-044)
+
+
+Start checking for open nets ... 
+
+Total number of nets = 565, of which 0 are not extracted
+Total number of open nets = 0, of which 0 are frozen
+
+Check 565 nets, 0 have Errors
+
+[CHECK OPEN NETS] Elapsed real time: 0:00:00 
+[CHECK OPEN NETS] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[CHECK OPEN NETS] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[CHECK OPEN NETS] Total (MB): Used   13  Alloctr   14  Proc 6260 
+Printing options for 'route.common.*'
+common.eco_route_fix_existing_drc                       :	 true                
+common.verbose_level                                    :	 0                   
+
+Printing options for 'route.detail.*'
+detail.eco_route_use_soft_spacing_for_timing_optimization:	 true                
+
+Printing options for 'route.auto_via_ladder.*'
+
+
+Begin full DRC check ...
+
+Information: Using 3 threads for routing. (ZRT-444)
+Checked	1/1 Partitions, Violations =	0
+[DRC CHECK] Elapsed real time: 0:00:00 
+[DRC CHECK] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[DRC CHECK] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[DRC CHECK] Total (MB): Used   97  Alloctr   98  Proc 6260 
+Warning: No antenna rules defined, Skip antenna analysis. (ZRT-309)
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	0
+
+
+Total Wire Length =                    27998 micron
+Total Number of Contacts =             5077
+Total Number of Wires =                5407
+Total Number of PtConns =              518
+Total Number of Routed Wires =       5168
+Total Routed Wire Length =           27808 micron
+Total Number of Routed Contacts =       5077
+	Layer    METAL1 :        266 micron
+	Layer    METAL2 :       8511 micron
+	Layer    METAL3 :      12174 micron
+	Layer    METAL4 :       5585 micron
+	Layer    METAL5 :       1153 micron
+	Layer    METAL6 :        119 micron
+	Via        via5 :          8
+	Via        via4 :         71
+	Via        via3 :        687
+	Via   via3(rot) :          3
+	Via        via2 :       2234
+	Via        via1 :        481
+	Via   via1(rot) :       1593
+
+ 
+Redundant via conversion report:
+--------------------------------
+
+  Total optimized via conversion rate =  0.00% (0 / 5077 vias)
+ 
+    Layer VIA12      =  0.00% (0      / 2074    vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (2074    vias)
+    Layer VIA23      =  0.00% (0      / 2234    vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (2234    vias)
+    Layer VIA34      =  0.00% (0      / 690     vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (690     vias)
+    Layer VIA45      =  0.00% (0      / 71      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (71      vias)
+    Layer VIA56      =  0.00% (0      / 8       vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (8       vias)
+ 
+  Total double via conversion rate    =  0.00% (0 / 5077 vias)
+ 
+    Layer VIA12      =  0.00% (0      / 2074    vias)
+    Layer VIA23      =  0.00% (0      / 2234    vias)
+    Layer VIA34      =  0.00% (0      / 690     vias)
+    Layer VIA45      =  0.00% (0      / 71      vias)
+    Layer VIA56      =  0.00% (0      / 8       vias)
+ 
+  The optimized via conversion rate based on total routed via count =  0.00% (0 / 5077 vias)
+ 
+    Layer VIA12      =  0.00% (0      / 2074    vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (2074    vias)
+    Layer VIA23      =  0.00% (0      / 2234    vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (2234    vias)
+    Layer VIA34      =  0.00% (0      / 690     vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (690     vias)
+    Layer VIA45      =  0.00% (0      / 71      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (71      vias)
+    Layer VIA56      =  0.00% (0      / 8       vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (8       vias)
+ 
+
+
+Verify Summary:
+
+Total number of nets = 565, of which 0 are not extracted
+Total number of open nets = 0, of which 0 are frozen
+Total number of excluded ports = 0 ports of 0 unplaced cells connected to 0 nets
+                                 0 ports without pins of 0 cells connected to 0 nets
+                                 0 ports of 0 cover cells connected to 0 non-pg nets
+Total number of DRCs = 0
+Total number of antenna violations = no antenna rules defined
+Total number of tie to rail violations = not checked
+Total number of tie to rail directly violations = not checked
+
+
