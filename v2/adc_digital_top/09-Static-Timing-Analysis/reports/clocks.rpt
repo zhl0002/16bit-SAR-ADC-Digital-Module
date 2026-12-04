@@ -1,0 +1,22 @@
+****************************************
+Report : clock
+Design : adc_digital_top
+Version: W-2024.09-SP3
+Date   : Fri Dec  4 00:12:56 2026
+****************************************
+
+Attributes:
+    p - Propagated clock
+    G - Generated  clock
+    I - Inactive   clock
+
+Clock             Period          Waveform            Attrs     Sources
+-----------------------------------------------------------------------
+analog_in_clk      20.00          {0 10}              p         {clk_in_i}
+dig_clk            10.00          {0 5}               p         {clk_dig_i}
+sar_capture_event
+                  100.00          {0 50}              p         {U373/Y}
+srm_reset_event
+                  100.00          {0 50}              p         {srm_reset_i}
+
+1

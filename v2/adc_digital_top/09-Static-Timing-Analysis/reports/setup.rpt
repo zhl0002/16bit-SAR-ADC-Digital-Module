@@ -1,0 +1,534 @@
+****************************************
+Report : timing
+	-path_type full_clock_expanded
+	-delay_type max
+	-slack_lesser_than 1000000.0000
+	-max_paths 10
+	-sort_by slack
+Design : adc_digital_top
+Version: W-2024.09-SP3
+Date   : Fri Dec  4 00:12:56 2026
+****************************************
+
+
+  Startpoint: tx_remaining_q_reg[0]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: tx_words_q_reg[19]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Last common pin: clk_dig_i
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_dig_i (in)                                        0.0000 &   0.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
+  ZCTSBUF_14153_295/Y (BUFX8)                           0.1344 &   0.4302 r
+  tx_remaining_q_reg[0]/CK (SDFFRHQXL)                  0.0023 &   0.4326 r
+  tx_remaining_q_reg[0]/Q (SDFFRHQXL)                   0.3776 &   0.8102 f
+  U664/Y (NOR2X1)                                       0.1557 &   0.9659 r
+  U363/Y (CLKINVX2)                                     0.5573 &   1.5232 f
+  U663/Y (OR2X1)                                        0.3857 &   1.9089 f
+  U659/Y (NOR2BX1)                                      1.1768 &   3.0856 r
+  U368/Y (INVX1)                                       -0.0179 &   3.0677 f
+  U365/Y (INVX1)                                        0.5368 &   3.6045 r
+  U658/Y (NOR2X2)                                       0.4424 &   4.0470 f
+  U362/Y (INVX1)                                        0.1176 &   4.1646 r
+  U361/Y (INVX1)                                        0.4096 &   4.5742 f
+  U569/Y (AOI22X1)                                      0.2172 &   4.7914 r
+  U568/Y (INVX1)                                        0.0406 &   4.8321 f
+  U567/Y (AOI221X1)                                     0.1286 &   4.9607 r
+  U566/Y (INVX1)                                        0.0387 &   4.9994 f
+  tx_words_q_reg[19]/D (SDFFRHQXL)                      0.0001 &   4.9995 f
+  data arrival time                                                4.9995
+
+  clock dig_clk (rise edge)                            10.0000    10.0000
+  clock source latency                                  0.0000    10.0000
+  clk_dig_i (in)                                        0.0000 &  10.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &  10.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &  10.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &  10.2958 r
+  tx_words_q_reg[19]/CK (SDFFRHQXL)                     0.0052 &  10.3010 r
+  clock reconvergence pessimism                         0.0000    10.3010
+  library setup time                                   -0.2572    10.0437
+  data required time                                              10.0437
+  ------------------------------------------------------------------------------
+  data required time                                              10.0437
+  data arrival time                                               -4.9995
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      5.0443
+
+
+  Startpoint: tx_remaining_q_reg[0]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: tx_words_q_reg[35]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Last common pin: clk_dig_i
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_dig_i (in)                                        0.0000 &   0.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
+  ZCTSBUF_14153_295/Y (BUFX8)                           0.1344 &   0.4302 r
+  tx_remaining_q_reg[0]/CK (SDFFRHQXL)                  0.0023 &   0.4326 r
+  tx_remaining_q_reg[0]/Q (SDFFRHQXL)                   0.3776 &   0.8102 f
+  U664/Y (NOR2X1)                                       0.1557 &   0.9659 r
+  U363/Y (CLKINVX2)                                     0.5573 &   1.5231 f
+  U663/Y (OR2X1)                                        0.3857 &   1.9089 f
+  U659/Y (NOR2BX1)                                      1.1768 &   3.0856 r
+  U368/Y (INVX1)                                       -0.0179 &   3.0677 f
+  U365/Y (INVX1)                                        0.5368 &   3.6045 r
+  U658/Y (NOR2X2)                                       0.4424 &   4.0470 f
+  U362/Y (INVX1)                                        0.1176 &   4.1646 r
+  U361/Y (INVX1)                                        0.4096 &   4.5742 f
+  U573/Y (AOI22X1)                                      0.2517 &   4.8260 r
+  U572/Y (INVX1)                                        0.0431 &   4.8691 f
+  U571/Y (AOI221X1)                                     0.1385 &   5.0076 r
+  U570/Y (INVX1)                                        0.0474 &   5.0551 f
+  tx_words_q_reg[35]/D (SDFFRHQXL)                      0.0001 &   5.0552 f
+  data arrival time                                                5.0552
+
+  clock dig_clk (rise edge)                            10.0000    10.0000
+  clock source latency                                  0.0000    10.0000
+  clk_dig_i (in)                                        0.0000 &  10.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &  10.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &  10.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &  10.2958 r
+  ZCTSBUF_14153_295/Y (BUFX8)                           0.1344 &  10.4302 r
+  tx_words_q_reg[35]/CK (SDFFRHQXL)                     0.0024 &  10.4326 r
+  clock reconvergence pessimism                         0.0000    10.4326
+  library setup time                                   -0.2603    10.1724
+  data required time                                              10.1724
+  ------------------------------------------------------------------------------
+  data required time                                              10.1724
+  data arrival time                                               -5.0552
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      5.1172
+
+
+  Startpoint: tx_remaining_q_reg[0]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: tx_words_q_reg[45]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Last common pin: clk_dig_i
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_dig_i (in)                                        0.0000 &   0.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
+  ZCTSBUF_14153_295/Y (BUFX8)                           0.1344 &   0.4302 r
+  tx_remaining_q_reg[0]/CK (SDFFRHQXL)                  0.0023 &   0.4326 r
+  tx_remaining_q_reg[0]/Q (SDFFRHQXL)                   0.3776 &   0.8102 f
+  U664/Y (NOR2X1)                                       0.1557 &   0.9659 r
+  U363/Y (CLKINVX2)                                     0.5573 &   1.5231 f
+  U663/Y (OR2X1)                                        0.3857 &   1.9089 f
+  U659/Y (NOR2BX1)                                      1.1768 &   3.0856 r
+  U368/Y (INVX1)                                       -0.0179 &   3.0677 f
+  U365/Y (INVX1)                                        0.5368 &   3.6045 r
+  U658/Y (NOR2X2)                                       0.4424 &   4.0470 f
+  U362/Y (INVX1)                                        0.1176 &   4.1646 r
+  U361/Y (INVX1)                                        0.4096 &   4.5742 f
+  U657/Y (AOI22X1)                                      0.2349 &   4.8091 r
+  U656/Y (INVX1)                                        0.0430 &   4.8522 f
+  U655/Y (AOI221X1)                                     0.1262 &   4.9784 r
+  U654/Y (INVX1)                                        0.0523 &   5.0307 f
+  tx_words_q_reg[45]/D (SDFFRHQXL)                      0.0001 &   5.0308 f
+  data arrival time                                                5.0308
+
+  clock dig_clk (rise edge)                            10.0000    10.0000
+  clock source latency                                  0.0000    10.0000
+  clk_dig_i (in)                                        0.0000 &  10.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &  10.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &  10.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &  10.2958 r
+  ZCTSBUF_4510_293/Y (BUFX12)                           0.1339 &  10.4297 r
+  tx_words_q_reg[45]/CK (SDFFRHQXL)                     0.0020 &  10.4317 r
+  clock reconvergence pessimism                         0.0000    10.4317
+  library setup time                                   -0.2607    10.1710
+  data required time                                              10.1710
+  ------------------------------------------------------------------------------
+  data required time                                              10.1710
+  data arrival time                                               -5.0308
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      5.1402
+
+
+  Startpoint: tx_remaining_q_reg[0]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: tx_words_q_reg[24]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Last common pin: clk_dig_i
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_dig_i (in)                                        0.0000 &   0.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
+  ZCTSBUF_14153_295/Y (BUFX8)                           0.1344 &   0.4302 r
+  tx_remaining_q_reg[0]/CK (SDFFRHQXL)                  0.0023 &   0.4326 r
+  tx_remaining_q_reg[0]/Q (SDFFRHQXL)                   0.3776 &   0.8102 f
+  U664/Y (NOR2X1)                                       0.1557 &   0.9659 r
+  U363/Y (CLKINVX2)                                     0.5573 &   1.5232 f
+  U663/Y (OR2X1)                                        0.3857 &   1.9089 f
+  U659/Y (NOR2BX1)                                      1.1768 &   3.0856 r
+  U368/Y (INVX1)                                       -0.0179 &   3.0677 f
+  U365/Y (INVX1)                                        0.5368 &   3.6045 r
+  U658/Y (NOR2X2)                                       0.4424 &   4.0470 f
+  U362/Y (INVX1)                                        0.1176 &   4.1646 r
+  U361/Y (INVX1)                                        0.4096 &   4.5742 f
+  U593/Y (AOI22X1)                                      0.2166 &   4.7909 r
+  U592/Y (INVX1)                                        0.0470 &   4.8379 f
+  U591/Y (AOI221X1)                                     0.1499 &   4.9878 r
+  U590/Y (INVX1)                                        0.0353 &   5.0231 f
+  tx_words_q_reg[24]/D (SDFFRHQXL)                      0.0000 &   5.0231 f
+  data arrival time                                                5.0231
+
+  clock dig_clk (rise edge)                            10.0000    10.0000
+  clock source latency                                  0.0000    10.0000
+  clk_dig_i (in)                                        0.0000 &  10.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &  10.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &  10.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &  10.2958 r
+  ZCTSBUF_6999_291/Y (BUFX16)                           0.1274 &  10.4232 r
+  tx_words_q_reg[24]/CK (SDFFRHQXL)                     0.0015 &  10.4246 r
+  clock reconvergence pessimism                         0.0000    10.4246
+  library setup time                                   -0.2588    10.1658
+  data required time                                              10.1658
+  ------------------------------------------------------------------------------
+  data required time                                              10.1658
+  data arrival time                                               -5.0231
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      5.1427
+
+
+  Startpoint: tx_remaining_q_reg[0]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: tx_words_q_reg[21]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Last common pin: clk_dig_i
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_dig_i (in)                                        0.0000 &   0.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
+  ZCTSBUF_14153_295/Y (BUFX8)                           0.1344 &   0.4302 r
+  tx_remaining_q_reg[0]/CK (SDFFRHQXL)                  0.0023 &   0.4326 r
+  tx_remaining_q_reg[0]/Q (SDFFRHQXL)                   0.3776 &   0.8102 f
+  U664/Y (NOR2X1)                                       0.1557 &   0.9659 r
+  U363/Y (CLKINVX2)                                     0.5573 &   1.5231 f
+  U663/Y (OR2X1)                                        0.3857 &   1.9089 f
+  U659/Y (NOR2BX1)                                      1.1768 &   3.0856 r
+  U368/Y (INVX1)                                       -0.0179 &   3.0677 f
+  U365/Y (INVX1)                                        0.5368 &   3.6045 r
+  U658/Y (NOR2X2)                                       0.4424 &   4.0470 f
+  U362/Y (INVX1)                                        0.1176 &   4.1646 r
+  U361/Y (INVX1)                                        0.4096 &   4.5742 f
+  U581/Y (AOI22X1)                                      0.2130 &   4.7873 r
+  U580/Y (INVX1)                                        0.0455 &   4.8328 f
+  U579/Y (AOI221X1)                                     0.1402 &   4.9730 r
+  U578/Y (INVX1)                                        0.0335 &   5.0065 f
+  tx_words_q_reg[21]/D (SDFFRHQXL)                      0.0000 &   5.0065 f
+  data arrival time                                                5.0065
+
+  clock dig_clk (rise edge)                            10.0000    10.0000
+  clock source latency                                  0.0000    10.0000
+  clk_dig_i (in)                                        0.0000 &  10.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &  10.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &  10.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &  10.2958 r
+  ZCTSBUF_4510_293/Y (BUFX12)                           0.1339 &  10.4297 r
+  tx_words_q_reg[21]/CK (SDFFRHQXL)                     0.0013 &  10.4310 r
+  clock reconvergence pessimism                         0.0000    10.4310
+  library setup time                                   -0.2582    10.1729
+  data required time                                              10.1729
+  ------------------------------------------------------------------------------
+  data required time                                              10.1729
+  data arrival time                                               -5.0065
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      5.1663
+
+
+  Startpoint: tx_remaining_q_reg[0]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: tx_words_q_reg[43]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Last common pin: clk_dig_i
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_dig_i (in)                                        0.0000 &   0.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
+  ZCTSBUF_14153_295/Y (BUFX8)                           0.1344 &   0.4302 r
+  tx_remaining_q_reg[0]/CK (SDFFRHQXL)                  0.0023 &   0.4326 r
+  tx_remaining_q_reg[0]/Q (SDFFRHQXL)                   0.3776 &   0.8102 f
+  U664/Y (NOR2X1)                                       0.1557 &   0.9659 r
+  U363/Y (CLKINVX2)                                     0.5573 &   1.5231 f
+  U663/Y (OR2X1)                                        0.3857 &   1.9089 f
+  U659/Y (NOR2BX1)                                      1.1768 &   3.0856 r
+  U368/Y (INVX1)                                       -0.0179 &   3.0677 f
+  U365/Y (INVX1)                                        0.5368 &   3.6045 r
+  U658/Y (NOR2X2)                                       0.4424 &   4.0470 f
+  U362/Y (INVX1)                                        0.1176 &   4.1646 r
+  U361/Y (INVX1)                                        0.4096 &   4.5742 f
+  U451/Y (AOI22X1)                                      0.2442 &   4.8185 r
+  U450/Y (OAI2BB1X1)                                    0.0545 &   4.8730 f
+  tx_words_q_reg[43]/D (SDFFRHQXL)                      0.0001 &   4.8730 f
+  data arrival time                                                4.8730
+
+  clock dig_clk (rise edge)                            10.0000    10.0000
+  clock source latency                                  0.0000    10.0000
+  clk_dig_i (in)                                        0.0000 &  10.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &  10.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &  10.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &  10.2958 r
+  ZCTSBUF_4510_293/Y (BUFX12)                           0.1339 &  10.4297 r
+  tx_words_q_reg[43]/CK (SDFFRHQXL)                     0.0020 &  10.4317 r
+  clock reconvergence pessimism                         0.0000    10.4317
+  library setup time                                   -0.2626    10.1691
+  data required time                                              10.1691
+  ------------------------------------------------------------------------------
+  data required time                                              10.1691
+  data arrival time                                               -4.8730
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      5.2961
+
+
+  Startpoint: tx_remaining_q_reg[0]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: tx_words_q_reg[34]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Last common pin: clk_dig_i
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_dig_i (in)                                        0.0000 &   0.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
+  ZCTSBUF_14153_295/Y (BUFX8)                           0.1344 &   0.4302 r
+  tx_remaining_q_reg[0]/CK (SDFFRHQXL)                  0.0023 &   0.4326 r
+  tx_remaining_q_reg[0]/Q (SDFFRHQXL)                   0.3776 &   0.8102 f
+  U664/Y (NOR2X1)                                       0.1557 &   0.9659 r
+  U363/Y (CLKINVX2)                                     0.5573 &   1.5231 f
+  U663/Y (OR2X1)                                        0.3857 &   1.9089 f
+  U659/Y (NOR2BX1)                                      1.1768 &   3.0856 r
+  U368/Y (INVX1)                                       -0.0179 &   3.0677 f
+  U365/Y (INVX1)                                        0.5368 &   3.6045 r
+  U658/Y (NOR2X2)                                       0.4424 &   4.0470 f
+  U362/Y (INVX1)                                        0.1176 &   4.1646 r
+  U361/Y (INVX1)                                        0.4096 &   4.5742 f
+  U462/Y (AOI22X1)                                      0.2420 &   4.8162 r
+  U461/Y (OAI2BB1X1)                                    0.0565 &   4.8728 f
+  tx_words_q_reg[34]/D (SDFFRHQXL)                      0.0001 &   4.8729 f
+  data arrival time                                                4.8729
+
+  clock dig_clk (rise edge)                            10.0000    10.0000
+  clock source latency                                  0.0000    10.0000
+  clk_dig_i (in)                                        0.0000 &  10.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &  10.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &  10.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &  10.2958 r
+  ZCTSBUF_14153_295/Y (BUFX8)                           0.1344 &  10.4302 r
+  tx_words_q_reg[34]/CK (SDFFRHQXL)                     0.0023 &  10.4325 r
+  clock reconvergence pessimism                         0.0000    10.4325
+  library setup time                                   -0.2629    10.1696
+  data required time                                              10.1696
+  ------------------------------------------------------------------------------
+  data required time                                              10.1696
+  data arrival time                                               -4.8729
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      5.2967
+
+
+  Startpoint: tx_remaining_q_reg[0]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: tx_words_q_reg[38]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Last common pin: clk_dig_i
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_dig_i (in)                                        0.0000 &   0.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
+  ZCTSBUF_14153_295/Y (BUFX8)                           0.1344 &   0.4302 r
+  tx_remaining_q_reg[0]/CK (SDFFRHQXL)                  0.0023 &   0.4326 r
+  tx_remaining_q_reg[0]/Q (SDFFRHQXL)                   0.3776 &   0.8102 f
+  U664/Y (NOR2X1)                                       0.1557 &   0.9659 r
+  U363/Y (CLKINVX2)                                     0.5573 &   1.5231 f
+  U663/Y (OR2X1)                                        0.3857 &   1.9089 f
+  U659/Y (NOR2BX1)                                      1.1768 &   3.0856 r
+  U368/Y (INVX1)                                       -0.0179 &   3.0677 f
+  U365/Y (INVX1)                                        0.5368 &   3.6045 r
+  U658/Y (NOR2X2)                                       0.4424 &   4.0470 f
+  U362/Y (INVX1)                                        0.1176 &   4.1646 r
+  U361/Y (INVX1)                                        0.4096 &   4.5742 f
+  U445/Y (AOI22X1)                                      0.2428 &   4.8171 r
+  U444/Y (OAI2BB1X1)                                    0.0553 &   4.8724 f
+  tx_words_q_reg[38]/D (SDFFRHQXL)                      0.0001 &   4.8725 f
+  data arrival time                                                4.8725
+
+  clock dig_clk (rise edge)                            10.0000    10.0000
+  clock source latency                                  0.0000    10.0000
+  clk_dig_i (in)                                        0.0000 &  10.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &  10.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &  10.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &  10.2958 r
+  ZCTSBUF_14153_295/Y (BUFX8)                           0.1344 &  10.4302 r
+  tx_words_q_reg[38]/CK (SDFFRHQXL)                     0.0025 &  10.4327 r
+  clock reconvergence pessimism                         0.0000    10.4327
+  library setup time                                   -0.2627    10.1700
+  data required time                                              10.1700
+  ------------------------------------------------------------------------------
+  data required time                                              10.1700
+  data arrival time                                               -4.8725
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      5.2976
+
+
+  Startpoint: tx_remaining_q_reg[0]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: tx_words_q_reg[41]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Last common pin: clk_dig_i
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_dig_i (in)                                        0.0000 &   0.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
+  ZCTSBUF_14153_295/Y (BUFX8)                           0.1344 &   0.4302 r
+  tx_remaining_q_reg[0]/CK (SDFFRHQXL)                  0.0023 &   0.4326 r
+  tx_remaining_q_reg[0]/Q (SDFFRHQXL)                   0.3776 &   0.8102 f
+  U664/Y (NOR2X1)                                       0.1557 &   0.9659 r
+  U363/Y (CLKINVX2)                                     0.5573 &   1.5231 f
+  U663/Y (OR2X1)                                        0.3857 &   1.9089 f
+  U659/Y (NOR2BX1)                                      1.1768 &   3.0856 r
+  U368/Y (INVX1)                                       -0.0179 &   3.0677 f
+  U365/Y (INVX1)                                        0.5368 &   3.6045 r
+  U658/Y (NOR2X2)                                       0.4424 &   4.0470 f
+  U362/Y (INVX1)                                        0.1176 &   4.1646 r
+  U361/Y (INVX1)                                        0.4096 &   4.5742 f
+  U599/Y (AOI22X1)                                      0.2441 &   4.8184 r
+  U598/Y (OAI2BB1X1)                                    0.0502 &   4.8685 f
+  tx_words_q_reg[41]/D (SDFFRHQXL)                      0.0001 &   4.8686 f
+  data arrival time                                                4.8686
+
+  clock dig_clk (rise edge)                            10.0000    10.0000
+  clock source latency                                  0.0000    10.0000
+  clk_dig_i (in)                                        0.0000 &  10.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &  10.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &  10.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &  10.2958 r
+  ZCTSBUF_4510_293/Y (BUFX12)                           0.1339 &  10.4297 r
+  tx_words_q_reg[41]/CK (SDFFRHQXL)                     0.0020 &  10.4317 r
+  clock reconvergence pessimism                         0.0000    10.4317
+  library setup time                                   -0.2618    10.1699
+  data required time                                              10.1699
+  ------------------------------------------------------------------------------
+  data required time                                              10.1699
+  data arrival time                                               -4.8686
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      5.3013
+
+
+  Startpoint: tx_remaining_q_reg[0]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: tx_words_q_reg[33]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Last common pin: clk_dig_i
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_dig_i (in)                                        0.0000 &   0.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &   0.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &   0.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &   0.2958 r
+  ZCTSBUF_14153_295/Y (BUFX8)                           0.1344 &   0.4302 r
+  tx_remaining_q_reg[0]/CK (SDFFRHQXL)                  0.0023 &   0.4326 r
+  tx_remaining_q_reg[0]/Q (SDFFRHQXL)                   0.3776 &   0.8102 f
+  U664/Y (NOR2X1)                                       0.1557 &   0.9659 r
+  U363/Y (CLKINVX2)                                     0.5573 &   1.5231 f
+  U663/Y (OR2X1)                                        0.3857 &   1.9089 f
+  U659/Y (NOR2BX1)                                      1.1768 &   3.0856 r
+  U368/Y (INVX1)                                       -0.0179 &   3.0677 f
+  U365/Y (INVX1)                                        0.5368 &   3.6045 r
+  U658/Y (NOR2X2)                                       0.4424 &   4.0470 f
+  U362/Y (INVX1)                                        0.1176 &   4.1646 r
+  U361/Y (INVX1)                                        0.4096 &   4.5742 f
+  U464/Y (AOI22X1)                                      0.2426 &   4.8168 r
+  U463/Y (OAI2BB1X1)                                    0.0494 &   4.8662 f
+  tx_words_q_reg[33]/D (SDFFRHQXL)                      0.0001 &   4.8663 f
+  data arrival time                                                4.8663
+
+  clock dig_clk (rise edge)                            10.0000    10.0000
+  clock source latency                                  0.0000    10.0000
+  clk_dig_i (in)                                        0.0000 &  10.0000 r
+  ZCTSINV_12_300/Y (INVX4)                              0.0276 &  10.0276 f
+  U686/Y (MXI2X4)                                       0.0765 &  10.1041 r
+  ZCTSBUF_15115_298/Y (BUFX12)                          0.1917 &  10.2958 r
+  ZCTSBUF_14153_295/Y (BUFX8)                           0.1344 &  10.4302 r
+  tx_words_q_reg[33]/CK (SDFFRHQXL)                     0.0023 &  10.4325 r
+  clock reconvergence pessimism                         0.0000    10.4325
+  library setup time                                   -0.2617    10.1708
+  data required time                                              10.1708
+  ------------------------------------------------------------------------------
+  data required time                                              10.1708
+  data arrival time                                               -4.8663
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      5.3045
+
+Warning: report_timing has satisfied the max_paths criteria. There are 371 further endpoints which have paths of interest with slack less than 1000000.0000 that were not considered when generating this report. (UITE-502)
+
+1
