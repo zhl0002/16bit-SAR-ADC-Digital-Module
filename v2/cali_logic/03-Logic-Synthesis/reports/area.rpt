@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : cali_logic
+Version: W-2024.09-SP3
+Date   : Thu Dec  3 19:14:57 2026
+****************************************
+
+Library(s) Used:
+
+    typical (File: /home/yian/PDK/SMIC18_DIGITAL/sc/synopsys/typical.db)
+
+Number of ports:                           93
+Number of nets:                           555
+Number of cells:                          544
+Number of combinational cells:            460
+Number of sequential cells:                84
+Number of macros/black boxes:               0
+Number of buf/inv:                        117
+Number of references:                      36
+
+Combinational area:               5741.366487
+Buf/Inv area:                      804.988810
+Noncombinational area:            5867.769653
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 11609.136140
+Total area:                 undefined
+1
