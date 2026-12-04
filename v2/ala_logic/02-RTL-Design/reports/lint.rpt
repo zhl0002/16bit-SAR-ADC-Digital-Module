@@ -1,0 +1,488 @@
+Lint-[NS] Null statement
+../../tb/tb_ala_logic_v2.sv, 27
+  Null statement is used in following verilog source.
+  Source info:         @(negedge clk);
+
+Lint-[NS] Null statement
+../../tb/tb_ala_logic_v2.sv, 29
+  Null statement is used in following verilog source.
+  Source info:         #1;
+
+Lint-[NS] Null statement
+../../tb/tb_ala_logic_v2.sv, 36
+  Null statement is used in following verilog source.
+  Source info:         @(negedge clk);
+
+Lint-[NS] Null statement
+../../tb/tb_ala_logic_v2.sv, 42
+  Null statement is used in following verilog source.
+  Source info:         @(negedge clk);
+
+Lint-[NS] Null statement
+../../tb/tb_ala_logic_v2.sv, 46
+  Null statement is used in following verilog source.
+  Source info:         @(negedge clk);
+
+Lint-[NS] Null statement
+../../tb/tb_ala_logic_v2.sv, 51
+  Null statement is used in following verilog source.
+  Source info:         while (!cmp_clk && !done) @(negedge clk);
+
+Lint-[NS] Null statement
+../../tb/tb_ala_logic_v2.sv, 59
+  Null statement is used in following verilog source.
+  Source info:         @(negedge clk);
+
+Lint-[NS] Null statement
+../../tb/tb_ala_logic_v2.sv, 63
+  Null statement is used in following verilog source.
+  Source info:         @(negedge clk);
+
+Lint-[NS] Null statement
+../../tb/tb_ala_logic_v2.sv, 69
+  Null statement is used in following verilog source.
+  Source info:         @(negedge clk);
+
+Lint-[NS] Null statement
+../../tb/tb_ala_logic_v2.sv, 106
+  Null statement is used in following verilog source.
+  Source info:         while (!done) @(negedge clk);
+
+Lint-[NS] Null statement
+../../tb/tb_ala_logic_v2.sv, 141
+  Null statement is used in following verilog source.
+  Source info:         #2000000;
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 48
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: wait_q <= 0;
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 49
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: index_q <= 0;
+  Expression: index_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 50
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: previous_q <= 0;
+  Expression: previous_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 51
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: averaging_q <= 0;
+  Expression: averaging_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 52
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: down_q <= 0;
+  Expression: down_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 53
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: up_q <= 0;
+  Expression: up_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 54
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 5-bit LHS target:
+  Source info: search_sum_o <= 0;
+  Expression: search_sum_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 55
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 5-bit LHS target:
+  Source info: avg_sum_o <= 0;
+  Expression: avg_sum_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 56
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: avg_count_o <= 0;
+  Expression: avg_count_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 57
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done_o <= 0;
+  Expression: done_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 58
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: fault_o <= 0;
+  Expression: fault_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 60
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done_o <= 0;
+  Expression: done_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 65
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done_o <= 1;
+  Expression: done_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 66
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: fault_o <= 1;
+  Expression: fault_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 71
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: index_q <= 0;
+  Expression: index_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 72
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: averaging_q <= 0;
+  Expression: averaging_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 73
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: down_q <= 0;
+  Expression: down_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 74
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: up_q <= 0;
+  Expression: up_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 75
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 5-bit LHS target:
+  Source info: search_sum_o <= 0;
+  Expression: search_sum_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 76
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 5-bit LHS target:
+  Source info: avg_sum_o <= 0;
+  Expression: avg_sum_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 77
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: avg_count_o <= 0;
+  Expression: avg_count_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 80
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: wait_q <= (SETTLE_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 89
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: wait_q <= (CMP_TIMEOUT - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 101
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: wait_q <= (CMP_TIMEOUT - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 105
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done_o <= 1;
+  Expression: done_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 106
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: fault_o <= 1;
+  Expression: fault_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 114
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: averaging_q <= 1;
+  Expression: averaging_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 119
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 16-bit wide expression is assigned to a 4-bit LHS target:
+  Source info: wait_q <= (SETTLE_CYCLES - 1'b1);
+  Expression: wait_q
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 126
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: done_o <= 1;
+  Expression: done_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../ala_logic.v, 127
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: fault_o <= 1;
+  Expression: fault_o
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 3
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: clk = 0;
+  Expression: clk
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 5
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 1;
+  Expression: rst_n
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 6
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: reset_seen = 0;
+  Expression: reset_seen
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 7
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 0;
+  Expression: start
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 7
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: slot_sync = 0;
+  Expression: slot_sync
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 7
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: slot_live = 0;
+  Expression: slot_live
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 7
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 0;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 7
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_p = 0;
+  Expression: cmp_p
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 121
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: slot_sync = 0;
+  Expression: slot_sync
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 122
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: slot_live = 0;
+  Expression: slot_live
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 129
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 1;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 131
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 0;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 28
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 0;
+  Expression: rst_n
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 32
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 0;
+  Expression: start
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 33
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 0;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 34
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: slot_live = 0;
+  Expression: slot_live
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 35
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: slot_sync = 0;
+  Expression: slot_sync
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 37
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: rst_n = 1;
+  Expression: rst_n
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 38
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: reset_seen = 1;
+  Expression: reset_seen
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 45
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 1;
+  Expression: start
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 47
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: start = 0;
+  Expression: start
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 58
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 1;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 62
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: cmp_done = 0;
+  Expression: cmp_done
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 67
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: slot_live = 0;
+  Expression: slot_live
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 68
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: slot_sync = 0;
+  Expression: slot_sync
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 79
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: search_complete = 0;
+  Expression: search_complete
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 80
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: want_down = 0;
+  Expression: want_down
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 80
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 10-bit LHS target:
+  Source info: want_up = 0;
+  Expression: want_up
+
+Lint-[WMIA-L] Width mismatch in assignment
+../../tb/tb_ala_logic_v2.sv, 92
+  Width mismatch between LHS and RHS is found in assignment:
+  The following 32-bit wide expression is assigned to a 1-bit LHS target:
+  Source info: search_complete = 1;
+  Expression: search_complete
+
+Lint-[ULCO] Unequal length in comparison operator
+../../tb/tb_ala_logic_v2.sv, 98
+tb_ala_logic_v2, "($signed(search_sum) != ss)"
+  A left 5-bit expression is compared to a right 32-bit expression.
+  Comparing '$signed(search_sum)' of type wire signed [4:0]
+  with 'ss' of type int.
+
+Lint-[ULCO] Unequal length in comparison operator
+../../tb/tb_ala_logic_v2.sv, 98
+tb_ala_logic_v2, "($signed(avg_sum) != av)"
+  A left 5-bit expression is compared to a right 32-bit expression.
+  Comparing '$signed(avg_sum)' of type wire signed [4:0]
+  with 'av' of type int.
+
+Lint-[ULCO] Unequal length in comparison operator
+../../tb/tb_ala_logic_v2.sv, 98
+tb_ala_logic_v2, "(avg_count != count)"
+  A left 4-bit expression is compared to a right 32-bit expression.
+  Comparing 'avg_count' of type wire [3:0]
+  with 'count' of type int.

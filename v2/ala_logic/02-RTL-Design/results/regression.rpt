@@ -1,0 +1,11 @@
+Command: /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/ala_logic/RTL/runs/v2_reference_02/./simv -l sim.log
+Chronologic VCS simulator copyright 1991-2024
+Contains Synopsys proprietary information.
+Compiler version W-2024.09-SP1_Full64; Runtime version W-2024.09-SP1_Full64;  Dec  3 19:13 2026
+PASS ala_logic v2: all 1024 ten-decision sequences, 4 fault paths, asynchronous abort and recovery
+$finish called from file "../../tb/tb_ala_logic_v2.sv", line 137.
+$finish at simulation time            338810000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 338810000 ps
+CPU Time:      0.200 seconds;       Data structure size:   0.0Mb
+Thu Dec  3 19:13:15 2026

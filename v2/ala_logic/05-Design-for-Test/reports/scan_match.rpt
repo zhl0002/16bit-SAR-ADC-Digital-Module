@@ -1,0 +1,52 @@
+Reference design is 'r:/WORK/ala_logic'
+Implementation design is 'i:/WORK/ala_logic'
+Status:  Checking designs...
+Status:  Building verification models...
+Status:  Processing Guide Commands...
+    SVF BEGIN: Timestamp: Cpu: 0.000h, Wall: 0.002h, Mem: 1.054G, Current time: Thu Dec  3 19:22:13 2026
+    SVF END: Timestamp: Cpu: 0.000h, Wall: 0.002h, Mem: 1.054G, Current time: Thu Dec  3 19:22:13 2026
+
+***************************** Guidance Summary *****************************
+                                         Status
+Command                 Accepted   Rejected    Pending Unprocessed     Total
+----------------------------------------------------------------------------
+environment         :          1          0          0          0          1
+scan_input          :          0          1          0          0          1
+----------------------------------------------------------------------------
+Total               :          1          1          0          0          2
+
+Note: If verification succeeds you can safely ignore unaccepted guidance commands.
+
+Note: No guide_hier_map commands were found in the SVF. It is
+      important to enable guide_hier_map generation in
+      Design Compiler to avoid SVF rejections that can cause
+      aborted/failing points or long run times during verification.
+      In Design Compiler the recommended methodology uses variable
+      hdlin_enable_hier_map and command set_verification_top.
+
+SVF files read:
+      /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/ala_logic/DFT/runs/v2_scan_01/ala_logic_scan.svf
+
+SVF files produced:
+  /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/ala_logic/DFT/runs/v2_scan_01/formality_svf/
+    svf.txt
+****************************************************************************
+
+Status:  Matching...
+    
+*********************************** Matching Results ***********************************    
+ 87 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 7 Matched primary inputs, black-box outputs    
+ 0(1) Unmatched reference(implementation) compare points    
+ 0(1) Unmatched reference(implementation) primary inputs, black-box outputs    
+ 0(1) Unmatched reference(implementation) unread points    
+----------------------------------------------------------------------------------------    
+Unmatched Objects                                                        REF        IMPL    
+----------------------------------------------------------------------------------------    
+ Input ports (Port)                                                        0           1    
+ Output ports (Port)                                                       0           1    
+****************************************************************************************
+
+1

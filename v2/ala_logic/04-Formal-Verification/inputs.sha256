@@ -1,0 +1,3 @@
+51dbbf0df740abb761c99619caef854b398e4422ad0d827641f9137dc4d87bbb  ../02-RTL-Design/rtl/ala_logic.v
+ccd2c98b6ce932d9a95df12abfdc5f78f366a828bbfe8253c70f73c9e47425f9  ../03-Logic-Synthesis/netlist/ala_logic_mapped.v
+c5a6be5d4eb01c573a08c642eae74068b98d449adf61cb4ea8f5f43c2cb9e106  ../03-Logic-Synthesis/formality/ala_logic.svf

@@ -1,0 +1,11 @@
+Command: /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/cali_logic/RTL/runs/v2_reference_02/./simv -l sim.log
+Chronologic VCS simulator copyright 1991-2024
+Contains Synopsys proprietary information.
+Compiler version W-2024.09-SP1_Full64; Runtime version W-2024.09-SP1_Full64;  Dec  3 19:13 2026
+PASS cali_logic v2: 28 directed measurements, 344 comparisons, 3 timeout paths, asynchronous abort and recovery
+$finish called from file "../../tb/tb_cali_logic_v2.sv", line 139.
+$finish at simulation time             48700000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 48700000 ps
+CPU Time:      0.230 seconds;       Data structure size:   0.0Mb
+Thu Dec  3 19:13:15 2026

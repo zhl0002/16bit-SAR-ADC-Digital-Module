@@ -1,0 +1,3 @@
+Top: ala_logic
+GDS structures retained: 1
+External reference types: 47

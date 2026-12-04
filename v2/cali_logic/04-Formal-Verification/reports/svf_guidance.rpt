@@ -1,0 +1,174 @@
+
+
+##################################################################################
+# Copyright 2002-2026 Synopsys, Inc.  All rights reserved.
+# This Synopsys product and all associated documentation and files are
+# proprietary to Synopsys, Inc. and may only be used pursuant to the terms
+# and conditions of a written license agreement with Synopsys, Inc. All other
+# use, reproduction, modification, or distribution of the Synopsys product or
+# the associated documentation or files is strictly prohibited.
+##################################################################################
+
+
+## SVF file read: /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/cali_logic/DC/runs/v2_reference_02/cali_logic.svf
+
+guide \
+  -tool { Design Compiler } \
+  -version { W-2024.09-SP3 built Jan 07, 2025 } \
+  -SVF { 21.230 } \
+  -timestamp { Thu Dec  3 19:21:19 2026 } 
+
+## Operation Id: 1
+guide_environment \
+  { { hdlin_fmsvf_enable_div_by_pow2 true } \
+    { cwd /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/cali_logic/DC/runs/v2_reference_02 } \
+    { define_design_lib { -path work WORK } } \
+    { analyze { -format verilog -library WORK /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/cali_logic/RTL/cali_logic.v } } \
+    { compile_seqmap_propagate_high_effort true } } 
+
+## Operation Id: 2
+guide_mark \
+  -type { svfMarkTypeBegin } \
+  -phase { svfMarkPhasePresto } 
+
+## Operation Id: 3
+guide_file_info \
+  -file { /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/cali_logic/RTL/cali_logic.v } \
+  -cksum_file { Svf1/checksums/47379_c2e63e2d151645d05f2d210f7647ffce.cksum } \
+  -language { svfFileInfoLangVerilog } \
+  -nameID { 47379 } \
+  -cksum { c2e63e2d151645d05f2d210f7647ffce } \
+  -version { 21.230 } 
+
+## Operation Id: 4
+guide_mark \
+  -type { svfMarkTypeEnd } \
+  -phase { svfMarkPhasePresto } 
+
+## Operation Id: 5
+guide_environment \
+  { { precompile_db_list /opt/synopsys/syn/W-2024.09-SP3/libraries/syn/gtech.db } } 
+
+## Operation Id: 6
+guide_environment \
+  { { elaborate { -library WORK cali_logic } } \
+    { compile_seqmap_propagate_high_effort true } } 
+
+## Operation Id: 7
+guide_transformation \
+  -design { cali_logic } \
+  -type { map } \
+  -input { 10 src1 } \
+  -output { 1 src3 } \
+  -pre_resource { { 1 } gte_47 = UGTE { { src1 } { `b0000000011 } } } \
+  -pre_assign { src3 = { gte_47.out.1 } } \
+  -post_resource { { 1 0 } gte_47 = CMP2A { { `b0000000011 } { src1 } { 0 } { 1 } } } \
+  -post_assign { src3 = { gte_47.out.1 } } 
+
+## Operation Id: 8
+guide_transformation \
+  -design { cali_logic } \
+  -type { map } \
+  -input { 10 src1 } \
+  -output { 10 src15 } \
+  -pre_resource { { 10 } sub_74 = USUB { { src1 } { `b0000000001 } } } \
+  -pre_assign { src15 = { sub_74.out.1 } } \
+  -post_resource { { 10 } sub_74 = SUB { { src1 } { `b0000000001 } } } \
+  -post_assign { src15 = { sub_74.out.1 } } 
+
+## Operation Id: 9
+guide_transformation \
+  -design { cali_logic } \
+  -type { map } \
+  -input { 5 src7 } \
+  -output { 1 src8 } \
+  -pre_resource { { 1 } gte_79 = UGTE { { src7 } { `b10010 } } } \
+  -pre_assign { src8 = { gte_79.out.1 } } \
+  -post_resource { { 1 0 } gte_79 = CMP2A { { `b10010 } { src7 } { 0 } { 1 } } } \
+  -post_assign { src8 = { gte_79.out.1 } } 
+
+## Operation Id: 10
+guide_transformation \
+  -design { cali_logic } \
+  -type { map } \
+  -input { 5 src7 } \
+  -output { 5 src14 } \
+  -pre_resource { { 5 } sub_82 = USUB { { src7 } { `b00001 } } } \
+  -pre_assign { src14 = { sub_82.out.1 } } \
+  -post_resource { { 5 } sub_82 = SUB { { src7 } { `b00001 } } } \
+  -post_assign { src14 = { sub_82.out.1 } } 
+
+## Operation Id: 11
+guide_transformation \
+  -design { cali_logic } \
+  -type { map } \
+  -input { 5 src4 } \
+  -output { 1 src6 } \
+  -pre_resource { { 1 } gte_99 = UGTE { { src4 } { `b10010 } } } \
+  -pre_assign { src6 = { gte_99.out.1 } } \
+  -post_resource { { 1 0 } gte_99 = CMP2A { { `b10010 } { src4 } { 0 } { 1 } } } \
+  -post_assign { src6 = { gte_99.out.1 } } 
+
+## Operation Id: 12
+guide_transformation \
+  -design { cali_logic } \
+  -type { map } \
+  -input { 5 src9 } \
+  -output { 5 src11 } \
+  -pre_resource { { 5 } sub_140 = USUB { { src9 } { `b00001 } } } \
+  -pre_assign { src11 = { sub_140.out.1 } } \
+  -post_resource { { 5 } sub_140 = SUB { { src9 } { `b00001 } } } \
+  -post_assign { src11 = { sub_140.out.1 } } 
+
+## Operation Id: 13
+guide_transformation \
+  -design { cali_logic } \
+  -type { map } \
+  -input { 5 src9 } \
+  -output { 1 src13 } \
+  -pre_resource { { 1 } gte_145 = UGTE { { src9 } { `b00110 } } } \
+  -pre_assign { src13 = { gte_145.out.1 } } \
+  -post_resource { { 1 0 } gte_145 = CMP2A { { `b00110 } { src9 } { 0 } { 1 } } } \
+  -post_assign { src13 = { gte_145.out.1 } } 
+
+## Operation Id: 14
+guide_uniquify \
+  -design { cali_logic } \
+  { { gte_145 cali_logic_DW01_cmp2_0 } } 
+
+## Operation Id: 15
+guide_uniquify \
+  -design { cali_logic } \
+  { { sub_140 cali_logic_DW01_dec_0 } } 
+
+## Operation Id: 16
+guide_uniquify \
+  -design { cali_logic } \
+  { { gte_99 cali_logic_DW01_cmp2_1 } } 
+
+## Operation Id: 17
+guide_uniquify \
+  -design { cali_logic } \
+  { { sub_82 cali_logic_DW01_dec_1 } } 
+
+## Operation Id: 18
+guide_uniquify \
+  -design { cali_logic } \
+  { { gte_79 cali_logic_DW01_cmp2_2 } } 
+
+## Operation Id: 19
+guide_uniquify \
+  -design { cali_logic } \
+  { { sub_74 cali_logic_DW01_dec_2 } } 
+
+## Operation Id: 20
+guide_uniquify \
+  -design { cali_logic } \
+  { { gte_47 cali_logic_DW01_cmp2_3 } } 
+
+## Operation Id: 21
+guide_environment \
+  { { postcompile_db_list /home/yian/PDK/SMIC18_DIGITAL/sc/synopsys/typical.db } } 
+
+setup
+

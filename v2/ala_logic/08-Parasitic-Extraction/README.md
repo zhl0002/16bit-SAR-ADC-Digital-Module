@@ -1,18 +1,30 @@
-# ala_logic 寄生参数提取
+# 寄生参数提取（PEX）
 
-| 步骤 | 实现与目的 |
+用 Calibre xRC 读取[第 07 阶段](../07-DRC-and-LVS/)验证的版图和参考输入。ICC2 工程 TLUPlus 提取保留为独立对照。
+
+## 步骤与目的
+
+| 步骤 | 软件与操作 | 目的与结果 |
+| --- | --- | --- |
+| 1. 建立晶体管级寄生数据库 | 用本地 `rules.C`、`rules.R`、`rules.S` 运行 xRC，结合 LVS 交叉引用输出 SPEF | 分布式 RCC 提取输出 1,799 个 `D_NET`，供晶体管级核对。 |
+| 2. 按标准单元边界提取 | 设置 hcell/xcell，输出保留源网名的 PrimeTime 格式 SPEF | 以标准单元引脚为边界，给门级时序提供互连 RC。 |
+| 3. 准备信号网 SPEF | 从已验证的网表别名恢复端口名，移除独立 VDD/VSS 网段 | 原始 R/C 条目保留，交付信号网数量 300。 |
+| 4. 核对回注 | 将信号 SPEF 回注 PrimeTime，同时核对 ICC2 工程版对照 | Calibre SPEF 的 253 条内部网及 47 条边界网全部回注。 |
+
+## 关键工程文件
+
+| 文件 | 功能与用途 |
 | --- | --- |
-| ICC2 提取 | 对布线后 NDM 使用 SMIC18 工程 TLUPlus 模型，输出门级 SPEF，供布局布线与静态时序交叉检查。 |
-| Calibre 晶体管级提取 | 使用本地 SMIC18 `rules.C`、`rules.R`、`rules.S` 和通过比对的 GDS、CDL，提取分布式电阻与耦合电容，获得含 1799 个网络段的晶体管级 SPEF。 |
-| Calibre 门级提取 | 将标准单元指定为提取边界，使用源端网名生成 PrimeTime 兼容的门级 SPEF。该层级可与标准单元时序库一起使用。 |
-| 准备门级交接文件 | 将与 `scan_out` 共网的物理端口恢复为网表中的 `search_sum_o[4]`，移除独立电源网段并保留信号网 R/C 条目，使用 PrimeTime 验证 300 条信号网全部回注。 |
+| [calibre/pex_wrapper.svrf.example](calibre/pex_wrapper.svrf.example) | Calibre 门级提取的输入、格式、规则文件与顶层设置。 |
+| [scripts/run_calibre_pex.sh](scripts/run_calibre_pex.sh) | 构建晶体管级 PHDB、PDB 并格式化输出。 |
+| [scripts/run_calibre_gate_pex.sh](scripts/run_calibre_gate_pex.sh) | 建立门级 hcell/xcell 及 PrimeTime 格式输出。 |
+| [scripts/restore_scan_alias.py](scripts/restore_scan_alias.py) | 根据 Verilog 端口别名准备可回注信号 SPEF。 |
+| [scripts/export_engineering_spef.tcl](scripts/export_engineering_spef.tcl) | 输出用于对照的 ICC2 工程 TLUPlus SPEF。 |
+| [handoff/ala_logic_xrc_pt_signals.spef.gz](handoff/ala_logic_xrc_pt_signals.spef.gz) | PrimeTime 工程主分析使用的 Calibre 信号 SPEF。 |
+| [handoff/ala_logic_icc2_engineering.smic18_trial_25.spef.gz](handoff/ala_logic_icc2_engineering.smic18_trial_25.spef.gz) | 用于交叉检查的 ICC2 工程 SPEF。 |
+| [reports/extraction_summary.md](reports/extraction_summary.md) | 说明提取模式、工程 RC 条件和交接结果。 |
+| [reports/input_fingerprints.txt](reports/input_fingerprints.txt) | 关联原始 GDS、保持大小写的 CDL 和公开 SPEF。 |
+| [reports/calibre_signal_handoff.rpt](reports/calibre_signal_handoff.rpt) | 信号网数量与压缩前后 SHA-256。 |
+| [reports/calibre_prime_time_annotation.rpt](reports/calibre_prime_time_annotation.rpt) | PrimeTime 回注覆盖检查。 |
 
-Calibre 门级提取温度为 25 °C。晶体管级输出和原始门级输出连同完整 Calibre 日志保存在虚拟机。当前 RC 角用于独立块工程验证，流片前需确认工艺签核角与顶层提取设置。
-
-## 工程文件
-
-- [Calibre 门级 SPEF](handoff/ala_logic_xrc_pt_signals.spef.gz)用作 STA 的主要寄生输入。[ICC2 SPEF](handoff/ala_logic_icc2_engineering.smic18_trial_25.spef.gz)保留用于对照。
-- [ICC2 提取脚本](scripts/export_engineering_spef.tcl)、[Calibre 晶体管级脚本](scripts/run_calibre_pex.sh)、[门级脚本](scripts/run_calibre_gate_pex.sh)与[门级运行配置](runsets/gate_pex.svrf)记录提取设置。
-- [CDL 处理脚本](scripts/normalize_source_cdl.py)的 `--preserve-case` 选项保留源网名大小写。[SPEF 交接脚本](scripts/restore_scan_alias.py)恢复共网输出的端口名。
-- [晶体管级 SPEF 摘要](reports/calibre_transistor_spef.rpt)、[原始门级 SPEF 摘要](reports/calibre_gate_raw_spef.rpt)、[信号网交接摘要](reports/calibre_signal_handoff.rpt)与[PrimeTime 回注报告](reports/calibre_prime_time_annotation.rpt)记录数量与校验信息。
-- 虚拟机归档 `/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/ala_logic/PEX/runs` 中的 `v2_icc2_engineering_01`、`v2_calibre_03` 和 `v2_calibre_gate_05` 分别保存三类输出。
+Calibre 主分析用 25 °C 工程 RC。最终 PEX 按签核角配对，并根据 ADC 顶层版图重新生成。虚拟机运行归档在 `/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/ala_logic/PEX/runs`。信号网 SPEF 进入[第 09 阶段](../09-Static-Timing-Analysis/)。

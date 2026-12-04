@@ -1,0 +1,58 @@
+****************************************
+Report : timing
+	-path_type full_clock_expanded
+	-delay_type max
+	-max_paths 1
+	-sort_by slack
+Design : cali_logic
+Version: W-2024.09-SP3
+Date   : Thu Dec  3 23:21:52 2026
+****************************************
+
+Warning: There are 420 invalid start points. (UITE-416)
+Warning: There are 336 invalid end points for constrained paths. (UITE-416)
+
+  Startpoint: state_q_reg[0]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: on_q_reg[19]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Last common pin: clk_i
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_i (in)                                            0.0000 &   0.0000 r
+  ctosc_gls_inst_161/Y (BUFX8)                          0.1346 &   0.1346 r
+  state_q_reg[0]/CK (SDFFRHQXL)                         0.0028 &   0.1374 r
+  state_q_reg[0]/Q (SDFFRHQXL) <-                       0.6663 &   0.8038 r
+  U666/Y (INVX1)                                        0.1719 &   0.9757 f
+  U665/Y (NOR3X1)                                       0.3127 &   1.2884 r
+  U463/Y (INVX1)                                        0.1711 &   1.4595 f
+  U435/Y (NOR2X1)                                       0.2211 &   1.6806 r
+  U439/Y (AOI211X1)                                     0.1412 &   1.8218 f
+  U419/Y (OAI211X1)                                     0.7349 &   2.5567 r
+  U417/Y (INVX1)                                        0.2682 &   2.8249 f
+  U438/Y (OAI211X1)                                     0.1822 &   3.0071 r
+  U436/Y (OAI22X1)                                      0.0828 &   3.0899 f
+  on_q_reg[19]/D (SDFFRHQXL) <-                         0.0001 &   3.0900 f
+  data arrival time                                                3.0900
+
+  clock dig_clk (rise edge)                            10.0000    10.0000
+  clock source latency                                  0.0000    10.0000
+  clk_i (in)                                            0.0000 &  10.0000 r
+  ctosc_gls_inst_161/Y (BUFX8)                          0.1346 &  10.1346 r
+  on_q_reg[19]/CK (SDFFRHQXL)                           0.0035 &  10.1381 r
+  clock reconvergence pessimism                         0.0000    10.1381
+  library setup time                                   -0.2659     9.8722
+  data required time                                               9.8722
+  ------------------------------------------------------------------------------
+  data required time                                               9.8722
+  data arrival time                                               -3.0900
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      6.7822
+
+
+1

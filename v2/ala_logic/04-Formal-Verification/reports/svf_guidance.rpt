@@ -1,0 +1,160 @@
+
+
+##################################################################################
+# Copyright 2002-2026 Synopsys, Inc.  All rights reserved.
+# This Synopsys product and all associated documentation and files are
+# proprietary to Synopsys, Inc. and may only be used pursuant to the terms
+# and conditions of a written license agreement with Synopsys, Inc. All other
+# use, reproduction, modification, or distribution of the Synopsys product or
+# the associated documentation or files is strictly prohibited.
+##################################################################################
+
+
+## SVF file read: /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/ala_logic/DC/runs/v2_reference_02/ala_logic.svf
+
+guide \
+  -tool { Design Compiler } \
+  -version { W-2024.09-SP3 built Jan 07, 2025 } \
+  -SVF { 21.230 } \
+  -timestamp { Thu Dec  3 19:21:19 2026 } 
+
+## Operation Id: 1
+guide_environment \
+  { { hdlin_fmsvf_enable_div_by_pow2 true } \
+    { cwd /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/ala_logic/DC/runs/v2_reference_02 } \
+    { define_design_lib { -path work WORK } } \
+    { analyze { -format verilog -library WORK /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/ala_logic/RTL/ala_logic.v } } \
+    { compile_seqmap_propagate_high_effort true } } 
+
+## Operation Id: 2
+guide_mark \
+  -type { svfMarkTypeBegin } \
+  -phase { svfMarkPhasePresto } 
+
+## Operation Id: 3
+guide_file_info \
+  -file { /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/ala_logic/RTL/ala_logic.v } \
+  -cksum_file { Svf1/checksums/63894_febaa38123d3c073eff671590c950e91.cksum } \
+  -language { svfFileInfoLangVerilog } \
+  -nameID { 63894 } \
+  -cksum { febaa38123d3c073eff671590c950e91 } \
+  -version { 21.230 } 
+
+## Operation Id: 4
+guide_mark \
+  -type { svfMarkTypeEnd } \
+  -phase { svfMarkPhasePresto } 
+
+## Operation Id: 5
+guide_environment \
+  { { precompile_db_list /opt/synopsys/syn/W-2024.09-SP3/libraries/syn/gtech.db } } 
+
+## Operation Id: 6
+guide_environment \
+  { { elaborate { -library WORK ala_logic } } \
+    { compile_seqmap_propagate_high_effort true } } 
+
+## Operation Id: 7
+guide_transformation \
+  -design { ala_logic } \
+  -type { map } \
+  -input { 4 src1 } \
+  -output { 4 src3 } \
+  -pre_resource { { 4 } sub_62 = USUB { { src1 } { `b0001 } } } \
+  -pre_assign { src3 = { sub_62.out.1 } } \
+  -post_resource { { 4 } sub_62 = SUB { { src1 } { `b0001 } } } \
+  -post_assign { src3 = { sub_62.out.1 } } 
+
+## Operation Id: 8
+guide_transformation \
+  -design { ala_logic } \
+  -type { map } \
+  -input { 5 src10 } \
+  -input { 5 src8 } \
+  -output { 5 src11 } \
+  -pre_resource { { 5 } add_96 = ADD { { src10 } { src8 } } } \
+  -pre_assign { src11 = { add_96.out.1 } } \
+  -post_resource { { 5 } add_96 = ADD { { src10 } { src8 } } } \
+  -post_assign { src11 = { add_96.out.1 } } 
+
+## Operation Id: 9
+guide_transformation \
+  -design { ala_logic } \
+  -type { map } \
+  -input { 4 src12 } \
+  -output { 4 src13 } \
+  -pre_resource { { 4 } add_97 = UADD { { src12 } { `b0001 } } } \
+  -pre_assign { src13 = { add_97.out.1 } } \
+  -post_resource { { 4 } add_97 = ADD { { src12 } { `b0001 } } } \
+  -post_assign { src13 = { add_97.out.1 } } 
+
+## Operation Id: 10
+guide_transformation \
+  -design { ala_logic } \
+  -type { map } \
+  -input { 5 src7 } \
+  -input { 5 src8 } \
+  -output { 5 src9 } \
+  -pre_resource { { 5 } add_99 = ADD { { src7 } { src8 } } } \
+  -pre_assign { src9 = { add_99.out.1 } } \
+  -post_resource { { 5 } add_99 = ADD { { src7 } { src8 } } } \
+  -post_assign { src9 = { add_99.out.1 } } 
+
+## Operation Id: 11
+guide_transformation \
+  -design { ala_logic } \
+  -type { map } \
+  -input { 4 src4 } \
+  -output { 4 src6 } \
+  -pre_resource { { 4 } sub_113 = USUB { { src4 } { `b0001 } } } \
+  -pre_assign { src6 = { sub_113.out.1 } } \
+  -post_resource { { 4 } sub_113 = SUB { { src4 } { `b0001 } } } \
+  -post_assign { src6 = { sub_113.out.1 } } 
+
+## Operation Id: 12
+guide_transformation \
+  -design { ala_logic } \
+  -type { map } \
+  -input { 4 src4 } \
+  -output { 4 src5 } \
+  -pre_resource { { 4 } add_118 = UADD { { src4 } { `b0001 } } } \
+  -pre_assign { src5 = { add_118.out.1 } } \
+  -post_resource { { 4 } add_118 = ADD { { src4 } { `b0001 } } } \
+  -post_assign { src5 = { add_118.out.1 } } 
+
+## Operation Id: 13
+guide_uniquify \
+  -design { ala_logic } \
+  { { add_118 DW01_inc_width4_DW01_inc_0 } } 
+
+## Operation Id: 14
+guide_uniquify \
+  -design { ala_logic } \
+  { { sub_113 DW01_dec_width4_DW01_dec_0 } } 
+
+## Operation Id: 15
+guide_uniquify \
+  -design { ala_logic } \
+  { { add_97 DW01_inc_width4_DW01_inc_1 } } 
+
+## Operation Id: 16
+guide_uniquify \
+  -design { ala_logic } \
+  { { sub_62 DW01_dec_width4_DW01_dec_1 } } 
+
+## Operation Id: 17
+guide_uniquify \
+  -design { ala_logic } \
+  { { add_99 ala_logic_DW01_add_0 } } 
+
+## Operation Id: 18
+guide_uniquify \
+  -design { ala_logic } \
+  { { add_96 ala_logic_DW01_add_1 } } 
+
+## Operation Id: 19
+guide_environment \
+  { { postcompile_db_list /home/yian/PDK/SMIC18_DIGITAL/sc/synopsys/typical.db } } 
+
+setup
+

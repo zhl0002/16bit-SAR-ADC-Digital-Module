@@ -1,0 +1,83 @@
+ 
+****************************************
+Report : qor
+Design : cali_logic
+Version: W-2024.09-SP3
+Date   : Thu Dec  3 19:21:23 2026
+****************************************
+
+
+  Timing Path Group 'dig_clk'
+  -----------------------------------
+  Levels of Logic:               9.00
+  Critical Path Length:          1.05
+  Critical Path Slack:           7.73
+  Critical Path Clk Period:     10.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:          0
+  Hierarchical Port Count:          0
+  Leaf Cell Count:                544
+  Buf/Inv Cell Count:             117
+  Buf Cell Count:                   4
+  Inv Cell Count:                 113
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:       460
+  Sequential Cell Count:           84
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:     5741.366487
+  Noncombinational Area:  5867.769653
+  Buf/Inv Area:            804.988810
+  Total Buffer Area:            53.22
+  Total Inverter Area:         751.77
+  Macro/Black Box Area:      0.000000
+  Net Area:                  0.000000
+  -----------------------------------
+  Cell Area:             11609.136140
+  Design Area:           11609.136140
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:           555
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: songmingjun
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    0.37
+  Logic Optimization:                  0.43
+  Mapping Optimization:                0.24
+  -----------------------------------------
+  Overall Compile Time:                1.92
+  Overall Compile Wall Clock Time:     3.40
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+
+  Design (Hold)  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+  --------------------------------------------------------------------
+
+
+1

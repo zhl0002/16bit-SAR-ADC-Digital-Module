@@ -1,12 +1,31 @@
-# 03 逻辑综合
+# 逻辑综合
 
-Design Compiler 使用 SMIC18 typical 库映射 `ala_logic`。本轮约束时钟周期 10 ns，输入和输出端口最大延时 1 ns、最小延时 0 ns。ADC 顶层集成后确定正式接口预算。
+Design Compiler W-2024.09-SP3 使用 SMIC18 `typical.db`，将[第 02 阶段](../02-RTL-Design/)验证的 RTL 映射成标准单元。
 
-实际结果为 **283 个标准单元**，其中 49 个时序单元。单元面积 **6809.140854 µm²**，最差建立时间裕量 **+7.4125 ns**。
+## 步骤与目的
 
-- [综合脚本](scripts/run_synthesis.tcl) 读取 RTL 和库，执行映射并导出 Verilog、DDC、SVF、SDC。
-- [试用约束](constraints/engineering_10ns.sdc) 和 [导出约束](constraints/ala_logic.sdc) 记录时钟与数据端口预算。
-- [门级网表](netlist/ala_logic_mapped.v) 供 Formality 和 DFT 使用。
-- [面积](reports/area.rpt)、[时序](reports/setup.rpt)、[约束](reports/check_timing.rpt)和[结构检查](reports/check_design.rpt)记录本次结果。
+| 步骤 | 软件与操作 | 目的与结果 |
+| --- | --- | --- |
+| 1. 指定库与读入 RTL | 设置目标与链接库，读取并链接模块 | 确认工艺单元、设计层次和接口。 |
+| 2. 加载工程约束 | 用 SDC 建立 10 ns `dig_clk`，显式给列表中的数据端口指定 I/O 延时 | 给优化和报告提供统一的工程时序条件。异步复位单独约束。 |
+| 3. 映射与优化 | 按归档 Tcl 执行编译，保存当前设计 | 得到 283 个单元，其中 49 个时序单元。 |
+| 4. 输出并复核 | 导出网表、SDC、DDC 与 SVF，检查面积、时钟和时序 | 单元面积 6,809.140854 µm²，试综合最差 setup 裕量 +7.4125 ns。 |
 
-DDC、SVF 和全量日志保存在虚拟机 `DC/runs/v2_reference_02`。本轮重新应用了每个功能数据输入的延时约束。
+## 关键工程文件
+
+| 文件 | 功能与用途 |
+| --- | --- |
+| [scripts/run_synthesis.tcl](scripts/run_synthesis.tcl) | 读取 RTL、应用约束、执行综合并生成报告。 |
+| [constraints/engineering_10ns.sdc](constraints/engineering_10ns.sdc) | 本轮手写工程约束。 |
+| [constraints/ala_logic.sdc](constraints/ala_logic.sdc) | DC 写出的已生效约束。 |
+| [dc_db/ala_logic.ddc](dc_db/ala_logic.ddc) | 可在匹配版本 DC 中重新打开的综合数据库。 |
+| [formality/ala_logic.svf](formality/ala_logic.svf) | 传给 Formality 的综合变换指导。 |
+| [netlist/ala_logic_mapped.v](netlist/ala_logic_mapped.v) | 映射后的门级网表，作为 LEC 和 DFT 输入。 |
+| [reports/area.rpt](reports/area.rpt) | 报告组合、时序逻辑与总标准单元面积。 |
+| [reports/clocks.rpt](reports/clocks.rpt) | 核对 `dig_clk` 的周期与波形。 |
+| [reports/check_timing.rpt](reports/check_timing.rpt) | 记录约束覆盖与试运行提示。 |
+| [reports/setup.rpt](reports/setup.rpt) | 本轮综合的最差建立时间路径。 |
+| [reports/references.rpt](reports/references.rpt) | 标准单元引用统计。 |
+| [reports/qor.rpt](reports/qor.rpt) | 综合质量报告。 |
+
+I/O 工程延时为最小 0 ns、最大 1 ns。时钟与 I/O 最终值由 ADC 集成确定。综合产物进入[第 04 阶段](../04-Formal-Verification/)。虚拟机运行目录为 `/home/yian/Project/16_Bit_SAR_ADC_v2/Didital/ala_logic/DC/runs/v2_reference_02`。

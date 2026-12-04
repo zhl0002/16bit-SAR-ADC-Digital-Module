@@ -1,0 +1,11 @@
+Command: /home/yian/Project/16_Bit_SAR_ADC_v2/Didital/cali_logic/DFT/runs/v2_scan_01/replay_v2.QRto0D/./simv -no_save -l replay.log
+Chronologic VCS simulator copyright 1991-2024
+Contains Synopsys proprietary information.
+Compiler version W-2024.09-SP1_Full64; Runtime version W-2024.09-SP1_Full64;  Dec  3 19:32 2026
+ATPG_SERIAL_PASS patterns=119 cycles=10321 output_bit_checks=19873
+$finish called from file "tb_scan_replay.v", line 361.
+$finish at simulation time           1032100000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1032100000 ps
+CPU Time:      0.770 seconds;       Data structure size:   0.0Mb
+Thu Dec  3 19:32:39 2026

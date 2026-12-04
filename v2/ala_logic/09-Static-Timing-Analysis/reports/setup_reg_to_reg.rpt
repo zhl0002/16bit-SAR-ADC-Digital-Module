@@ -1,0 +1,56 @@
+****************************************
+Report : timing
+	-path_type full_clock_expanded
+	-delay_type max
+	-max_paths 1
+	-sort_by slack
+Design : ala_logic
+Version: W-2024.09-SP3
+Date   : Thu Dec  3 23:21:52 2026
+****************************************
+
+Warning: There are 245 invalid start points. (UITE-416)
+Warning: There are 196 invalid end points for constrained paths. (UITE-416)
+
+  Startpoint: state_q_reg[0]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Endpoint: avg_count_o_reg[3]
+               (rising edge-triggered flip-flop clocked by dig_clk)
+  Last common pin: clk_i
+  Path Group: dig_clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock dig_clk (rise edge)                             0.0000     0.0000
+  clock source latency                                  0.0000     0.0000
+  clk_i (in)                                            0.0000 &   0.0000 r
+  state_q_reg[0]/CK (SDFFRHQXL)                         0.0052 &   0.0052 r
+  state_q_reg[0]/Q (SDFFRHQXL) <-                       0.5216 &   0.5269 r
+  U413/Y (INVX1)                                        0.1488 &   0.6757 f
+  U304/Y (NAND2X1)                                      0.1465 &   0.8222 r
+  U409/Y (NOR2X1)                                       0.0851 &   0.9073 f
+  U351/Y (NAND2X1)                                      0.1890 &   1.0963 r
+  U270/Y (INVX1)                                        0.5003 &   1.5966 f
+  U320/Y (AOI21X1)                                      0.5602 &   2.1568 r
+  U246/Y (NOR2X1)                                       0.2533 &   2.4100 f
+  U322/Y (NAND3X1)                                      0.1599 &   2.5699 r
+  U324/Y (OAI32X1)                                      0.0975 &   2.6674 f
+  avg_count_o_reg[3]/D (SDFFRHQXL) <-                   0.0001 &   2.6675 f
+  data arrival time                                                2.6675
+
+  clock dig_clk (rise edge)                            10.0000    10.0000
+  clock source latency                                  0.0000    10.0000
+  clk_i (in)                                            0.0000 &  10.0000 r
+  avg_count_o_reg[3]/CK (SDFFRHQXL)                     0.0056 &  10.0056 r
+  clock reconvergence pessimism                         0.0000    10.0056
+  library setup time                                   -0.2677     9.7379
+  data required time                                               9.7379
+  ------------------------------------------------------------------------------
+  data required time                                               9.7379
+  data arrival time                                               -2.6675
+  ------------------------------------------------------------------------------
+  slack (MET)                                                      7.0704
+
+
+1

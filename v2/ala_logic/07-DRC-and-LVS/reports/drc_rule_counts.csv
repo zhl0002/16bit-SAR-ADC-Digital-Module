@@ -1,0 +1,10 @@
+rule,reported_markers,expanded_markers,category
+GT_12,1,1,density
+M1_7,1,1,density
+M2_7,1,1,density
+M3_7,1,1,density
+M4_7,1,1,density
+M5_7,1,1,density
+MT_6,1,1,density
+BD_1,3,11,chip_boundary
+BD_2a,849,965,chip_boundary

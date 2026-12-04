@@ -1,0 +1,41 @@
+ Info: Initializing timer in CLOCK_SYN_REPORT_MODE
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+Information: The RC mode used is DR for design 'cali_logic'. (NEX-022)
+Extracting design: cali_logic 
+Information: coupling capacitance is lumped to ground. (NEX-030)
+Information: 563 nets are successfully extracted. (NEX-028)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+****************************************
+Report : clock qor
+        -type summary
+Design : cali_logic
+Version: V-2023.12-SP5
+Date   : Thu Dec  3 19:25:49 2026
+****************************************
+
+Attributes
+===========
+M Master Clock
+G Generated Clock
+& Internal Generated Clock
+U User Defined Skew Group
+D Default Skew Group
+* Generated Clock Balanced Separately
+
+================================================
+==== Summary Reporting for Corner typ_trial ====
+================================================
+
+========================================================== Summary Table for Corner typ_trial ==========================================================
+Clock /                               Attrs     Sinks Levels    Clock     Clock     Clock       Max    Global  Trans DRC  Cap DRC      Wire
+Skew Group                                                   Repeater  Repeater   Stdcell   Latency      Skew     Count     Count    Length
+                                                                Count      Area      Area
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+### Mode: func_trial, Scenario: func_typ_trial
+dig_clk                                 M,D        84      2        2     59.88     59.88      0.17      0.01         0         0   1152.41
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                         84      2        2     59.88     59.88      0.17      0.01         0         0   1152.41
+
+
+Warning: Please use -largest / -smallest / -all switches with -show_verbose_paths / -show_paths to report the clock paths. (CTS-956)
+1

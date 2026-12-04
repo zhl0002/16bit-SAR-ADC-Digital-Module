@@ -1,0 +1,3 @@
+78dafd7d1a8a7c28c4b25844b049dc525a9645eea089c8ae69eeb3cd45d2f2e7  ../02-RTL-Design/rtl/cali_logic.v
+5798c399c1d70cef9af9f80cb99fe9c09d217ab3bb33364f5400716978bc7a69  ../03-Logic-Synthesis/netlist/cali_logic_mapped.v
+11dbf78321670744eddb11b109fbf302a6393ddce2bcfc1ed5cce463de420703  ../03-Logic-Synthesis/formality/cali_logic.svf
