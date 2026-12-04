@@ -1,0 +1,12 @@
+
+ mapping = /home/yian/PDK/SMIC18_DIGITAL/technology/rc/cts_trial_20261120/smic18_6lm.map 
+
+
+Corner: typ_trial
+ early_spec = smic18_trial
+ smic18_trial = /home/yian/PDK/SMIC18_DIGITAL/technology/rc/cts_trial_20261120/smic18_6lm.tluplus 
+ late_spec = smic18_trial
+ smic18_trial = /home/yian/PDK/SMIC18_DIGITAL/technology/rc/cts_trial_20261120/smic18_6lm.tluplus 
+
+library = ala_logic.ndm 
+1

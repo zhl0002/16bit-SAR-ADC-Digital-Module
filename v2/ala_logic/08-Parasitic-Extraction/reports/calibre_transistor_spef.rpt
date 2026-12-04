@@ -1,0 +1,10 @@
+Calibre xRC distributed RCC, transistor level
+Project layout: ala_logic, extracted at 25 C
+*DESIGN "ALA_LOGIC"
+*C_UNIT 1 PF
+*R_UNIT 1 OHM
+SPEF D_NET sections: 1799
+    error nets =             0
+                        xRC Warnings  =  7
+                          xRC Errors  =  0
+7699fdcd3b389e11a30f84afd946577a7f7e7b4d39e4862e6dbe15d6515e1b7f  ala_logic.spef

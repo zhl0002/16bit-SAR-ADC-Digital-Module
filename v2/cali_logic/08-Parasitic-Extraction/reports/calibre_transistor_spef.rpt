@@ -1,0 +1,10 @@
+Calibre xRC distributed RCC, transistor level
+Project layout: cali_logic, extracted at 25 C
+*DESIGN "CALI_LOGIC"
+*C_UNIT 1 PF
+*R_UNIT 1 OHM
+SPEF D_NET sections: 3138
+    error nets =             0
+                        xRC Warnings  =  7
+                          xRC Errors  =  0
+8332b907ace4484a4be5c637b11918918d5922a83b2d5073673343f8d5285198  cali_logic.spef

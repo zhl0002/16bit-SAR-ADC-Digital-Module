@@ -1,0 +1,15 @@
+Calibre xRC distributed RC, standard-cell boundaries
+LVS completed. CORRECT. See report file: lvs.report
+*DESIGN "CALI_LOGIC"
+*C_UNIT 1 PF
+*R_UNIT 1 OHM
+SPEF D_NET sections (including VDD/VSS): 565
+    error nets =             0
+                        xRC Warnings  =  5
+                          xRC Errors  =  0
+944d627242ab9f66b1b96faab0c780c01385c8d9a0fbbeb69bf93d89401739d9  cali_logic_xrc_pt.spef
+
+PrimeTime handoff check
+  - Pin to pin nets |     468 |       0 |       0 |     468 |       0 |
+  - Pin to pin nets |      95 |       0 |       0 |      94 |       1 |
+Error: Invalid resistor (noxref_TIMEOUT_O 0.0798393) on net timeout_o: node not found (PARA-044)

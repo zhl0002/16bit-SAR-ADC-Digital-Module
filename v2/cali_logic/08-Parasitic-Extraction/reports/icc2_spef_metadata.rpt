@@ -1,0 +1,7 @@
+*DESIGN "cali_logic"
+*C_UNIT 1 PF
+*R_UNIT 1 KOHM
+SPEF D_NET sections: 563
+SPEF bytes: 1305280
+ac1b6842458fa31fb63e2207dbd0b117c90cefe41e9c9b2118b140fad155a313  cali_logic_icc2_engineering.smic18_trial_25.spef
+4618e0e85f86010ca2ad0d1a8216d132330d9177d4f2b223da01087b7cb6c7da  cali_logic_icc2_engineering.smic18_trial_25.spef.gz

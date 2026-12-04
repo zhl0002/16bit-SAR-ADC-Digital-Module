@@ -1,0 +1,5 @@
+Restored the source alias in 3 SPEF fields.
+Omitted independent VDD/VSS sections. Retained all signal R and C entries.
+Signal D_NET sections: 563
+514d8fe6662b3c8c9b78490dfd61e2a04ed142ad47221b79284cf03980af209b  cali_logic_xrc_pt_signals.spef
+22027bf0ecc824e272185ee6c24bf17b420e8af6baf5b0ee8c643d8b1065c361  cali_logic_xrc_pt_signals.spef.gz

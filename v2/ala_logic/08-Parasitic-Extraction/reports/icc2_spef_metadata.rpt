@@ -1,0 +1,7 @@
+*DESIGN "ala_logic"
+*C_UNIT 1 PF
+*R_UNIT 1 KOHM
+SPEF D_NET sections: 300
+SPEF bytes: 635701
+627f213984b5a6b34830d15eb7de7f00bed27b35280c04040196cc383a9ed19a  ala_logic_icc2_engineering.smic18_trial_25.spef
+b12373d201d6f74998fb144d5e7d717362bf42470de7893067f3c00375e242ab  ala_logic_icc2_engineering.smic18_trial_25.spef.gz

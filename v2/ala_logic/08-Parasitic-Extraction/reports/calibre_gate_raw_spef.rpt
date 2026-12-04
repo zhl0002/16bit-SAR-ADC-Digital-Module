@@ -1,0 +1,15 @@
+Calibre xRC distributed RC, standard-cell boundaries
+LVS completed. CORRECT. See report file: lvs.report
+*DESIGN "ALA_LOGIC"
+*C_UNIT 1 PF
+*R_UNIT 1 OHM
+SPEF D_NET sections (including VDD/VSS): 302
+    error nets =             0
+                        xRC Warnings  =  5
+                          xRC Errors  =  0
+117e3dc3156128bde62ad7092ebbd1cf152815553b3335b1e470b52b9b807719  ala_logic_xrc_pt.spef
+
+PrimeTime handoff check
+  - Pin to pin nets |     253 |       0 |       0 |     253 |       0 |
+  - Pin to pin nets |      47 |       0 |       0 |      46 |       1 |
+Error: Invalid resistor (noxref_SEARCH_SUM_O[4] 0.122339) on net search_sum_o[4]: node not found (PARA-044)

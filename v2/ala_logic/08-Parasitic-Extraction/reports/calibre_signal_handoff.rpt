@@ -1,0 +1,5 @@
+Restored the source alias in 3 SPEF fields.
+Omitted independent VDD/VSS sections. Retained all signal R and C entries.
+Signal D_NET sections: 300
+402a2b5da1384ba609112684dc2d1e74fa6633629d64af60617358f1251e0a29  ala_logic_xrc_pt_signals.spef
+f99dd9475e043f354f36b6eeca8e56a3bcfcc5690eded355ded2f40fd18c16e7  ala_logic_xrc_pt_signals.spef.gz
